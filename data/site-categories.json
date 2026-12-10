@@ -1,0 +1,3293 @@
+[
+ {
+  "id": "cat-lm2500",
+  "name": "LM2500 Gas Turbine Parts",
+  "slug": "lm2500",
+  "group": "Aero-Derivative Gas Turbines",
+  "maker": "GE",
+  "description": "Complete range of LM2500 gas generator and power turbine components including blades, nozzles, fuel manifolds, bearing housings, combustion liners, and lube oil modules for 30 MW class aero-derivative turbines.",
+  "intro": "The LM2500 is a GE aero-derivative gas turbine used for power generation, mechanical drive and marine propulsion. Operators order parts for the gas generator and power turbine at planned inspections and after unscheduled events.",
+  "partCount": 5840,
+  "image": "/images/categories/lm2500.jpg",
+  "icon": "plane",
+  "features": [
+   "Hot section blades & nozzles",
+   "Fuel manifold assemblies",
+   "Bearing housings & seals",
+   "Lube oil pump modules",
+   "Combustion chamber liners"
+  ],
+  "categorySlugs": [
+   "turbine-engine-components",
+   "engine-accessories",
+   "fuel-system-components",
+   "hot-stock"
+  ]
+ },
+ {
+  "id": "cat-lm6000",
+  "name": "LM6000 Gas Turbine Parts",
+  "slug": "lm6000",
+  "group": "Aero-Derivative Gas Turbines",
+  "maker": "GE",
+  "description": "Gas generator and power turbine components for 45 MW class LM6000 engines — blades, vanes, fuel metering units, bearing assemblies, lube oil coolers, and combustion section hardware.",
+  "intro": "The LM6000 is a GE aero-derivative gas turbine commonly used for power generation. Parts requests usually involve the compressor, hot section and fuel system, and need exact part numbers and configuration.",
+  "partCount": 4920,
+  "image": "/images/categories/lm6000.jpg",
+  "icon": "plane",
+  "features": [
+   "Power turbine vane assemblies",
+   "Compressor rotor blades",
+   "Fuel metering units",
+   "Lube oil cooler cores",
+   "Turbine shroud segments"
+  ],
+  "categorySlugs": [
+   "turbine-engine-components",
+   "engine-accessories",
+   "fuel-system-components",
+   "hot-stock"
+  ]
+ },
+ {
+  "id": "cat-ft8",
+  "name": "FT8 Gas Turbine Parts",
+  "slug": "ft8",
+  "group": "Aero-Derivative Gas Turbines",
+  "maker": "Pratt & Whitney",
+  "description": "Component requests for FT8 aero-derivative units, including combustion hardware, turbine airfoils, bearings and accessory drives.",
+  "intro": "The FT8 is an aero-derivative gas turbine from Pratt & Whitney that has its roots in the JT8D engine family. Buyers usually need to confirm the configuration of the package before ordering.",
+  "partCount": 0,
+  "image": "/images/platforms/ft8.svg",
+  "icon": "cog",
+  "features": [
+   "Combustion hardware",
+   "Turbine airfoils",
+   "Bearings & seals",
+   "Accessory drives",
+   "Fuel system parts"
+  ],
+  "categorySlugs": [
+   "turbine-engine-components",
+   "engine-accessories",
+   "fuel-system-components",
+   "hot-stock"
+  ]
+ },
+ {
+  "id": "cat-rb211",
+  "name": "RB211 Industrial Gas Turbine Parts",
+  "slug": "rb211",
+  "group": "Aero-Derivative Gas Turbines",
+  "maker": "Rolls-Royce",
+  "description": "Part-number sourcing for industrial RB211 gas turbines used in mechanical drive and power generation.",
+  "intro": "The industrial RB211 is a Rolls-Royce gas turbine derived from the RB211 aero engine and used in mechanical drive and power generation duties. Sourcing depends on the exact build standard of the unit.",
+  "partCount": 0,
+  "image": "/images/platforms/rb211.svg",
+  "icon": "cog",
+  "features": [
+   "Compressor components",
+   "Turbine airfoils",
+   "Combustion hardware",
+   "Bearings & seals",
+   "Accessory components"
+  ],
+  "categorySlugs": [
+   "turbine-engine-components",
+   "engine-accessories",
+   "fuel-system-components",
+   "hot-stock"
+  ]
+ },
+ {
+  "id": "cat-ge-frame-5",
+  "name": "GE Frame 5 Turbine Parts",
+  "slug": "ge-frame-5",
+  "group": "Heavy-Duty Industrial Gas Turbines",
+  "maker": "GE",
+  "description": "Spare part enquiries for GE Frame 5 heavy-duty gas turbines used in mechanical drive and power generation service.",
+  "intro": "The Frame 5 is a long-serving GE heavy-duty gas turbine used for mechanical drive and power generation. Many units are decades old, so confirming current part numbers and any superseded numbers is a key step.",
+  "partCount": 0,
+  "image": "/images/platforms/ge-frame-5.svg",
+  "icon": "cog",
+  "features": [
+   "Buckets & nozzles",
+   "Combustion liners",
+   "Fuel nozzles",
+   "Bearings",
+   "Control cards"
+  ],
+  "categorySlugs": [
+   "turbine-engine-components",
+   "hot-stock",
+   "fuel-system-components",
+   "avionics-components"
+  ]
+ },
+ {
+  "id": "cat-ge-frame-6b",
+  "name": "GE Frame 6B Turbine Parts",
+  "slug": "ge-frame-6b",
+  "group": "Heavy-Duty Industrial Gas Turbines",
+  "maker": "GE",
+  "description": "Hot gas path, combustion and control parts enquiries for GE Frame 6B turbines.",
+  "intro": "The Frame 6B is a widely installed GE heavy-duty gas turbine. Requests commonly cover hot gas path and combustion inspection parts, together with control system spares.",
+  "partCount": 0,
+  "image": "/images/platforms/ge-frame-6b.svg",
+  "icon": "cog",
+  "features": [
+   "Buckets & nozzles",
+   "Combustion hardware",
+   "Transition pieces",
+   "Fuel system parts",
+   "Control system spares"
+  ],
+  "categorySlugs": [
+   "turbine-engine-components",
+   "hot-stock",
+   "fuel-system-components",
+   "avionics-components"
+  ]
+ },
+ {
+  "id": "cat-ge-frame-7ea",
+  "name": "GE Frame 7EA Turbine Parts",
+  "slug": "ge-frame-7ea",
+  "group": "Heavy-Duty Industrial Gas Turbines",
+  "maker": "GE",
+  "description": "Part-number sourcing for GE Frame 7EA turbines, including hot gas path hardware, combustion parts and controls.",
+  "intro": "The Frame 7EA is a GE heavy-duty gas turbine used in power plants. Combustion, hot gas path and major inspections drive most part requests.",
+  "partCount": 0,
+  "image": "/images/platforms/ge-frame-7ea.svg",
+  "icon": "cog",
+  "features": [
+   "Hot gas path parts",
+   "Combustion liners",
+   "Transition pieces",
+   "Fuel nozzles",
+   "Control spares"
+  ],
+  "categorySlugs": [
+   "turbine-engine-components",
+   "hot-stock",
+   "fuel-system-components",
+   "avionics-components"
+  ]
+ },
+ {
+  "id": "cat-solar",
+  "name": "Solar Turbines Parts",
+  "slug": "solar-turbines",
+  "group": "Heavy-Duty Gas Turbines",
+  "maker": "Solar Turbines",
+  "description": "Combustion liners, turbine blade sets, fuel nozzles, compressor rotors, bearing housings, lube oil pumps, fuel control modules, and turbine nozzle rings for Solar Taurus, Titan, Mars, and Saturn platforms.",
+  "intro": "Solar Turbines builds the Centaur, Taurus and Mars industrial gas turbine families, which are used widely in oil and gas and power service. Buyers should include the model and package serial number with every request.",
+  "partCount": 4560,
+  "image": "/images/categories/solar.jpg",
+  "icon": "settings",
+  "features": [
+   "Taurus 60 combustion liners",
+   "Titan 130 turbine blade sets",
+   "Mars 100 fuel nozzle assemblies",
+   "Taurus 70 compressor rotors",
+   "Saturn 20 turbine nozzle rings"
+  ],
+  "categorySlugs": [
+   "turbine-engine-components",
+   "hot-stock",
+   "fuel-system-components",
+   "avionics-components"
+  ]
+ },
+ {
+  "id": "cat-pt6a",
+  "name": "PT6A Turboprop Engine Parts",
+  "slug": "pt6a",
+  "group": "Aircraft Turboprop Engines",
+  "maker": "Pratt & Whitney Canada",
+  "description": "Part-number sourcing for PT6A turboprop engines, including hot section, accessory and fuel system components.",
+  "intro": "The PT6A is a Pratt & Whitney Canada turboprop family used widely in general aviation, regional and utility aircraft. Part requests should state the dash number, as hardware varies between series.",
+  "partCount": 0,
+  "image": "/images/platforms/pt6a.svg",
+  "icon": "plane",
+  "features": [
+   "Hot section parts",
+   "Fuel control components",
+   "Accessory gearbox parts",
+   "Bearings & seals",
+   "Starter-generators"
+  ],
+  "categorySlugs": [
+   "aircraft-engine-parts",
+   "engine-accessories",
+   "fuel-system-components",
+   "aircraft-consumables"
+  ]
+ },
+ {
+  "id": "cat-cfm56",
+  "name": "CFM56 Turbofan Engine Parts",
+  "slug": "cfm56",
+  "group": "Aircraft Turbofan Engines",
+  "maker": "CFM International",
+  "description": "Sourcing requests for CFM56 turbofan engine parts, including compressor and turbine hardware, seals and accessories.",
+  "intro": "The CFM56 is a turbofan engine family from CFM International used on many narrow-body aircraft. Engine series and configuration matter, so provide the dash number and the IPC reference.",
+  "partCount": 0,
+  "image": "/images/platforms/cfm56.svg",
+  "icon": "plane",
+  "features": [
+   "Compressor hardware",
+   "Turbine hardware",
+   "Seals & bearings",
+   "Fuel system parts",
+   "Engine accessories"
+  ],
+  "categorySlugs": [
+   "aircraft-engine-parts",
+   "engine-accessories",
+   "fuel-system-components",
+   "aircraft-consumables"
+  ]
+ },
+ {
+  "id": "cat-jt8d",
+  "name": "JT8D Turbofan Engine Parts",
+  "slug": "jt8d",
+  "group": "Aircraft Turbofan Engines",
+  "maker": "Pratt & Whitney",
+  "description": "Sourcing requests for JT8D engine parts, including compressor, combustion and turbine hardware.",
+  "intro": "The JT8D is a Pratt & Whitney turbofan family that powered many earlier narrow-body airliners and remains in service in some fleets. Supersession history is often important with this engine.",
+  "partCount": 0,
+  "image": "/images/platforms/jt8d.svg",
+  "icon": "plane",
+  "features": [
+   "Compressor hardware",
+   "Combustion parts",
+   "Turbine hardware",
+   "Fuel controls",
+   "Accessories"
+  ],
+  "categorySlugs": [
+   "aircraft-engine-parts",
+   "engine-accessories",
+   "fuel-system-components",
+   "aircraft-consumables"
+  ]
+ },
+ {
+  "id": "cat-t56",
+  "name": "T56 / 501-D Turboprop Parts",
+  "slug": "t56",
+  "group": "Aircraft Turboprop Engines",
+  "maker": "Rolls-Royce",
+  "description": "Sourcing enquiries for the Allison T56 and 501-D turboprop families, including hot section, gearbox and accessory components.",
+  "intro": "The T56 and its 501-D civil relative are turboprop engines originally developed by Allison and now supported by Rolls-Royce. They power military and some civil aircraft. Government buyers often work with NSNs and CAGE codes.",
+  "partCount": 0,
+  "image": "/images/platforms/t56.svg",
+  "icon": "plane",
+  "features": [
+   "Hot section hardware",
+   "Reduction gearbox parts",
+   "Fuel system parts",
+   "Accessories",
+   "Bearings & seals"
+  ],
+  "categorySlugs": [
+   "aircraft-engine-parts",
+   "engine-accessories",
+   "fuel-system-components",
+   "aircraft-consumables"
+  ]
+ },
+ {
+  "id": "cat-lm9000",
+  "name": "LM9000 Gas Turbine Parts",
+  "slug": "lm9000",
+  "group": "Aero-Derivative Gas Turbines",
+  "maker": "",
+  "description": "Stage 1 turbine blades, combustion section liners, compressor discharge seals, fuel injection nozzles, exhaust frames, and bearing supports for 65+ MW LM9000 platforms.",
+  "intro": "",
+  "partCount": 3210,
+  "image": "/images/categories/lm9000.jpg",
+  "icon": "plane",
+  "features": [
+   "Stage 1 turbine blades",
+   "Combustion section liners",
+   "Compressor discharge seals",
+   "Variable guide vane actuators",
+   "Thermocouple harness assemblies"
+  ],
+  "categorySlugs": [
+   "turbine-engine-components",
+   "engine-accessories",
+   "fuel-system-components",
+   "hot-stock"
+  ]
+ },
+ {
+  "id": "cat-lms100",
+  "name": "LMS100 Turbine Parts",
+  "slug": "lms100",
+  "group": "Aero-Derivative Gas Turbines",
+  "maker": "",
+  "description": "Intercooler core assemblies, power turbine blades, compressor bell mouths, fuel control valves, bearing housing kits, and lube oil filtration components for 100 MW class LMS100 engines.",
+  "intro": "",
+  "partCount": 2180,
+  "image": "/images/categories/lms100.jpg",
+  "icon": "plane",
+  "features": [
+   "Intercooler core assemblies",
+   "Power turbine blade sets",
+   "Fuel control valve assemblies",
+   "Bearing housing kits",
+   "Interstage seal assemblies"
+  ],
+  "categorySlugs": [
+   "turbine-engine-components",
+   "engine-accessories",
+   "fuel-system-components",
+   "hot-stock"
+  ]
+ },
+ {
+  "id": "cat-lm500",
+  "name": "LM500 Marine Turbine Parts",
+  "slug": "lm500",
+  "group": "Aero-Derivative Gas Turbines",
+  "maker": "",
+  "description": "Marine gas turbine components including compressor impellers, fuel nozzles, oil sump seals, turbine nozzle rings, reduction gear bearings, and exhaust collectors for 5 MW LM500 platforms.",
+  "intro": "",
+  "partCount": 1560,
+  "image": "/images/categories/lm500.jpg",
+  "icon": "anchor",
+  "features": [
+   "Compressor impeller assemblies",
+   "Fuel nozzle assemblies",
+   "Oil sump seal kits",
+   "Reduction gear bearing sets",
+   "Exhaust collector assemblies"
+  ],
+  "categorySlugs": [
+   "turbine-engine-components",
+   "engine-accessories",
+   "fuel-system-components",
+   "hot-stock"
+  ]
+ },
+ {
+  "id": "cat-lm1600",
+  "name": "LM1600 Industrial Turbine Parts",
+  "slug": "lm1600",
+  "group": "Aero-Derivative Gas Turbines",
+  "maker": "",
+  "description": "Compressor blades, turbine vanes, fuel manifolds, journal bearings, lube oil strainers, combustion seal rings, and accessory gearboxes for 15 MW class LM1600 turbines.",
+  "intro": "",
+  "partCount": 1340,
+  "image": "/images/categories/lm1600.jpg",
+  "icon": "plane",
+  "features": [
+   "Compressor blade sets",
+   "Turbine vane assemblies",
+   "Fuel manifold assemblies",
+   "Bearing assemblies",
+   "Accessory gearbox assemblies"
+  ],
+  "categorySlugs": [
+   "turbine-engine-components",
+   "engine-accessories",
+   "fuel-system-components",
+   "hot-stock"
+  ]
+ },
+ {
+  "id": "cat-ge-frame",
+  "name": "GE Frame 5/6/7/9 Parts",
+  "slug": "ge-frame-5-6-7-9",
+  "group": "Heavy-Duty Gas Turbines",
+  "maker": "",
+  "description": "Complete heavy-duty gas turbine parts for GE Frame 5, 6, 7, and 9 platforms including buckets, combustion liners, transition pieces, rotor blades, fuel nozzles, cross-fire tubes, and inlet guide vanes.",
+  "intro": "",
+  "partCount": 8720,
+  "image": "/images/categories/ge-frame.jpg",
+  "icon": "settings",
+  "features": [
+   "Stage 1 bucket assemblies",
+   "Combustion liner sets",
+   "Transition piece assemblies",
+   "Cross-fire tube assemblies",
+   "Inlet guide vane assemblies"
+  ],
+  "categorySlugs": [
+   "turbine-engine-components",
+   "hot-stock",
+   "fuel-system-components",
+   "avionics-components"
+  ]
+ },
+ {
+  "id": "cat-siemens",
+  "name": "Siemens SGT Parts",
+  "slug": "siemens",
+  "group": "Heavy-Duty Gas Turbines",
+  "maker": "",
+  "description": "Combustion liners, fuel nozzles, turbine blades, compressor vanes, power turbine discs, air intake filters, bearing assemblies, and lube oil coolers for Siemens SGT-100 through SGT-800 and SGT-A series.",
+  "intro": "",
+  "partCount": 6450,
+  "image": "/images/categories/siemens.jpg",
+  "icon": "settings",
+  "features": [
+   "SGT-400 combustion liners",
+   "SGT-600 fuel nozzle assemblies",
+   "SGT-700 turbine blade sets",
+   "SGT-800 compressor vanes",
+   "SGT-A45 power turbine discs"
+  ],
+  "categorySlugs": [
+   "turbine-engine-components",
+   "hot-stock",
+   "fuel-system-components",
+   "avionics-components"
+  ]
+ },
+ {
+  "id": "cat-alstom",
+  "name": "Alstom Gas Turbine Parts",
+  "slug": "alstom",
+  "group": "Heavy-Duty Gas Turbines",
+  "maker": "",
+  "description": "Combustion chambers, turbine blade sets, fuel nozzles, compressor stators, turbine inlet casings, heat recovery sections, and burner assemblies for Alstom GT8C2, GT11N2, GT13E2, GT24, and GT26 platforms.",
+  "intro": "",
+  "partCount": 3890,
+  "image": "/images/categories/alstom.jpg",
+  "icon": "settings",
+  "features": [
+   "GT13E2 combustion chambers",
+   "GT11N2 turbine blade sets",
+   "GT8C2 fuel nozzle assemblies",
+   "GT24 compressor stator vanes",
+   "GT26 fuel lance assemblies"
+  ],
+  "categorySlugs": [
+   "turbine-engine-components",
+   "hot-stock",
+   "fuel-system-components",
+   "avionics-components"
+  ]
+ },
+ {
+  "id": "cat-ansaldo",
+  "name": "Ansaldo Energia Parts",
+  "slug": "ansaldo",
+  "group": "Heavy-Duty Gas Turbines",
+  "maker": "",
+  "description": "Combustion liners, turbine blade assemblies, fuel nozzle sets, compressor stators, bearing housings, lube oil modules, transition pieces, and inlet guide vanes for Ansaldo AE64.3A, AE94.2, and AE94.3A turbines.",
+  "intro": "",
+  "partCount": 2740,
+  "image": "/images/categories/ansaldo.jpg",
+  "icon": "settings",
+  "features": [
+   "AE64.3A combustion liners",
+   "AE94.2 turbine blade assemblies",
+   "AE64.3A fuel nozzle sets",
+   "AE94.3A compressor stators",
+   "AE94.2 lube oil modules"
+  ],
+  "categorySlugs": [
+   "turbine-engine-components",
+   "hot-stock",
+   "fuel-system-components",
+   "avionics-components"
+  ]
+ },
+ {
+  "id": "cat-rolls-royce",
+  "name": "Rolls-Royce Turbine Parts",
+  "slug": "rolls-royce",
+  "group": "Heavy-Duty Gas Turbines",
+  "maker": "",
+  "description": "Turbine blades, combustion chambers, fuel systems, bearing assemblies, and control system components for Rolls-Royce industrial and marine gas turbines including Avon, RB211, Trent, and MT30 platforms.",
+  "intro": "",
+  "partCount": 3120,
+  "image": "/images/categories/rolls-royce.jpg",
+  "icon": "settings",
+  "features": [
+   "Avon turbine blades",
+   "RB211 combustion chambers",
+   "Trent fuel system components",
+   "MT30 bearing assemblies",
+   "Industrial control modules"
+  ],
+  "categorySlugs": [
+   "turbine-engine-components",
+   "hot-stock",
+   "fuel-system-components",
+   "avionics-components"
+  ]
+ },
+ {
+  "id": "cat-blades-nozzles",
+  "name": "Turbine Blades & Nozzles",
+  "slug": "blades-nozzles",
+  "group": "Turbine Hot Gas Path",
+  "maker": "",
+  "description": "Stage 1-4 turbine blades and nozzle guide vanes in various metallurgies including directionally solidified and single-crystal alloys. Complete shroud assemblies, dampers, and vane segments for all major OEM platforms.",
+  "intro": "",
+  "partCount": 12400,
+  "image": "/images/categories/blades.jpg",
+  "icon": "activity",
+  "features": [
+   "Stage 1-4 turbine blades",
+   "Nozzle guide vane assemblies",
+   "Single-crystal & DS alloys",
+   "Blade shroud assemblies",
+   "Vane segment sets"
+  ],
+  "categorySlugs": [
+   "turbine-engine-components",
+   "hot-stock"
+  ]
+ },
+ {
+  "id": "cat-combustion",
+  "name": "Combustion Systems",
+  "slug": "combustion",
+  "group": "Turbine Hot Gas Path",
+  "maker": "",
+  "description": "Combustion liner assemblies, cross-fire tubes, end covers, fuel nozzle tips, combustion baskets, primary and secondary zone liners, spark plug igniters, flame detectors, and combustion casing seal rings.",
+  "intro": "",
+  "partCount": 8930,
+  "image": "/images/categories/combustion.jpg",
+  "icon": "flame",
+  "features": [
+   "Combustion liner assemblies",
+   "Cross-fire tube assemblies",
+   "Fuel nozzle tip assemblies",
+   "Spark plug igniter assemblies",
+   "Flame detector sensor assemblies"
+  ],
+  "categorySlugs": [
+   "turbine-engine-components",
+   "hot-stock"
+  ]
+ },
+ {
+  "id": "cat-fuel-systems",
+  "name": "Fuel Systems & Injection",
+  "slug": "fuel-systems",
+  "group": "Turbine Hot Gas Path",
+  "maker": "",
+  "description": "High-pressure fuel pumps, metering valves, manifold distribution blocks, nozzle adapter gaskets, pressure regulators, duplex filter elements, line couplings, shut-off valve actuators, and flow dividers.",
+  "intro": "",
+  "partCount": 5670,
+  "image": "/images/categories/fuel-systems.jpg",
+  "icon": "fuel",
+  "features": [
+   "High-pressure fuel pump assemblies",
+   "Fuel metering valve assemblies",
+   "Fuel manifold distribution blocks",
+   "Fuel pressure regulator assemblies",
+   "Fuel shut-off valve actuators"
+  ],
+  "categorySlugs": [
+   "fuel-system-components",
+   "hot-stock"
+  ]
+ },
+ {
+  "id": "cat-transition",
+  "name": "Transition Pieces & Ducts",
+  "slug": "transition-pieces",
+  "group": "Turbine Hot Gas Path",
+  "maker": "",
+  "description": "Transition piece assemblies connecting combustors to turbine inlets, exhaust ducts, diffuser sections, and connecting hardware for can-annular combustion systems across all heavy-duty gas turbine frames.",
+  "intro": "",
+  "partCount": 2340,
+  "image": "/images/categories/transition.jpg",
+  "icon": "settings",
+  "features": [
+   "Transition piece assemblies",
+   "Exhaust diffuser sections",
+   "Connecting duct hardware",
+   "Cooling air seal assemblies",
+   "Expansion joint assemblies"
+  ],
+  "categorySlugs": [
+   "turbine-engine-components",
+   "hot-stock"
+  ]
+ },
+ {
+  "id": "cat-control-systems",
+  "name": "Speedtronic Control Systems",
+  "slug": "control-systems",
+  "group": "Control & Monitoring",
+  "maker": "",
+  "description": "GE Speedtronic Mark V, Mark VI, and Mark VIe control cards, I/O processors, power supplies, servo driver boards, relay modules, analog input modules, and safety over-ride boards for turbine control systems.",
+  "intro": "",
+  "partCount": 7890,
+  "image": "/images/categories/control-systems.jpg",
+  "icon": "cpu",
+  "features": [
+   "Mark V speedtronic control cards",
+   "Mark VI turbine controller modules",
+   "Mark VIe safety over-ride boards",
+   "EX2100 excitation control modules",
+   "I/O processor boards"
+  ],
+  "categorySlugs": [
+   "avionics-components",
+   "electrical-components"
+  ]
+ },
+ {
+  "id": "cat-bently-nevada",
+  "name": "Bently Nevada Monitoring",
+  "slug": "bently-nevada",
+  "group": "Control & Monitoring",
+  "maker": "",
+  "description": "Proximity probes, vibration monitors, interface modules, position monitors, extension cables, velocity sensors, temperature monitors, and power supply modules for Bently Nevada 3300 and 3500 series monitoring systems.",
+  "intro": "",
+  "partCount": 4560,
+  "image": "/images/categories/bently-nevada.jpg",
+  "icon": "radio",
+  "features": [
+   "3300 XL proximity probes",
+   "3500/42M vibration monitors",
+   "3500/20 interface modules",
+   "3300 position monitor systems",
+   "3500/15 power supply modules"
+  ],
+  "categorySlugs": [
+   "avionics-components"
+  ]
+ },
+ {
+  "id": "cat-sensors",
+  "name": "Sensors & Instrumentation",
+  "slug": "sensors",
+  "group": "Control & Monitoring",
+  "maker": "",
+  "description": "RTD temperature sensors, pressure transmitters, speed pick-up sensors, flame scanners, vibration accelerometers, thermocouple harnesses, level transmitters, flow meters, gas detectors, and position feedback sensors.",
+  "intro": "",
+  "partCount": 6811,
+  "image": "/images/categories/sensors.jpg",
+  "icon": "activity",
+  "features": [
+   "RTD temperature sensors",
+   "Pressure transmitter assemblies",
+   "Speed pick-up sensor assemblies",
+   "Flame scanner sensor assemblies",
+   "Thermocouple harness assemblies"
+  ],
+  "categorySlugs": [
+   "avionics-components"
+  ]
+ },
+ {
+  "id": "cat-actuators",
+  "name": "Actuators & Servo Valves",
+  "slug": "actuators",
+  "group": "Control & Monitoring",
+  "maker": "",
+  "description": "Hydraulic and pneumatic actuators, servo valves, electro-hydraulic converters, proportional control valves, and positioner assemblies for steam turbine and gas turbine inlet guide vane and fuel control applications.",
+  "intro": "",
+  "partCount": 3450,
+  "image": "/categories/actuators.jpg",
+  "icon": "settings",
+  "features": [
+   "Hydraulic actuator assemblies",
+   "Servo valve assemblies",
+   "Electro-hydraulic converters",
+   "Proportional control valves",
+   "Positioner feedback assemblies"
+  ],
+  "categorySlugs": [
+   "hydraulic-components"
+  ]
+ },
+ {
+  "id": "cat-bearings-seals",
+  "name": "Bearings & Seals",
+  "slug": "bearings-seals",
+  "group": "Rotating & Support Components",
+  "maker": "",
+  "description": "Tilting pad journal bearings, tapered land thrust bearings, carbon seal rings, labyrinth seal segments, bearing housing o-ring kits, oil deflector seals, bearing isolators, and ball bearing assemblies.",
+  "intro": "",
+  "partCount": 9230,
+  "image": "/images/categories/bearings.jpg",
+  "icon": "thermometer",
+  "features": [
+   "Tilting pad journal bearings",
+   "Tapered land thrust bearings",
+   "Carbon seal ring assemblies",
+   "Labyrinth seal segment sets",
+   "Bearing isolator seal rings"
+  ],
+  "categorySlugs": [
+   "engine-accessories",
+   "aircraft-consumables"
+  ]
+ },
+ {
+  "id": "cat-lube-oil",
+  "name": "Lube Oil & Cooling Systems",
+  "slug": "lube-oil",
+  "group": "Rotating & Support Components",
+  "maker": "",
+  "description": "Lube oil pumps, coolers, filter elements, strainers, scavenge pumps, oil level regulators, cooling fans, radiator cores, thermostatic valves, and oil mist eliminators for turbine lube oil systems.",
+  "intro": "",
+  "partCount": 4890,
+  "image": "/images/categories/lube-oil.jpg",
+  "icon": "settings",
+  "features": [
+   "Lube oil pump assemblies",
+   "Oil cooler core assemblies",
+   "Lube oil filter elements",
+   "Oil mist eliminator assemblies",
+   "Thermostatic valve assemblies"
+  ],
+  "categorySlugs": [
+   "engine-accessories",
+   "aircraft-consumables"
+  ]
+ },
+ {
+  "id": "cat-air-inlet",
+  "name": "Air Inlet & Filtration",
+  "slug": "air-inlet",
+  "group": "Rotating & Support Components",
+  "maker": "",
+  "description": "Air intake filter housings, filter elements, inlet ducting, silencer assemblies, evaporative cooling media, anti-icing systems, bell mouth assemblies, and compressor inlet screens for gas turbine air intake systems.",
+  "intro": "",
+  "partCount": 3210,
+  "image": "/images/categories/air-inlet.jpg",
+  "icon": "settings",
+  "features": [
+   "Air intake filter housings",
+   "Filter element assemblies",
+   "Inlet silencer assemblies",
+   "Evaporative cooling media",
+   "Anti-icing system components"
+  ],
+  "categorySlugs": [
+   "turbine-engine-components",
+   "aircraft-consumables"
+  ]
+ },
+ {
+  "id": "cat-ge-modules",
+  "name": "GE Modules & Accessories",
+  "slug": "ge-modules",
+  "group": "Control & Monitoring",
+  "maker": "",
+  "description": "GE turbine control modules including I/O processors, power supply modules, terminal boards, servo drivers, relay modules, pulse processors, and accessory components for Mark V, VI, and VIe distributed control systems.",
+  "intro": "",
+  "partCount": 5670,
+  "image": "/images/categories/ge-modules.jpg",
+  "icon": "cpu",
+  "features": [
+   "I/O processor modules",
+   "Power supply modules",
+   "Terminal board assemblies",
+   "Servo driver modules",
+   "Pulse processor modules"
+  ],
+  "categorySlugs": [
+   "avionics-components",
+   "electrical-components"
+  ]
+ },
+ {
+  "id": "cat-generator",
+  "name": "Generator & Excitation Parts",
+  "slug": "generator",
+  "group": "Power Generation & Auxiliary",
+  "maker": "",
+  "description": "Generator rotor windings, stator bars, excitation system modules, brushless exciters, AVR cards, rectifier assemblies, collector rings, and generator protection relays for turbine-driven generators.",
+  "intro": "",
+  "partCount": 4320,
+  "image": "/images/categories/generator.jpg",
+  "icon": "zap",
+  "features": [
+   "Generator rotor windings",
+   "Stator bar assemblies",
+   "Excitation system modules",
+   "AVR control cards",
+   "Generator protection relays"
+  ],
+  "categorySlugs": [
+   "electrical-components"
+  ]
+ },
+ {
+  "id": "cat-hrsg",
+  "name": "HRSG & Heat Recovery Parts",
+  "slug": "hrsg",
+  "group": "Power Generation & Auxiliary",
+  "maker": "",
+  "description": "Heat recovery steam generator components including economizer sections, evaporator coils, superheater assemblies, duct burners, diverter dampers, feedwater heaters, and steam drum internals for combined cycle plants.",
+  "intro": "",
+  "partCount": 2980,
+  "image": "/images/categories/hrsg.jpg",
+  "icon": "settings",
+  "features": [
+   "Economizer section assemblies",
+   "Evaporator coil assemblies",
+   "Superheater tube bundles",
+   "Duct burner assemblies",
+   "Diverter damper assemblies"
+  ],
+  "categorySlugs": [
+   "turbine-engine-components"
+  ]
+ },
+ {
+  "id": "cat-protection",
+  "name": "Protection & Safety Systems",
+  "slug": "protection-systems",
+  "group": "Control & Monitoring",
+  "maker": "",
+  "description": "Turbine protection relays, emergency shutdown systems, overspeed protection devices, fire detection systems, gas detection sensors, vibration trip modules, and safety instrumented system components.",
+  "intro": "",
+  "partCount": 3450,
+  "image": "/images/categories/protection.jpg",
+  "icon": "shield",
+  "features": [
+   "Turbine protection relays",
+   "Emergency shutdown systems",
+   "Overspeed protection devices",
+   "Fire detection system components",
+   "Safety instrumented system modules"
+  ],
+  "categorySlugs": [
+   "avionics-components",
+   "electrical-components"
+  ]
+ },
+ {
+  "id": "cat-nsn-parts",
+  "name": "NSN-Referenced Parts",
+  "slug": "nsn-parts",
+  "group": "Procurement Services",
+  "maker": "",
+  "description": "NATO Stock Number (NSN) referenced parts with full traceability and mil-spec compliance. Covers aircraft, marine, and industrial turbine applications with 13-digit NSN identification and complete documentation.",
+  "intro": "",
+  "partCount": 15600,
+  "image": "/images/categories/nsn.jpg",
+  "icon": "hash",
+  "features": [
+   "Full NSN traceability",
+   "Mil-spec compliance",
+   "Complete documentation",
+   "Cross-reference capability",
+   "Global NSN coverage"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts",
+   "turbine-engine-components",
+   "aircraft-consumables"
+  ]
+ },
+ {
+  "id": "cat-cage-parts",
+  "name": "CAGE Code Parts",
+  "slug": "cage-code",
+  "group": "Procurement Services",
+  "maker": "",
+  "description": "Commercial and Government Entity (CAGE) code referenced parts from qualified manufacturers. Each part is traceable to its original CAGE code with full certification and conformance documentation.",
+  "intro": "",
+  "partCount": 12300,
+  "image": "/images/categories/cage.jpg",
+  "icon": "badgecheck",
+  "features": [
+   "CAGE code traceability",
+   "Manufacturer verification",
+   "Full certification docs",
+   "Government-compliant",
+   "DLA/DoD referenced parts"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts",
+   "turbine-engine-components",
+   "aircraft-consumables"
+  ]
+ },
+ {
+  "id": "cat-obsolete",
+  "name": "Obsolete & Legacy Parts",
+  "slug": "obsolete-parts",
+  "group": "Procurement Services",
+  "maker": "",
+  "description": "Hard-to-find and discontinued turbine parts for legacy platforms including older Speedtronic components, discontinued combustion hardware, obsolete Mark V cards, and legacy control system modules.",
+  "intro": "",
+  "partCount": 8900,
+  "image": "/images/categories/obsolete.jpg",
+  "icon": "package",
+  "features": [
+   "Discontinued part sourcing",
+   "Legacy control system parts",
+   "Obsolete combustion hardware",
+   "Hard-to-find components",
+   "Global supplier network search"
+  ],
+  "categorySlugs": [
+   "turbine-engine-components",
+   "avionics-components",
+   "hot-stock"
+  ]
+ },
+ {
+  "id": "cat-hot-stock",
+  "name": "Hot Stock / Quick-Ship Items",
+  "slug": "hot-stock",
+  "group": "Procurement Services",
+  "maker": "",
+  "description": "High-demand turbine parts available for immediate dispatch. Pre-inspected, fully documented, and ready to ship within 24 hours. Covers all major OEM platforms and part categories for urgent requirements.",
+  "intro": "",
+  "partCount": 4500,
+  "image": "/images/categories/hot-stock.jpg",
+  "icon": "zap",
+  "features": [
+   "24-hour dispatch ready",
+   "Pre-inspected inventory",
+   "Full documentation included",
+   "All OEM platforms covered",
+   "Priority handling & shipping"
+  ],
+  "categorySlugs": [
+   "hot-stock"
+  ]
+ },
+ {
+  "id": "cat-cross-ref",
+  "name": "Cross-Reference Parts",
+  "slug": "cross-reference",
+  "group": "Procurement Services",
+  "maker": "",
+  "description": "Cross-reference parts interchangeable across multiple OEM specifications. Find equivalent parts from different manufacturers with guaranteed fit, form, and function compatibility for turbine maintenance and repair.",
+  "intro": "",
+  "partCount": 7800,
+  "image": "/images/categories/cross-ref.jpg",
+  "icon": "search",
+  "features": [
+   "OEM cross-reference data",
+   "Interchangeability verified",
+   "Form-fit-function guaranteed",
+   "Multi-manufacturer equivalents",
+   "Complete spec documentation"
+  ],
+  "categorySlugs": [
+   "turbine-engine-components",
+   "aircraft-engine-parts",
+   "engine-accessories"
+  ]
+ },
+ {
+  "id": "cat-av-001",
+  "name": "AADF Testers / Simulators",
+  "slug": "av-aadf-testers-simulators",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "AADF Testers / Simulators — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 1477,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "radio",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-002",
+  "name": "ADS-B Testers / UAT Test Sets",
+  "slug": "av-ads-b-testers-uat-test-sets",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "ADS-B Testers / UAT Test Sets — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 214,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "activity",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-003",
+  "name": "Air Data Test Sets",
+  "slug": "av-air-data-test-sets",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Air Data Test Sets — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 695,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "settings",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-004",
+  "name": "Aircraft Environmental Control",
+  "slug": "av-aircraft-environmental-control",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Aircraft Environmental Control — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 531,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "zap",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-005",
+  "name": "Altimeter Test Sets",
+  "slug": "av-altimeter-test-sets",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Altimeter Test Sets — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 1174,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "shield",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-006",
+  "name": "Altitude Encoders / Testers",
+  "slug": "av-altitude-encoders-testers",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Altitude Encoders / Testers — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 499,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "cpu",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-007",
+  "name": "Antenna Analyzers",
+  "slug": "av-antenna-analyzers",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Antenna Analyzers — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 808,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "thermometer",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-008",
+  "name": "Automated Test (ATE) Sets",
+  "slug": "av-automated-test-ate-sets",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Automated Test (ATE) Sets — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 473,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "package",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-009",
+  "name": "Autopilot Test Sets",
+  "slug": "av-autopilot-test-sets",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Autopilot Test Sets — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 218,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "search",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-010",
+  "name": "Avionics",
+  "slug": "av-avionics",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Avionics — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 496,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "hash",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts",
+   "avionics-components"
+  ]
+ },
+ {
+  "id": "cat-av-011",
+  "name": "Balancer / Analyzers",
+  "slug": "av-balancer-analyzers",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Balancer / Analyzers — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 1186,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "fuel",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-012",
+  "name": "Battery Charger Analyzer",
+  "slug": "av-battery-charger-analyzer",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Battery Charger Analyzer — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 400,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "plane",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-013",
+  "name": "Bonding Meters / Resistance Testers",
+  "slug": "av-bonding-meters-resistance-testers",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Bonding Meters / Resistance Testers — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 1447,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "radio",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-014",
+  "name": "Borescope / Fiberscope Test Sets",
+  "slug": "av-borescope-fiberscope-test-sets",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Borescope / Fiberscope Test Sets — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 809,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "activity",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-015",
+  "name": "Cable Tester / TDR Test Sets",
+  "slug": "av-cable-tester-tdr-test-sets",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Cable Tester / TDR Test Sets — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 1117,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "settings",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-016",
+  "name": "Calibration Testers",
+  "slug": "av-calibration-testers",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Calibration Testers — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 1433,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "zap",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-017",
+  "name": "Chromameters & Spectroradiometers",
+  "slug": "av-chromameters-spectroradiometers",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Chromameters & Spectroradiometers — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 1487,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "shield",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-018",
+  "name": "Circuit Board Testers / Trackers",
+  "slug": "av-circuit-board-testers-trackers",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Circuit Board Testers / Trackers — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 815,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "cpu",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-019",
+  "name": "Comm Service Monitors",
+  "slug": "av-comm-service-monitors",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Comm Service Monitors — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 1034,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "thermometer",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-020",
+  "name": "Connectors / Fitting / Adapters",
+  "slug": "av-connectors-fitting-adapters",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Connectors / Fitting / Adapters — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 754,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "package",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts",
+   "aircraft-consumables"
+  ]
+ },
+ {
+  "id": "cat-av-021",
+  "name": "Crimping Tools",
+  "slug": "av-crimping-tools",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Crimping Tools — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 1357,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "search",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts",
+   "aircraft-consumables"
+  ]
+ },
+ {
+  "id": "cat-av-022",
+  "name": "Databus Analyzers / Testers",
+  "slug": "av-databus-analyzers-testers",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Databus Analyzers / Testers — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 240,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "hash",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-023",
+  "name": "DME Testers",
+  "slug": "av-dme-testers",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "DME Testers — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 1403,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "fuel",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-024",
+  "name": "Eddy Current Testers",
+  "slug": "av-eddy-current-testers",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Eddy Current Testers — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 813,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "plane",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-025",
+  "name": "ELT Testers",
+  "slug": "av-elt-testers",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "ELT Testers — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 1458,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "radio",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-026",
+  "name": "Engine Test Sets",
+  "slug": "av-engine-test-sets",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Engine Test Sets — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 1225,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "activity",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts",
+   "aircraft-engine-parts"
+  ]
+ },
+ {
+  "id": "cat-av-027",
+  "name": "FDR / CVR Flight Recorders",
+  "slug": "av-fdr-cvr-flight-recorders",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "FDR / CVR Flight Recorders — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 1127,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "settings",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts",
+   "avionics-components"
+  ]
+ },
+ {
+  "id": "cat-av-028",
+  "name": "Flight Control Testers",
+  "slug": "av-flight-control-testers",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Flight Control Testers — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 830,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "zap",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-029",
+  "name": "Flight Data Readouts",
+  "slug": "av-flight-data-readouts",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Flight Data Readouts — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 784,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "shield",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-030",
+  "name": "Flight Management Computer",
+  "slug": "av-flight-management-computer",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Flight Management Computer — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 633,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "cpu",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts",
+   "avionics-components"
+  ]
+ },
+ {
+  "id": "cat-av-031",
+  "name": "Frequency / Universal Counter Units",
+  "slug": "av-frequency-universal-counter-units",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Frequency / Universal Counter Units — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 1441,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "thermometer",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-032",
+  "name": "Fuel Quantity Testers",
+  "slug": "av-fuel-quantity-testers",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Fuel Quantity Testers — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 1295,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "package",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts",
+   "fuel-system-components"
+  ]
+ },
+ {
+  "id": "cat-av-033",
+  "name": "GPS and GNSS Receivers",
+  "slug": "av-gps-and-gnss-receivers",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "GPS and GNSS Receivers — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 802,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "search",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-034",
+  "name": "GPS Satellite Simulators",
+  "slug": "av-gps-satellite-simulators",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "GPS Satellite Simulators — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 1352,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "hash",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-035",
+  "name": "GPS Test Sets",
+  "slug": "av-gps-test-sets",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "GPS Test Sets — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 531,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "fuel",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-036",
+  "name": "Ground Station Simulators",
+  "slug": "av-ground-station-simulators",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Ground Station Simulators — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 294,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "plane",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-037",
+  "name": "Ground Test Equipment",
+  "slug": "av-ground-test-equipment",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Ground Test Equipment — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 1502,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "radio",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-038",
+  "name": "Hand Tools",
+  "slug": "av-hand-tools",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Hand Tools — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 711,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "activity",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts",
+   "aircraft-consumables"
+  ]
+ },
+ {
+  "id": "cat-av-039",
+  "name": "Headset Testers",
+  "slug": "av-headset-testers",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Headset Testers — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 581,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "settings",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-040",
+  "name": "Hot Bonders",
+  "slug": "av-hot-bonders",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Hot Bonders — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 542,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "zap",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-041",
+  "name": "Insulation / Continuity Testers",
+  "slug": "av-insulation-continuity-testers",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Insulation / Continuity Testers — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 722,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "shield",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-042",
+  "name": "Landing Gear Test Sets",
+  "slug": "av-landing-gear-test-sets",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Landing Gear Test Sets — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 957,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "cpu",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts",
+   "landing-gear-components"
+  ]
+ },
+ {
+  "id": "cat-av-043",
+  "name": "Laser Wire Markers / Strippers",
+  "slug": "av-laser-wire-markers-strippers",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Laser Wire Markers / Strippers — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 242,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "thermometer",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-044",
+  "name": "Leak Testers",
+  "slug": "av-leak-testers",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Leak Testers — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 1021,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "package",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-045",
+  "name": "Loop Resistance Testers (LRT)",
+  "slug": "av-loop-resistance-testers-lrt",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Loop Resistance Testers (LRT) — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 539,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "search",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-046",
+  "name": "Megohmmeter",
+  "slug": "av-megohmmeter",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Megohmmeter — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 1236,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "hash",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-047",
+  "name": "Microwave Simulator / Analyzers",
+  "slug": "av-microwave-simulator-analyzers",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Microwave Simulator / Analyzers — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 1608,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "fuel",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-048",
+  "name": "Multifunction Flightline Test Set",
+  "slug": "av-multifunction-flightline-test-set",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Multifunction Flightline Test Set — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 1622,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "plane",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-049",
+  "name": "Multimeters",
+  "slug": "av-multimeters",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Multimeters — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 1535,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "radio",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-050",
+  "name": "NAV/COMM Test Sets",
+  "slug": "av-nav-comm-test-sets",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "NAV/COMM Test Sets — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 1022,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "activity",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-051",
+  "name": "NDT Inspection Systems",
+  "slug": "av-ndt-inspection-systems",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "NDT Inspection Systems — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 1610,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "settings",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-052",
+  "name": "Onboard Flight Data System",
+  "slug": "av-onboard-flight-data-system",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Onboard Flight Data System — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 1369,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "zap",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts",
+   "avionics-components"
+  ]
+ },
+ {
+  "id": "cat-av-053",
+  "name": "Optical Time Domain Reflectometers",
+  "slug": "av-optical-time-domain-reflectometers",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Optical Time Domain Reflectometers — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 1158,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "shield",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-054",
+  "name": "Oscilloscope",
+  "slug": "av-oscilloscope",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Oscilloscope — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 1304,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "cpu",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-055",
+  "name": "Parts & Accessories",
+  "slug": "av-parts-accessories",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Parts & Accessories — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 464,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "thermometer",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-056",
+  "name": "Pitot Static Adapters",
+  "slug": "av-pitot-static-adapters",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Pitot Static Adapters — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 565,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "package",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-057",
+  "name": "Pitot Static Testers",
+  "slug": "av-pitot-static-testers",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Pitot Static Testers — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 823,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "search",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-058",
+  "name": "Portable Data Loader / Transfer Interface Units",
+  "slug": "av-portable-data-loader-transfer-interface-units",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Portable Data Loader / Transfer Interface Units — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 615,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "hash",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-059",
+  "name": "Portable Load Banks",
+  "slug": "av-portable-load-banks",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Portable Load Banks — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 827,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "fuel",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-060",
+  "name": "Power Analyzers",
+  "slug": "av-power-analyzers",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Power Analyzers — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 1106,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "plane",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-061",
+  "name": "Power Supply / Starters",
+  "slug": "av-power-supply-starters",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Power Supply / Starters — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 1203,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "radio",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts",
+   "engine-accessories",
+   "electrical-components"
+  ]
+ },
+ {
+  "id": "cat-av-062",
+  "name": "Precision Track Selector",
+  "slug": "av-precision-track-selector",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Precision Track Selector — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 932,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "activity",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-063",
+  "name": "Pressure Testers",
+  "slug": "av-pressure-testers",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Pressure Testers — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 628,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "settings",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-064",
+  "name": "Purging System",
+  "slug": "av-purging-system",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Purging System — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 601,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "zap",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-065",
+  "name": "Quick Access Recorders",
+  "slug": "av-quick-access-recorders",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Quick Access Recorders — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 642,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "shield",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts",
+   "avionics-components"
+  ]
+ },
+ {
+  "id": "cat-av-066",
+  "name": "Radar Altimeters",
+  "slug": "av-radar-altimeters",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Radar Altimeters — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 415,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "cpu",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-067",
+  "name": "Radar Test Sets",
+  "slug": "av-radar-test-sets",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Radar Test Sets — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 566,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "thermometer",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-068",
+  "name": "RF Wattmeters",
+  "slug": "av-rf-wattmeters",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "RF Wattmeters — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 1049,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "package",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-069",
+  "name": "SELCAL Test Sets",
+  "slug": "av-selcal-test-sets",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "SELCAL Test Sets — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 265,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "search",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-070",
+  "name": "Sight Compasses",
+  "slug": "av-sight-compasses",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Sight Compasses — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 1163,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "hash",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-071",
+  "name": "Signal Generator",
+  "slug": "av-signal-generator",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Signal Generator — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 811,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "fuel",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-072",
+  "name": "Spectrum / Network Analyzers",
+  "slug": "av-spectrum-network-analyzers",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Spectrum / Network Analyzers — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 351,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "plane",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-073",
+  "name": "Stormscope Analyzers",
+  "slug": "av-stormscope-analyzers",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Stormscope Analyzers — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 529,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "radio",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-074",
+  "name": "Strobe Light Testers / Measuring Guns",
+  "slug": "av-strobe-light-testers-measuring-guns",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Strobe Light Testers / Measuring Guns — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 1011,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "activity",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-075",
+  "name": "Swaging Machine",
+  "slug": "av-swaging-machine",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Swaging Machine — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 649,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "settings",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-076",
+  "name": "TACAN Testers",
+  "slug": "av-tacan-testers",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "TACAN Testers — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 1614,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "zap",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-077",
+  "name": "Tachometers",
+  "slug": "av-tachometers",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Tachometers — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 1336,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "shield",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-078",
+  "name": "TCAS Test Sets",
+  "slug": "av-tcas-test-sets",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "TCAS Test Sets — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 1618,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "cpu",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-079",
+  "name": "Temperature Test Sets",
+  "slug": "av-temperature-test-sets",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Temperature Test Sets — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 691,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "thermometer",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-080",
+  "name": "Tensiometer Test Sets",
+  "slug": "av-tensiometer-test-sets",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Tensiometer Test Sets — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 689,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "package",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-081",
+  "name": "Test Equipment",
+  "slug": "av-test-equipment",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Test Equipment — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 1100,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "search",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-082",
+  "name": "Thermometers / Temperature Sensors",
+  "slug": "av-thermometers-temperature-sensors",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Thermometers / Temperature Sensors — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 1354,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "hash",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-083",
+  "name": "Tooling",
+  "slug": "av-tooling",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Tooling — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 376,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "fuel",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-084",
+  "name": "Torque Wrenches",
+  "slug": "av-torque-wrenches",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Torque Wrenches — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 1675,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "plane",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts",
+   "aircraft-consumables"
+  ]
+ },
+ {
+  "id": "cat-av-085",
+  "name": "Transponder / ADS-B Test Sets",
+  "slug": "av-transponder-ads-b-test-sets",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Transponder / ADS-B Test Sets — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 208,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "radio",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-086",
+  "name": "ULB / Ultrasonic Test Sets",
+  "slug": "av-ulb-ultrasonic-test-sets",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "ULB / Ultrasonic Test Sets — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 1408,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "activity",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-087",
+  "name": "Vibration Analyzer / Balancer Test Sets",
+  "slug": "av-vibration-analyzer-balancer-test-sets",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Vibration Analyzer / Balancer Test Sets — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 1409,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "settings",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-088",
+  "name": "Visual Fault Locator",
+  "slug": "av-visual-fault-locator",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Visual Fault Locator — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 1081,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "zap",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-av-089",
+  "name": "Wire & Cable Testers",
+  "slug": "av-wire-cable-testers",
+  "group": "Aviation Test Equipment",
+  "maker": "",
+  "description": "Wire & Cable Testers — Buy, rent, or lease new and refurbished units from leading manufacturers. Certified, calibrated, and ready for immediate deployment.",
+  "intro": "",
+  "partCount": 1359,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "shield",
+  "features": [
+   "New & refurbished units available",
+   "FAA-certified calibration included",
+   "Global shipping to 150+ countries",
+   "Rent / lease / buy options",
+   "Trade-in accepted"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts"
+  ]
+ },
+ {
+  "id": "cat-turbine-parts",
+  "name": "Turbine Parts",
+  "slug": "turbine-parts",
+  "group": "Turbine Spare Parts",
+  "maker": "",
+  "description": "Hot gas path blades, combustion components, turbine assemblies and rotating parts for industrial and aero-derivative gas turbines.",
+  "intro": "",
+  "partCount": 25665,
+  "image": "/images/categories/hot-gas-path.jpg",
+  "icon": "flame",
+  "features": [
+   "Hot gas path blades & nozzles",
+   "Combustion liners & transition pieces",
+   "Turbine discs & assemblies",
+   "Fasteners & hardware",
+   "OEM part-number cross-reference"
+  ],
+  "categorySlugs": [
+   "turbine-engine-components",
+   "hot-stock"
+  ]
+ },
+ {
+  "id": "cat-compressor-parts",
+  "name": "Compressors & Pumps",
+  "slug": "compressor-parts",
+  "group": "Turbine Spare Parts",
+  "maker": "",
+  "description": "Compressor elements, impellers, casings, air compressors, pumps and overhaul kits for turbine auxiliary systems.",
+  "intro": "",
+  "partCount": 1287,
+  "image": "/images/part-turbofan.jpg",
+  "icon": "cog",
+  "features": [
+   "Compressor blades & impellers",
+   "Pump casings & rotors",
+   "Air compressor components",
+   "Overhaul & repair kits",
+   "Regulators & thermostats"
+  ],
+  "categorySlugs": [
+   "turbine-engine-components",
+   "engine-accessories"
+  ]
+ },
+ {
+  "id": "cat-valves-actuators",
+  "name": "Valves & Actuators",
+  "slug": "valves-actuators",
+  "group": "Turbine Spare Parts",
+  "maker": "",
+  "description": "Control valves, solenoid valves, relief devices, positioners, actuators and flow-control components for turbine systems.",
+  "intro": "",
+  "partCount": 1514,
+  "image": "/images/categories/fuel-systems.jpg",
+  "icon": "sliders",
+  "features": [
+   "Control & throttle valves",
+   "Solenoid and relief valves",
+   "Valve positioners & controllers",
+   "Actuators & air cylinders",
+   "Valve repair kits"
+  ],
+  "categorySlugs": [
+   "hydraulic-components",
+   "fuel-system-components"
+  ]
+ },
+ {
+  "id": "cat-automation-controls",
+  "name": "Automation & Controls",
+  "slug": "automation-controls",
+  "group": "Turbine Spare Parts",
+  "maker": "",
+  "description": "PLCs, control cards, drives, relays, protection systems, monitoring panels and industrial networking for turbine plants.",
+  "intro": "",
+  "partCount": 5372,
+  "image": "/images/categories/control-systems.jpg",
+  "icon": "cpu",
+  "features": [
+   "PLCs & I/O modules",
+   "Variable frequency drives",
+   "Protection relays & governors",
+   "Monitoring & vibration systems",
+   "HMI terminals & industrial switches"
+  ],
+  "categorySlugs": [
+   "avionics-components",
+   "electrical-components"
+  ]
+ },
+ {
+  "id": "cat-instrumentation",
+  "name": "Instrumentation",
+  "slug": "instrumentation",
+  "group": "Turbine Spare Parts",
+  "maker": "",
+  "description": "Probes, sensors, transmitters, gauges, flow meters, analysers and flame detection equipment for turbine monitoring.",
+  "intro": "",
+  "partCount": 5948,
+  "image": "/images/categories/sensors.jpg",
+  "icon": "gauge",
+  "features": [
+   "Proximity probes & sensors",
+   "Pressure & temperature transmitters",
+   "Flow measurement devices",
+   "Gas analysers & detectors",
+   "Flame scanners & gauges"
+  ],
+  "categorySlugs": [
+   "avionics-components"
+  ]
+ },
+ {
+  "id": "cat-electrical-motors",
+  "name": "Electrical & Motors",
+  "slug": "electrical-motors",
+  "group": "Turbine Spare Parts",
+  "maker": "",
+  "description": "Electric motors, breakers, contactors, transformers, batteries, chargers and power supplies for turbine auxiliaries.",
+  "intro": "",
+  "partCount": 792,
+  "image": "/images/categories/generator.jpg",
+  "icon": "zap",
+  "features": [
+   "AC & DC motors",
+   "Circuit breakers & MCCBs",
+   "Contactors & starters",
+   "Transformers & batteries",
+   "Power supplies & electrical components"
+  ],
+  "categorySlugs": [
+   "electrical-components"
+  ]
+ },
+ {
+  "id": "cat-mechanical-transmission-bearings",
+  "name": "Mechanical Power Transmission",
+  "slug": "mechanical-transmission-bearings",
+  "group": "Turbine Spare Parts",
+  "maker": "",
+  "description": "Bearings, gearboxes, couplings, reducers, shafts and conveyor components for turbine drive trains.",
+  "intro": "",
+  "partCount": 5787,
+  "image": "/images/categories/bearings.jpg",
+  "icon": "rotate",
+  "features": [
+   "Rolling element bearings",
+   "Gearboxes & gear units",
+   "Flexible & rigid couplings",
+   "Shafts & locking hardware",
+   "Conveyor drive components"
+  ],
+  "categorySlugs": [
+   "engine-accessories"
+  ]
+ },
+ {
+  "id": "cat-seals-filters",
+  "name": "Seals, Filters & Consumables",
+  "slug": "seals-filters",
+  "group": "Turbine Spare Parts",
+  "maker": "",
+  "description": "Filters, filter elements, seals, gaskets, O-rings, service kits and lubricants for turbine maintenance.",
+  "intro": "",
+  "partCount": 4465,
+  "image": "/images/categories/lube-oil.jpg",
+  "icon": "shield",
+  "features": [
+   "Air, oil & fuel filters",
+   "Filter elements & cartridges",
+   "Seals, gaskets & O-rings",
+   "Service & maintenance kits",
+   "Fluids & lubricants"
+  ],
+  "categorySlugs": [
+   "aircraft-consumables"
+  ]
+ },
+ {
+  "id": "cat-piping-fittings",
+  "name": "Piping & Fittings",
+  "slug": "piping-fittings",
+  "group": "Turbine Spare Parts",
+  "maker": "",
+  "description": "Tube fittings, unions, adapters, nipples, ferrules, bulkheads and instrument piping for turbine installations.",
+  "intro": "",
+  "partCount": 2462,
+  "image": "/images/categories/air-inlet.jpg",
+  "icon": "pipette",
+  "features": [
+   "Tube fittings & unions",
+   "Adapters & bulkhead connectors",
+   "Tees, nipples & bushings",
+   "Ferrules & compression fittings",
+   "Instrument piping components"
+  ],
+  "categorySlugs": [
+   "aircraft-consumables",
+   "fuel-system-components"
+  ]
+ },
+ {
+  "id": "cat-speed-sensors-tachometers",
+  "name": "Speed Sensors & Tachometers",
+  "slug": "speed-sensors-tachometers",
+  "group": "Turbine Spare Parts",
+  "maker": "",
+  "description": "Magnetic and Hall-effect speed sensors, tachometer transducers, passive speed pick-ups, bi-directional sensors, and Tachtrol / TachPak tachometer systems for turbine and rotating-equipment speed monitoring.",
+  "intro": "",
+  "partCount": 263,
+  "image": "/images/categories/sensors.jpg",
+  "icon": "gauge",
+  "features": [
+   "Tachometer transducers",
+   "Passive speed sensors",
+   "Hall-effect speed sensors",
+   "Bi-directional (BH series) sensors",
+   "Tachtrol & TachPak systems"
+  ],
+  "categorySlugs": [
+   "avionics-components"
+  ]
+ },
+ {
+  "id": "cat-analyzer-optics",
+  "name": "Analyzer Optics & Light Sources",
+  "slug": "analyzer-optics",
+  "group": "Turbine Spare Parts",
+  "maker": "",
+  "description": "Windows, lenses, mirrors, apertures, spacer cells, lamps, photomultiplier tubes, and photodiode assemblies for process analyzer optical benches and sample cells.",
+  "intro": "",
+  "partCount": 66,
+  "image": "/images/categories/sensors.jpg",
+  "icon": "search",
+  "features": [
+   "Quartz & silica windows",
+   "Lenses, mirrors & apertures",
+   "Spacer cells & cell bodies",
+   "Xenon, mercury & cadmium lamps",
+   "Photomultiplier tubes & photodiodes"
+  ],
+  "categorySlugs": [
+   "avionics-components"
+  ]
+ },
+ {
+  "id": "cat-analyzer-sample-systems",
+  "name": "Analyzer Sample Systems & Conditioning",
+  "slug": "analyzer-sample-systems",
+  "group": "Turbine Spare Parts",
+  "maker": "",
+  "description": "Sample conditioning and calibration parts for process analyzers: dryers, moisture generators, aspirators, capillary sets, flow restrictors, separators, manifolds, and calibration gas kits.",
+  "intro": "",
+  "partCount": 59,
+  "image": "/images/categories/fuel-systems.jpg",
+  "icon": "fuel",
+  "features": [
+   "Dryers & moisture generators",
+   "Aspirators & capillary sets",
+   "Flow restrictors & manifolds",
+   "Liquid separators & traps",
+   "Calibration gas kits & cylinders"
+  ],
+  "categorySlugs": [
+   "avionics-components"
+  ]
+ },
+ {
+  "id": "cat-fasteners-hardware",
+  "name": "Fasteners & Hardware",
+  "slug": "fasteners-hardware",
+  "group": "Turbine Spare Parts",
+  "maker": "",
+  "description": "Screws, set screws, washers, locknuts, springs, retaining clips, mounting brackets, housings, spacers, and inserts for turbine and instrument assemblies.",
+  "intro": "",
+  "partCount": 28,
+  "image": "/images/categories/bearings.jpg",
+  "icon": "settings",
+  "features": [
+   "Screws & set screws",
+   "Washers & locknuts",
+   "Springs & retaining clips",
+   "Mounting brackets & housings",
+   "Spacers & inserts"
+  ],
+  "categorySlugs": [
+   "aircraft-consumables"
+  ]
+ },
+ {
+  "id": "cat-aerospace-defense",
+  "name": "Aerospace & Defense Components",
+  "slug": "aerospace-defense-components",
+  "group": "Turbine Spare Parts",
+  "maker": "",
+  "description": "Aerodyne Controls centrifuge assemblies, free-fall, shut-off and linear acceleration switches, rail launchers, and TO-5 / TO-18 extended components for aerospace, marine and defense applications.",
+  "intro": "",
+  "partCount": 10,
+  "image": "/images/categories/aviation-test.jpg",
+  "icon": "plane",
+  "features": [
+   "Centrifuge assemblies",
+   "Free-fall & shut-off switches",
+   "Linear acceleration switch assemblies",
+   "Rail launcher assemblies",
+   "TO-5 / TO-18 extended components"
+  ],
+  "categorySlugs": [
+   "aircraft-spare-parts",
+   "avionics-components"
+  ]
+ },
+ {
+  "id": "cat-heaters-thermal",
+  "name": "Heaters & Thermal Control",
+  "slug": "heaters-thermal-control",
+  "group": "Turbine Spare Parts",
+  "maker": "",
+  "description": "Cartridge and ATEX heaters, heat trace kits, thermostats, over-temperature switches, Peltier coolers, cooling fans, and thermal insulation for analyzer ovens, sample lines and enclosures.",
+  "intro": "",
+  "partCount": 28,
+  "image": "/images/categories/lube-oil.jpg",
+  "icon": "thermometer",
+  "features": [
+   "Cartridge & ATEX heaters",
+   "Heat trace replacement kits",
+   "Thermostats & over-temp switches",
+   "Peltier coolers & cooling fans",
+   "Thermal compound & insulation"
+  ],
+  "categorySlugs": [
+   "electrical-components"
+  ]
+ }
+]

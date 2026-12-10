@@ -1,0 +1,820 @@
+[
+  {
+    "name": "GE",
+    "count": 38006,
+    "group": "Turbines & Power Generation",
+    "categories": [
+      "Turbine Parts",
+      "Seals, Filters & Consumables",
+      "Instrumentation",
+      "Piping & Fittings",
+      "Automation & Controls",
+      "Mechanical Power Transmission",
+      "Valves & Actuators",
+      "Electrical & Motors",
+      "Compressors & Pumps"
+    ],
+    "description": "Genuine and OEM-equivalent GE spare parts for gas turbines, compressors and industrial plant, sourced and verified by AGO Aviation.",
+    "slug": "ge",
+    "aliases": [
+      "GE Aviation",
+      "GE Digital / GE Vernova",
+      "GE Power",
+      "GE Power Services"
+    ],
+    "appCounts": {
+      "app1": 38006,
+      "app2": 37106
+    },
+    "apps": [
+      "app1",
+      "app2"
+    ]
+  },
+  {
+    "name": "Flender",
+    "count": 4563,
+    "group": "Rotating Equipment",
+    "categories": [
+      "Mechanical Power Transmission",
+      "Turbine Parts",
+      "Seals, Filters & Consumables",
+      "Piping & Fittings",
+      "Electrical & Motors",
+      "Compressors & Pumps",
+      "Instrumentation",
+      "Automation & Controls"
+    ],
+    "description": "Genuine and OEM-equivalent Flender spare parts for gas turbines, compressors and industrial plant, sourced and verified by AGO Aviation.",
+    "slug": "flender",
+    "aliases": [],
+    "appCounts": {
+      "app1": 4563,
+      "app2": 4563
+    },
+    "apps": [
+      "app1",
+      "app2"
+    ]
+  },
+  {
+    "name": "Pratt & Whitney",
+    "count": 3227,
+    "group": "Turbines & Power Generation",
+    "categories": [
+      "Turbine Parts",
+      "Seals, Filters & Consumables",
+      "Piping & Fittings",
+      "Valves & Actuators",
+      "Instrumentation",
+      "Mechanical Power Transmission",
+      "Automation & Controls",
+      "Electrical & Motors",
+      "Compressors & Pumps"
+    ],
+    "description": "Genuine and OEM-equivalent Pratt & Whitney spare parts for gas turbines, compressors and industrial plant, sourced and verified by AGO Aviation.",
+    "slug": "pratt-whitney",
+    "aliases": [],
+    "appCounts": {
+      "app1": 3227,
+      "app2": 3227
+    },
+    "apps": [
+      "app1",
+      "app2"
+    ]
+  },
+  {
+    "name": "Honeywell",
+    "count": 1984,
+    "group": "Instrumentation & Monitoring",
+    "categories": [
+      "Instrumentation",
+      "Automation & Controls",
+      "Valves & Actuators",
+      "Electrical & Motors"
+    ],
+    "description": "Genuine and OEM-equivalent Honeywell spare parts for gas turbines, compressors and industrial plant, sourced and verified by AGO Aviation.",
+    "slug": "honeywell",
+    "aliases": [],
+    "appCounts": {
+      "app1": 1984,
+      "app2": 1984
+    },
+    "apps": [
+      "app1",
+      "app2"
+    ]
+  },
+  {
+    "name": "ABB",
+    "count": 1901,
+    "group": "Automation & Controls",
+    "categories": [
+      "Automation & Controls",
+      "Valves & Actuators",
+      "Electrical & Motors",
+      "Instrumentation",
+      "Mechanical Power Transmission",
+      "Piping & Fittings",
+      "Seals, Filters & Consumables"
+    ],
+    "description": "Genuine and OEM-equivalent ABB spare parts for gas turbines, compressors and industrial plant, sourced and verified by AGO Aviation.",
+    "slug": "abb",
+    "aliases": [],
+    "appCounts": {
+      "app1": 1901,
+      "app2": 1901
+    },
+    "apps": [
+      "app1",
+      "app2"
+    ]
+  },
+  {
+    "name": "Woodward",
+    "count": 883,
+    "group": "Automation & Controls",
+    "categories": [
+      "Automation & Controls",
+      "Valves & Actuators",
+      "Instrumentation",
+      "Electrical & Motors",
+      "Seals, Filters & Consumables",
+      "Mechanical Power Transmission",
+      "Piping & Fittings",
+      "Compressors & Pumps",
+      "Turbine Parts"
+    ],
+    "description": "Genuine and OEM-equivalent Woodward spare parts for gas turbines, compressors and industrial plant, sourced and verified by AGO Aviation.",
+    "slug": "woodward",
+    "aliases": [],
+    "appCounts": {
+      "app1": 883,
+      "app2": 883
+    },
+    "apps": [
+      "app1",
+      "app2"
+    ]
+  },
+  {
+    "name": "Various",
+    "count": 800,
+    "group": "Turbines & Power Generation",
+    "categories": [],
+    "description": "Turbine spare parts across multiple manufacturers, sourced and verified by AGO Aviation.",
+    "slug": "various",
+    "aliases": [],
+    "appCounts": {
+      "app1": 800,
+      "app2": 0
+    },
+    "apps": [
+      "app1"
+    ]
+  },
+  {
+    "name": "Allen-Bradley",
+    "count": 706,
+    "group": "Automation & Controls",
+    "categories": [
+      "Automation & Controls",
+      "Electrical & Motors",
+      "Turbine Parts",
+      "Instrumentation",
+      "Piping & Fittings"
+    ],
+    "description": "Genuine and OEM-equivalent Allen-Bradley spare parts for gas turbines, compressors and industrial plant, sourced and verified by AGO Aviation.",
+    "slug": "allen-bradley",
+    "aliases": [],
+    "appCounts": {
+      "app1": 706,
+      "app2": 706
+    },
+    "apps": [
+      "app1",
+      "app2"
+    ]
+  },
+  {
+    "name": "AMETEK",
+    "count": 565,
+    "group": "Instrumentation & Monitoring",
+    "categories": [
+      "Automation & Controls",
+      "Seals, Filters & Consumables",
+      "Instrumentation",
+      "Electrical & Motors",
+      "Valves & Actuators",
+      "Piping & Fittings",
+      "Mechanical Power Transmission",
+      "Compressors & Pumps"
+    ],
+    "description": "Genuine and OEM-equivalent AMETEK spare parts for gas turbines, compressors and industrial plant, sourced and verified by AGO Aviation.",
+    "slug": "ametek",
+    "aliases": [],
+    "appCounts": {
+      "app1": 565,
+      "app2": 565
+    },
+    "apps": [
+      "app1",
+      "app2"
+    ]
+  },
+  {
+    "name": "Milton Roy",
+    "count": 539,
+    "group": "Rotating Equipment",
+    "categories": [
+      "Compressors & Pumps",
+      "Mechanical Power Transmission",
+      "Valves & Actuators",
+      "Piping & Fittings",
+      "Seals, Filters & Consumables",
+      "Turbine Parts",
+      "Electrical & Motors",
+      "Automation & Controls",
+      "Instrumentation"
+    ],
+    "description": "Genuine and OEM-equivalent Milton Roy spare parts for gas turbines, compressors and industrial plant, sourced and verified by AGO Aviation.",
+    "slug": "milton-roy",
+    "aliases": [],
+    "appCounts": {
+      "app1": 539,
+      "app2": 539
+    },
+    "apps": [
+      "app1",
+      "app2"
+    ]
+  },
+  {
+    "name": "Bently Nevada",
+    "count": 429,
+    "group": "Instrumentation & Monitoring",
+    "categories": [
+      "Instrumentation",
+      "Turbine Parts",
+      "Valves & Actuators",
+      "Automation & Controls",
+      "Compressors & Pumps",
+      "Electrical & Motors",
+      "Seals, Filters & Consumables",
+      "Mechanical Power Transmission"
+    ],
+    "description": "Genuine and OEM-equivalent Bently Nevada spare parts for gas turbines, compressors and industrial plant, sourced and verified by AGO Aviation.",
+    "slug": "bently-nevada",
+    "aliases": [
+      "Bently Nevada (Baker Hughes)"
+    ],
+    "appCounts": {
+      "app1": 429,
+      "app2": 329
+    },
+    "apps": [
+      "app1",
+      "app2"
+    ]
+  },
+  {
+    "name": "Atlas Copco",
+    "count": 426,
+    "group": "Rotating Equipment",
+    "categories": [
+      "Compressors & Pumps",
+      "Seals, Filters & Consumables",
+      "Valves & Actuators",
+      "Instrumentation",
+      "Automation & Controls"
+    ],
+    "description": "Genuine and OEM-equivalent Atlas Copco spare parts for gas turbines, compressors and industrial plant, sourced and verified by AGO Aviation.",
+    "slug": "atlas-copco",
+    "aliases": [],
+    "appCounts": {
+      "app1": 426,
+      "app2": 426
+    },
+    "apps": [
+      "app1",
+      "app2"
+    ]
+  },
+  {
+    "name": "Swagelok",
+    "count": 293,
+    "group": "Valves & Flow Control",
+    "categories": [
+      "Piping & Fittings",
+      "Valves & Actuators",
+      "Seals, Filters & Consumables",
+      "Instrumentation",
+      "Mechanical Power Transmission",
+      "Turbine Parts",
+      "Compressors & Pumps"
+    ],
+    "description": "Genuine and OEM-equivalent Swagelok spare parts for gas turbines, compressors and industrial plant, sourced and verified by AGO Aviation.",
+    "slug": "swagelok",
+    "aliases": [],
+    "appCounts": {
+      "app1": 293,
+      "app2": 293
+    },
+    "apps": [
+      "app1",
+      "app2"
+    ]
+  },
+  {
+    "name": "AI-Tek",
+    "count": 286,
+    "group": "Instrumentation & Monitoring",
+    "categories": [
+      "Automation & Controls",
+      "Instrumentation",
+      "Mechanical Power Transmission",
+      "Electrical & Motors"
+    ],
+    "description": "Genuine and OEM-equivalent AI-Tek spare parts for gas turbines, compressors and industrial plant, sourced and verified by AGO Aviation.",
+    "slug": "ai-tek",
+    "aliases": [
+      "AI-Tek Instruments"
+    ],
+    "appCounts": {
+      "app1": 286,
+      "app2": 286
+    },
+    "apps": [
+      "app1",
+      "app2"
+    ]
+  },
+  {
+    "name": "Siemens",
+    "count": 218,
+    "group": "Turbines & Power Generation",
+    "categories": [
+      "Turbine Parts",
+      "Electrical & Motors",
+      "Automation & Controls",
+      "Valves & Actuators",
+      "Instrumentation",
+      "Mechanical Power Transmission",
+      "Compressors & Pumps",
+      "Piping & Fittings"
+    ],
+    "description": "Genuine and OEM-equivalent Siemens spare parts for gas turbines, compressors and industrial plant, sourced and verified by AGO Aviation.",
+    "slug": "siemens",
+    "aliases": [
+      "Siemens Energy"
+    ],
+    "appCounts": {
+      "app1": 218,
+      "app2": 118
+    },
+    "apps": [
+      "app1",
+      "app2"
+    ]
+  },
+  {
+    "name": "Chint",
+    "count": 171,
+    "group": "Electrical & Motors",
+    "categories": [
+      "Electrical & Motors",
+      "Automation & Controls",
+      "Instrumentation"
+    ],
+    "description": "Genuine and OEM-equivalent Chint spare parts for gas turbines, compressors and industrial plant, sourced and verified by AGO Aviation.",
+    "slug": "chint",
+    "aliases": [],
+    "appCounts": {
+      "app1": 171,
+      "app2": 171
+    },
+    "apps": [
+      "app1",
+      "app2"
+    ]
+  },
+  {
+    "name": "ITT Goulds",
+    "count": 116,
+    "group": "Rotating Equipment",
+    "categories": [
+      "Compressors & Pumps",
+      "Mechanical Power Transmission",
+      "Seals, Filters & Consumables",
+      "Electrical & Motors"
+    ],
+    "description": "Genuine and OEM-equivalent ITT Goulds spare parts for gas turbines, compressors and industrial plant, sourced and verified by AGO Aviation.",
+    "slug": "itt-goulds",
+    "aliases": [],
+    "appCounts": {
+      "app1": 116,
+      "app2": 116
+    },
+    "apps": [
+      "app1",
+      "app2"
+    ]
+  },
+  {
+    "name": "Metso",
+    "count": 114,
+    "group": "Valves & Flow Control",
+    "categories": [
+      "Valves & Actuators",
+      "Instrumentation",
+      "Mechanical Power Transmission"
+    ],
+    "description": "Genuine and OEM-equivalent Metso spare parts for gas turbines, compressors and industrial plant, sourced and verified by AGO Aviation.",
+    "slug": "metso",
+    "aliases": [],
+    "appCounts": {
+      "app1": 114,
+      "app2": 114
+    },
+    "apps": [
+      "app1",
+      "app2"
+    ]
+  },
+  {
+    "name": "Alstom",
+    "count": 100,
+    "group": "Turbines & Power Generation",
+    "categories": [],
+    "description": "Genuine and OEM-equivalent Alstom spare parts for gas turbines, compressors and industrial plant, sourced and verified by AGO Aviation.",
+    "slug": "alstom",
+    "aliases": [
+      "Alstom Power"
+    ],
+    "appCounts": {
+      "app1": 100,
+      "app2": 0
+    },
+    "apps": [
+      "app1"
+    ]
+  },
+  {
+    "name": "Solar Turbines",
+    "count": 100,
+    "group": "Turbines & Power Generation",
+    "categories": [],
+    "description": "Genuine and OEM-equivalent Solar Turbines spare parts for gas turbines, compressors and industrial plant, sourced and verified by AGO Aviation.",
+    "slug": "solar-turbines",
+    "aliases": [
+      "Solar Turbines (CAT)"
+    ],
+    "appCounts": {
+      "app1": 100,
+      "app2": 0
+    },
+    "apps": [
+      "app1"
+    ]
+  },
+  {
+    "name": "Ansaldo Energia",
+    "count": 99,
+    "group": "Turbines & Power Generation",
+    "categories": [],
+    "description": "Genuine and OEM-equivalent Ansaldo Energia spare parts for gas turbines, compressors and industrial plant, sourced and verified by AGO Aviation.",
+    "slug": "ansaldo-energia",
+    "aliases": [],
+    "appCounts": {
+      "app1": 99,
+      "app2": 0
+    },
+    "apps": [
+      "app1"
+    ]
+  },
+  {
+    "name": "Allweiler",
+    "count": 87,
+    "group": "Rotating Equipment",
+    "categories": [
+      "Compressors & Pumps",
+      "Mechanical Power Transmission"
+    ],
+    "description": "Genuine and OEM-equivalent Allweiler spare parts for gas turbines, compressors and industrial plant, sourced and verified by AGO Aviation.",
+    "slug": "allweiler",
+    "aliases": [
+      "Circor"
+    ],
+    "appCounts": {
+      "app1": 87,
+      "app2": 87
+    },
+    "apps": [
+      "app1",
+      "app2"
+    ]
+  },
+  {
+    "name": "Baldor",
+    "count": 79,
+    "group": "Electrical & Motors",
+    "categories": [
+      "Electrical & Motors",
+      "Seals, Filters & Consumables",
+      "Automation & Controls"
+    ],
+    "description": "Genuine and OEM-equivalent Baldor spare parts for gas turbines, compressors and industrial plant, sourced and verified by AGO Aviation.",
+    "slug": "baldor",
+    "aliases": [],
+    "appCounts": {
+      "app1": 79,
+      "app2": 79
+    },
+    "apps": [
+      "app1",
+      "app2"
+    ]
+  },
+  {
+    "name": "Gutor",
+    "count": 66,
+    "group": "Automation & Controls",
+    "categories": [
+      "Electrical & Motors",
+      "Automation & Controls",
+      "Seals, Filters & Consumables",
+      "Instrumentation"
+    ],
+    "description": "Genuine and OEM-equivalent Gutor spare parts for gas turbines, compressors and industrial plant, sourced and verified by AGO Aviation.",
+    "slug": "gutor",
+    "aliases": [],
+    "appCounts": {
+      "app1": 66,
+      "app2": 66
+    },
+    "apps": [
+      "app1",
+      "app2"
+    ]
+  },
+  {
+    "name": "GE Fanuc",
+    "count": 45,
+    "group": "Automation & Controls",
+    "categories": [
+      "Automation & Controls",
+      "Instrumentation"
+    ],
+    "description": "Genuine and OEM-equivalent GE Fanuc spare parts for gas turbines, compressors and industrial plant, sourced and verified by AGO Aviation.",
+    "slug": "ge-fanuc",
+    "aliases": [],
+    "appCounts": {
+      "app1": 45,
+      "app2": 45
+    },
+    "apps": [
+      "app1",
+      "app2"
+    ]
+  },
+  {
+    "name": "Qualitrol",
+    "count": 43,
+    "group": "Instrumentation & Monitoring",
+    "categories": [
+      "Instrumentation",
+      "Valves & Actuators",
+      "Automation & Controls"
+    ],
+    "description": "Genuine and OEM-equivalent Qualitrol spare parts for gas turbines, compressors and industrial plant, sourced and verified by AGO Aviation.",
+    "slug": "qualitrol",
+    "aliases": [],
+    "appCounts": {
+      "app1": 43,
+      "app2": 43
+    },
+    "apps": [
+      "app1",
+      "app2"
+    ]
+  },
+  {
+    "name": "Rosemount",
+    "count": 39,
+    "group": "Instrumentation & Monitoring",
+    "categories": [
+      "Instrumentation",
+      "Turbine Parts",
+      "Compressors & Pumps"
+    ],
+    "description": "Genuine and OEM-equivalent Rosemount spare parts for gas turbines, compressors and industrial plant, sourced and verified by AGO Aviation.",
+    "slug": "rosemount",
+    "aliases": [],
+    "appCounts": {
+      "app1": 39,
+      "app2": 39
+    },
+    "apps": [
+      "app1",
+      "app2"
+    ]
+  },
+  {
+    "name": "Fanuc",
+    "count": 30,
+    "group": "Automation & Controls",
+    "categories": [
+      "Turbine Parts",
+      "Automation & Controls"
+    ],
+    "description": "Genuine and OEM-equivalent Fanuc spare parts for gas turbines, compressors and industrial plant, sourced and verified by AGO Aviation.",
+    "slug": "fanuc",
+    "aliases": [],
+    "appCounts": {
+      "app1": 30,
+      "app2": 30
+    },
+    "apps": [
+      "app1",
+      "app2"
+    ]
+  },
+  {
+    "name": "Aerodyne Controls",
+    "count": 23,
+    "group": "Valves & Flow Control",
+    "categories": [
+      "Piping & Fittings",
+      "Compressors & Pumps",
+      "Automation & Controls"
+    ],
+    "description": "Genuine and OEM-equivalent Aerodyne Controls spare parts for gas turbines, compressors and industrial plant, sourced and verified by AGO Aviation.",
+    "slug": "aerodyne-controls",
+    "aliases": [
+      "Circor"
+    ],
+    "appCounts": {
+      "app1": 23,
+      "app2": 23
+    },
+    "apps": [
+      "app1",
+      "app2"
+    ]
+  },
+  {
+    "name": "Panametrics",
+    "count": 19,
+    "group": "Instrumentation & Monitoring",
+    "categories": [
+      "Instrumentation",
+      "Piping & Fittings"
+    ],
+    "description": "Genuine and OEM-equivalent Panametrics spare parts for gas turbines, compressors and industrial plant, sourced and verified by AGO Aviation.",
+    "slug": "panametrics",
+    "aliases": [],
+    "appCounts": {
+      "app1": 19,
+      "app2": 19
+    },
+    "apps": [
+      "app1",
+      "app2"
+    ]
+  },
+  {
+    "name": "Leslie Controls",
+    "count": 6,
+    "group": "Valves & Flow Control",
+    "categories": [
+      "Valves & Actuators"
+    ],
+    "description": "Genuine and OEM-equivalent Leslie Controls spare parts for gas turbines, compressors and industrial plant, sourced and verified by AGO Aviation.",
+    "slug": "leslie-controls",
+    "aliases": [],
+    "appCounts": {
+      "app1": 6,
+      "app2": 6
+    },
+    "apps": [
+      "app1",
+      "app2"
+    ]
+  },
+  {
+    "name": "AAF",
+    "count": 4,
+    "group": "Rotating Equipment",
+    "categories": [
+      "Seals, Filters & Consumables"
+    ],
+    "description": "Genuine and OEM-equivalent AAF spare parts for gas turbines, compressors and industrial plant, sourced and verified by AGO Aviation.",
+    "slug": "aaf",
+    "aliases": [],
+    "appCounts": {
+      "app1": 4,
+      "app2": 4
+    },
+    "apps": [
+      "app1",
+      "app2"
+    ]
+  },
+  {
+    "name": "Jamesbury",
+    "count": 2,
+    "group": "Valves & Flow Control",
+    "categories": [
+      "Valves & Actuators"
+    ],
+    "description": "Genuine and OEM-equivalent Jamesbury spare parts for gas turbines, compressors and industrial plant, sourced and verified by AGO Aviation.",
+    "slug": "jamesbury",
+    "aliases": [],
+    "appCounts": {
+      "app1": 2,
+      "app2": 2
+    },
+    "apps": [
+      "app1",
+      "app2"
+    ]
+  },
+  {
+    "name": "Airpax",
+    "count": 1,
+    "group": "Instrumentation & Monitoring",
+    "categories": [
+      "Automation & Controls"
+    ],
+    "description": "Genuine and OEM-equivalent Airpax spare parts for gas turbines, compressors and industrial plant, sourced and verified by AGO Aviation.",
+    "slug": "airpax",
+    "aliases": [],
+    "appCounts": {
+      "app1": 1,
+      "app2": 1
+    },
+    "apps": [
+      "app1",
+      "app2"
+    ]
+  },
+  {
+    "name": "Dynalco",
+    "count": 1,
+    "group": "Instrumentation & Monitoring",
+    "categories": [
+      "Instrumentation"
+    ],
+    "description": "Genuine and OEM-equivalent Dynalco spare parts for gas turbines, compressors and industrial plant, sourced and verified by AGO Aviation.",
+    "slug": "dynalco",
+    "aliases": [],
+    "appCounts": {
+      "app1": 1,
+      "app2": 1
+    },
+    "apps": [
+      "app1",
+      "app2"
+    ]
+  },
+  {
+    "name": "Vicor",
+    "count": 1,
+    "group": "Automation & Controls",
+    "categories": [
+      "Automation & Controls"
+    ],
+    "description": "Genuine and OEM-equivalent Vicor spare parts for gas turbines, compressors and industrial plant, sourced and verified by AGO Aviation.",
+    "slug": "vicor",
+    "aliases": [],
+    "appCounts": {
+      "app1": 1,
+      "app2": 1
+    },
+    "apps": [
+      "app1",
+      "app2"
+    ]
+  },
+  {
+    "name": "Zenith Pumps",
+    "count": 1,
+    "group": "Rotating Equipment",
+    "categories": [
+      "Compressors & Pumps"
+    ],
+    "description": "Genuine and OEM-equivalent Zenith Pumps spare parts for gas turbines, compressors and industrial plant, sourced and verified by AGO Aviation.",
+    "slug": "zenith-pumps",
+    "aliases": [],
+    "appCounts": {
+      "app1": 1,
+      "app2": 1
+    },
+    "apps": [
+      "app1",
+      "app2"
+    ]
+  }
+]

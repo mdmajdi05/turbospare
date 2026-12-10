@@ -1,0 +1,194 @@
+[
+ {
+  "slug": "how-to-write-an-rfq-for-aircraft-and-turbine-spare-parts",
+  "title": "How to Write an RFQ for Aircraft and Turbine Spare Parts",
+  "description": "A practical checklist for buyers: which part, engine and documentation details a supplier needs to quote aircraft and turbine spare parts accurately.",
+  "excerpt": "A short, complete request gets a faster and more accurate answer. This is the information a supplier needs before it can quote.",
+  "category": "Procurement",
+  "publishedAt": "2026-10-14",
+  "updatedAt": "2026-10-14",
+  "readingMinutes": 6,
+  "relatedCategorySlugs": ["hot-stock", "aircraft-engine-parts", "turbine-engine-components"],
+  "sections": [
+   {
+    "h2": "Why most quote delays start with the request",
+    "paragraphs": [
+     "When a buyer sends a one-line email that says 'need turbine blade, urgent', a supplier cannot quote. Turbine blades are specified by engine model, stage, part number, alloy and often drawing revision, and a supplier who guesses risks sending hardware that cannot be installed. The result is a round of clarifying emails before a price or lead time can even be discussed.",
+     "A request for quotation, or RFQ, does not need to be long. It needs to be complete. The goal is to give the sourcing team enough detail to identify the exact part, understand the condition and paperwork you need, and plan delivery. Everything else can follow in later messages."
+    ]
+   },
+   {
+    "h2": "What is the minimum information for an RFQ?",
+    "paragraphs": [
+     "Every request should answer five questions: what is the part, what is it for, how many do you need, in what condition, and where does it need to go. In practice, that translates into the following details."
+    ],
+    "list": [
+     "Part number as printed on the data plate or listed in the illustrated parts catalogue, including any dash number or modification suffix.",
+     "Equipment: engine or turbine model and series, aircraft type, and serial number where the part is configuration dependent.",
+     "Position or reference: stage, figure and item number, or drawing reference.",
+     "Quantity, and whether the parts must be supplied as a matched set.",
+     "Required condition, for example new, overhauled or serviceable, and any alternative you would accept.",
+     "Release documentation, such as a certificate of conformance or an authorised release certificate.",
+     "Delivery location, incoterm preference and need-by date."
+    ]
+   },
+   {
+    "h2": "How do you describe a part when you do not have the part number?",
+    "paragraphs": [
+     "Sometimes the part number is worn off, or the data plate is missing. In that case give the supplier as much surrounding information as you can: engine or aircraft serial number, the assembly the part belongs to, photographs of every face including markings, and the main dimensions. A supplier may be able to narrow the search, but should confirm the part number with the manufacturer's catalogue before quoting, and you should treat any identification made from photographs alone as provisional.",
+     "If a part number has been superseded, say so. Many engine families have decades of supersession history, and a part number that was correct in one manual revision may be replaced by another. Including both numbers lets a supplier check whether the old and new numbers are interchangeable and in which direction."
+    ]
+   },
+   {
+    "h2": "Which condition and documentation should you ask for?",
+    "paragraphs": [
+     "Condition describes what the part is: new from the manufacturer, new surplus, overhauled, repaired, serviceable or as removed. These terms are common in the industry, but their precise meaning can differ between suppliers, so ask for the definition in writing. Documentation describes what proves it. Typical examples are a certificate of conformance, an FAA Form 8130-3 or EASA Form 1 authorised release certificate for aircraft parts, and overhaul or test records for repairable items.",
+     "Be specific about the paperwork before a quote is issued rather than after the part arrives. If your operator's quality system requires back-to-birth traceability for a life-limited part, state it in the RFQ. Documentation requirements can change which parts a supplier can offer, and they often affect price and lead time."
+    ]
+   },
+   {
+    "h2": "Is it better to send many part numbers in one RFQ?",
+    "paragraphs": [
+     "For a bulk requirement, a single list is far easier to process than a series of separate emails. Use a spreadsheet with one row per line item and columns for part number, description, equipment, quantity, condition and documentation. Mark any lines that are urgent, because a supplier will usually research those first.",
+     "For an aircraft-on-ground situation, do the opposite: send one request with only the critical item, mark it AOG, and include a direct phone number. Speed matters more than completeness of the wider list."
+    ]
+   },
+   {
+    "h2": "What should a good reply contain?",
+    "paragraphs": [
+     "You should expect a quotation to state the part number quoted, the condition, the documentation that will accompany it, the quantity available, the lead time and the commercial terms. If any of these are missing, ask. If a supplier quotes a different part number from the one you requested, ask for the reason and for evidence that it is acceptable for your equipment. An alternate part is only suitable when the manufacturer's data or your own engineering approval supports it.",
+     "Finally, keep the thread in writing. A written quotation that matches the requested part number, condition and documentation protects both sides. At Turbospare, our quote form collects these fields so that nothing important is left out, and every reply confirms availability, fitment, pricing and documentation for the specific part you asked about."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "nsn-cage-code-and-part-number-explained",
+  "title": "NSN, CAGE Code and Part Number: What Each Identifier Tells You",
+  "description": "How National Stock Numbers, CAGE codes and manufacturer part numbers work together, and how to use all three when sourcing aircraft and turbine parts.",
+  "excerpt": "Three identifiers appear on most aerospace requests. Understanding what each one means prevents ordering the wrong part.",
+  "category": "Part identification",
+  "publishedAt": "2026-11-05",
+  "updatedAt": "2026-11-05",
+  "readingMinutes": 6,
+  "relatedCategorySlugs": ["aircraft-spare-parts", "hydraulic-components", "aircraft-consumables"],
+  "sections": [
+   {
+    "h2": "Why aerospace parts have more than one identifier",
+    "paragraphs": [
+     "A single aircraft or turbine part can be known by several names. The manufacturer has a part number. A government cataloguing system may have assigned a stock number. A supplier may have an internal reference. Each identifier answers a different question, and mixing them up is a common cause of wrong-part orders.",
+     "This article explains three identifiers that appear on defense and commercial requests alike: the manufacturer part number, the CAGE code and the NSN."
+    ]
+   },
+   {
+    "h2": "What is a manufacturer part number?",
+    "paragraphs": [
+     "The part number is the identifier assigned by the design or manufacturing organisation. It tells the buyer which design the item conforms to. Part numbers often carry dash numbers or suffixes to show variations in the design, and they may be revised when the design changes. Two items with the same base number but different dash numbers can differ in material, dimensions or function.",
+     "Part numbers are only unique within the organisation that issued them. A number such as 12345 could belong to different items at two different companies. That is why a part number is rarely used alone in formal procurement."
+    ]
+   },
+   {
+    "h2": "What is a CAGE code?",
+    "paragraphs": [
+     "A Commercial and Government Entity code, or CAGE code, is a five-character identifier assigned to a supplier or manufacturer that does business with the US government. Organisations outside the United States are typically assigned a NATO CAGE code, or NCAGE, under the same format. The code identifies who made or controls the design of the part rather than the part itself.",
+     "Combined with a part number, the CAGE code removes the ambiguity described above. 'Part number plus CAGE' identifies a particular item from a particular source. Many defense procurement systems use that pairing as the key for looking up an item."
+    ]
+   },
+   {
+    "h2": "What is an NSN and how is it structured?",
+    "paragraphs": [
+     "A National Stock Number, or NSN, is a 13-digit number used to identify items of supply within NATO and allied logistics systems. It is written in a 4-2-3-4 pattern. The first four digits are the Federal Supply Classification, or FSC, which groups the item into a category such as turbine engine components or hydraulic components. The next two digits identify the national codification bureau that assigned the number. The last seven digits are a serial number that identifies the specific item. The final nine digits together are called the National Item Identification Number, or NIIN.",
+     "An NSN identifies an item by function and characteristics, not by a single manufacturer. Several manufacturers may supply parts under the same NSN, each with its own part number and CAGE code. That makes the NSN useful for finding a family of acceptable items, but it does not replace checking the part number for your particular equipment."
+    ]
+   },
+   {
+    "h2": "Which identifier should you send with an RFQ?",
+    "paragraphs": [
+     "Send everything you have. If you hold the NSN, the manufacturer part number and the CAGE code, include all three, in that order of reliability for your equipment: part number and CAGE first, NSN second. Add the equipment model, because a supplier can then cross-check the number against the correct manual. Do not shorten identifiers or remove hyphens, since formatting differences can hide real differences in the number itself."
+    ],
+    "list": [
+     "Manufacturer part number, complete with dash number or suffix",
+     "CAGE or NCAGE code of the manufacturer",
+     "NSN, if the item is catalogued",
+     "Equipment model and the manual reference",
+     "Quantity, condition and documentation requirements"
+    ]
+   },
+   {
+    "h2": "What if the identifiers do not agree?",
+    "paragraphs": [
+     "Occasionally the NSN, the part number and the equipment manual point to different items. This can happen when a part number has been superseded, when an NSN covers several variants, or when a record contains a typing error. Do not choose between them on a guess. Ask the supplier to explain what each identifier resolves to, and verify the answer against the manufacturer's data or your maintenance organisation's engineering authority before ordering.",
+     "At Turbospare, we ask requesters to supply as many identifiers as they have, and we state in the quotation exactly which part number and condition is being offered. Where the identifiers conflict, we say so before the quote proceeds."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "new-overhauled-serviceable-aircraft-part-condition-and-release-documents",
+  "title": "New, Overhauled or Serviceable: Reading Aircraft Part Condition and Release Documents",
+  "description": "What condition terms such as new, overhauled and serviceable mean in aviation sourcing, and which release documents buyers should ask to see.",
+  "excerpt": "Condition terms and release certificates are how a buyer judges a part before it arrives. Here is how to read them.",
+  "category": "Quality and documentation",
+  "publishedAt": "2026-11-26",
+  "updatedAt": "2026-11-26",
+  "readingMinutes": 7,
+  "relatedCategorySlugs": ["landing-gear-components", "hydraulic-components", "apu-components"],
+  "sections": [
+   {
+    "h2": "Why condition and paperwork matter more than the part itself",
+    "paragraphs": [
+     "An aircraft part is only usable if it can be shown to be airworthy. Two physically identical components can have very different status: one might be new from the manufacturer with full documentation, another might have been removed from a retired aircraft with no records. The component may look the same on the bench, but a maintenance organisation cannot install the second one unless its condition and traceability are established.",
+     "Condition terms describe the part's history. Release documents are the evidence. A buyer who understands both can compare quotations like for like."
+    ]
+   },
+   {
+    "h2": "What do the common condition terms mean?",
+    "paragraphs": [
+     "Condition terms are widely used but not perfectly standardised, so suppliers may define them slightly differently. The following descriptions reflect typical industry usage. Always confirm the exact definition in the quotation."
+    ],
+    "list": [
+     "New: produced by the manufacturer or an approved source and never installed or used.",
+     "New surplus: unused and in original condition, but no longer in the original supply chain, for example excess from an operator or distributor.",
+     "Overhauled: disassembled, inspected, repaired or replaced as required, reassembled and tested according to the manufacturer's data or an approved standard, and released by an authorised organisation.",
+     "Repaired: restored to a serviceable state by correcting a specific defect, which is narrower than a full overhaul.",
+     "Serviceable: inspected and tested and judged fit for service, supported by a release document.",
+     "As removed: taken off an aircraft or engine in whatever condition it was in, usually without testing, and typically intended for repair or as a core."
+    ]
+   },
+   {
+    "h2": "Which release documents should accompany an aircraft part?",
+    "paragraphs": [
+     "For parts that will be installed on certificated aircraft, the usual proof is an authorised release certificate issued by an approved organisation. In the United States this is typically the FAA Form 8130-3, also called an airworthiness approval tag. In Europe it is the EASA Form 1. Different authorities accept each other's certificates under bilateral agreements, but acceptance depends on your regulator and your own quality system, so check before ordering.",
+     "A certificate of conformance, or CoC, is a different document. It states that a part conforms to a specified standard or order, usually issued by a manufacturer or distributor. It is common for new hardware and consumables, but it is not a substitute for an airworthiness release where one is required.",
+     "Repairable components often come with additional records: overhaul or repair reports, test data and a list of parts replaced. Life-limited parts require records that show their accumulated hours or cycles."
+    ]
+   },
+   {
+    "h2": "What is traceability and why does it matter?",
+    "paragraphs": [
+     "Traceability is the documented chain of custody from the manufacturer to the buyer. Full traceability, sometimes called back-to-birth, lets you follow a part from its production through every owner and repair. It is especially important for life-limited parts such as rotating engine components and landing gear parts, where the remaining life depends on the complete history.",
+     "Gaps in traceability do not automatically make a part unusable, but they make it much harder to prove airworthiness. A part with unclear history can be treated as suspected unapproved and quarantined. Asking about traceability before you order is far cheaper than discovering a gap during incoming inspection."
+    ]
+   },
+   {
+    "h2": "Questions to ask a supplier before you accept a quotation",
+    "paragraphs": [
+     "Before accepting any quotation, make sure these points are answered in writing:"
+    ],
+    "list": [
+     "What condition is the part, and how does the supplier define that term?",
+     "Which release document will accompany it, and who issues it?",
+     "Is the part life limited, and are cycles or hours records included?",
+     "Can the supplier provide the history or traceability documents before shipment?",
+     "What are the inspection and return terms if the part does not match the paperwork?"
+    ]
+   },
+   {
+    "h2": "How Turbospare approaches condition and documentation",
+    "paragraphs": [
+     "We do not assume what a buyer needs. Our quote form asks for the condition and documentation you require, and each reply states what can actually be offered for the part number requested. If the requirements cannot be met, we say so rather than suggesting a substitute. Availability, condition and documentation are always confirmed per part, in writing, before an order proceeds."
+    ]
+   }
+  ]
+ }
+]
