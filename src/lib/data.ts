@@ -1,8 +1,8 @@
 import "server-only";
-import productsJson from "@data/products.json";
-import categoriesJson from "@data/categories.json";
-import platformsJson from "@data/site-categories.json";
-import blogJson from "@data/blog.json";
+import productsJson from "@/data/products.json";
+import categoriesJson from "@/data/categories.json"
+import platformsJson from "@/data/site-categories.json";
+import blogJson from "@/data/blog.json";
 import type { BlogPost, Brand, FsgCategory, Industry, Platform, Product, ProductCategory } from "./types";
 
 /**
