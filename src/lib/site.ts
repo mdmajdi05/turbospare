@@ -1,4 +1,5 @@
 export const SITE_EMAIL = "sales@turbospare.com";
+export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ||  "https://turbospare.com";
 
 export const SITE = {
   name: "Turbospare",
