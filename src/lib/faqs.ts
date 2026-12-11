@@ -32,10 +32,18 @@ export const PRODUCTS_FAQS = five([
   f("Can I request a part that is not listed?", "Yes. The catalogue is a starting point. Send the part number and equipment details through the quote form and we will check whether the part can be sourced."),
 ], "products");
 
+export const CATEGORIES_FAQS = five([
+  f("How are the spare part categories organised?", "Categories are grouped by what buyers search for: aero-derivative and heavy-duty gas turbine platforms, aircraft engines, hot gas path hardware, control and monitoring, rotating and support components, power generation auxiliaries, procurement services, aviation test equipment and broad turbine spare part families."),
+  f("Does a category page show stock or prices?", "No. Turbospare is quotation based. Category pages list part numbers so you can identify what you need. Availability, condition, documentation and commercial terms are confirmed in a written quotation."),
+  f("What if my part is not in the category I expected?", "Send the part number and equipment model through the quote form. Many parts are requested under more than one platform or part group, and we check the request against manufacturer data rather than the category it was found in."),
+  f("Can I search by NSN, CAGE code or a cross-reference?", "Yes. The Procurement Services group covers NSN-referenced, CAGE code, obsolete and cross-reference requests. Send whichever identifier you have and we will check what it resolves to."),
+  f("Does a category page confirm that a part fits my engine?", "No. Category pages describe how requests are structured for each family. Fitment is confirmed by comparing your part number and equipment configuration with manufacturer data during quotation."),
+], "categories");
+
 export const PLATFORMS_FAQS = five([
-  f("Which engine and turbine platforms can I request parts for?", "The platform pages cover aero-derivative turbines such as the LM2500, LM6000, FT8 and RB211, heavy-duty industrial turbines such as GE Frame 5, 6B and 7EA and Solar units, and aircraft engines such as the PT6A, CFM56, JT8D and T56."),
+  f("Which engine and turbine platforms can I request parts for?", "The category pages cover aero-derivative turbines such as the LM2500, LM6000, FT8 and RB211, heavy-duty industrial turbines such as GE Frame 5, 6B and 7EA and Solar units, and aircraft engines such as the PT6A, CFM56, JT8D and T56."),
   f("What is the difference between aero-derivative, industrial and aircraft engines?", "Aero-derivative turbines adapt an aircraft engine design for power generation, marine or mechanical drive. Heavy-duty industrial turbines are designed for stationary service from the start. Aircraft engines are certified for flight and maintained to aviation regulations."),
-  f("Does a platform page confirm that a part fits my engine?", "No. Platform pages describe how requests are structured for each engine family. Fitment is confirmed by comparing your part number and engine configuration with manufacturer data during quotation."),
+  f("Does a category page confirm that a part fits my engine?", "No. Category pages describe how requests are structured for each engine family. Fitment is confirmed by comparing your part number and engine configuration with manufacturer data during quotation."),
   f("What do I need to send for an engine part request?", "The engine model and series, serial number if the part is configuration dependent, part number, stage or position, quantity, condition and documentation requirements."),
   f("Can you quote parts for an engine that is not listed?", "Yes. The list shows common families, not limits. Send the engine model and part number and we will check the request."),
 ], "platforms");

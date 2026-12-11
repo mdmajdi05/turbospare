@@ -45,7 +45,7 @@ export default async function IndustryPage({ params }: P) {
           </div>
           <div className="space-y-8">
             <div className="titleblock p-5"><h2 className="text-xl">Relevant product categories</h2><ul className="mt-3 space-y-2">{cats.map((c) => <li key={c!.slug}><Link className="link" href={`/products/${c!.slug}`}>{c!.name}</Link></li>)}</ul></div>
-            {plats.length > 0 && <div className="titleblock p-5"><h2 className="text-xl">Related engine platforms</h2><ul className="mt-3 space-y-2">{plats.map((p) => <li key={p!.slug}><Link className="link" href={`/engine-platforms/${p!.slug}`}>{p!.name}</Link></li>)}</ul></div>}
+            {plats.length > 0 && <div className="titleblock p-5"><h2 className="text-xl">Related categories</h2><ul className="mt-3 space-y-2">{plats.map((p) => <li key={p!.slug}><Link className="link" href={`/categories/${p!.slug}`}>{p!.name}</Link></li>)}</ul></div>}
           </div>
         </div>
       </section>

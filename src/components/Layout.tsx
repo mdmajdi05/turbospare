@@ -12,8 +12,11 @@ export function PageHero({
   crumbs,
   children,
   aside,
+  eyebrow,
 }: {
   title: string;
+  /** Small uppercase label above the heading (e.g. the category group). */
+  eyebrow?: string;
   intro?: string;
   crumbs?: Crumb[];
   children?: React.ReactNode;
@@ -37,6 +40,7 @@ export function PageHero({
             </div>
           )}
           <span aria-hidden className="mb-5 block h-1 w-14 rounded-full bg-gradient-to-r from-leaf-500 to-leaf-700" />
+          {eyebrow && <p className="eyebrow mb-3">{eyebrow}</p>}
           <h1 className="text-ink-950">{title}</h1>
           {intro && (
             <p className="mt-5 max-w-[62ch] text-[1.02rem] leading-relaxed text-text/85 sm:text-lg">{intro}</p>

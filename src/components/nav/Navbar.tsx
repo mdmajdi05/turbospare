@@ -6,16 +6,12 @@ import { usePathname } from "next/navigation";
 import { Menu, Phone, Search, X } from "lucide-react";
 import { Logo } from "../Logo";
 import { QuoteButton } from "../QuoteButton";
-import { NavDropdown } from "./NavDropdown";
+import { MegaMenu } from "./MegaMenu";
 import { MobileMenu } from "./MobileMenu";
-import { NAV_ITEMS, isNavActive, type NavCategory, type NavMenu } from "./nav-data";
+import { MEGA_SECTIONS, MEGA_STRIP, NAV_ITEMS, isNavActive, type NavMenu } from "./nav-data";
 import { SITE } from "@/lib/site";
 
-type Props = {
-  categories: NavCategory[];
-};
-
-export function Navbar({ categories }: Props) {
+export function Navbar() {
   const pathname = usePathname();
   const [openMenu, setOpenMenu] = useState<NavMenu | null>(null);
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -76,7 +72,7 @@ export function Navbar({ categories }: Props) {
 
             if (item.menu === "products") {
               return (
-                <NavDropdown
+                <MegaMenu
                   key={item.label}
                   id="products-menu"
                   label={item.label}
@@ -84,17 +80,8 @@ export function Navbar({ categories }: Props) {
                   open={openMenu === "products"}
                   onOpen={() => setOpenMenu("products")}
                   onClose={() => setOpenMenu(null)}
-                  columns={3}
-                  align="left"
-                  eyebrow="Catalogue"
-                  heading="Parts & Products"
-                  viewAll={{ href: "/products", label: "View all" }}
-                  entries={categories.map((category) => ({
-                    name: category.name,
-                    href: `/products/${category.slug}`,
-                    icon: category.icon,
-                    meta: `${category.partCount} listings`,
-                  }))}
+                  sections={MEGA_SECTIONS}
+                  strip={MEGA_STRIP}
                 />
               );
             }
@@ -160,7 +147,7 @@ export function Navbar({ categories }: Props) {
     </header>
 
     <div id="mobile-nav">
-      <MobileMenu open={mobileOpen} onClose={closeMobile} categories={categories} />
+      <MobileMenu open={mobileOpen} onClose={closeMobile} />
     </div>
     </>
   );

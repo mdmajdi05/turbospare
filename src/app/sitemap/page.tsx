@@ -7,15 +7,15 @@ import { HTML_SITEMAP_PAGE_SIZE } from "@/lib/sitemap";
 import { SITEMAP_FAQS } from "@/lib/faqs";
 import { meta } from "@/lib/page";
 
-export const metadata = meta("/sitemap", "Sitemap: All Turbospare Pages and Product Directories", "Find every page on the Turbospare website: product categories, engine platforms, brands, industries, resources and paginated product directories.", { tails: [] });
+export const metadata = meta("/sitemap", "Sitemap: All Turbospare Pages and Product Directories", "Find every page on the Turbospare website: product categories, engine platforms and category groups, brands, industries, resources and paginated product directories.", { tails: [] });
 const crumbs = [{ name: "Home", path: "/" }, { name: "Sitemap", path: "/sitemap" }];
 
 export default function HtmlSitemap() {
   const pages = Math.ceil(getProductCount() / HTML_SITEMAP_PAGE_SIZE);
   const groups: [string, [string, string][]][] = [
-    ["Main pages", [["/", "Home"], ["/about", "About"], ["/products", "Products"], ["/engine-platforms", "Engine platforms"], ["/brands", "Brands"], ["/industries", "Industries"], ["/federal-supply-groups", "Federal supply groups"], ["/quality-compliance", "Quality & compliance"], ["/blog", "Resources"], ["/faq", "FAQ"], ["/contact", "Contact"], ["/request-a-quote", "Request a quote"]]],
+    ["Main pages", [["/", "Home"], ["/about", "About"], ["/products", "Products"], ["/categories", "Categories"], ["/brands", "Brands"], ["/industries", "Industries"], ["/federal-supply-groups", "Federal supply groups"], ["/quality-compliance", "Quality & compliance"], ["/blog", "Resources"], ["/faq", "FAQ"], ["/contact", "Contact"], ["/request-a-quote", "Request a quote"]]],
     ["Product categories", getCategories().map((c) => [`/products/${c.slug}`, c.name])],
-    ["Engine platforms", getPlatforms().map((p) => [`/engine-platforms/${p.slug}`, p.name])],
+    ["Categories", getPlatforms().map((p) => [`/categories/${p.slug}`, p.name])],
     ["Brands", getBrands().map((b) => [`/brands/${b.slug}`, b.manufacturer])],
     ["Industries", getIndustries().map((i) => [`/industries/${i.slug}`, i.name])],
     ["Resources", getPosts().map((p) => [`/blog/${p.slug}`, p.title])],

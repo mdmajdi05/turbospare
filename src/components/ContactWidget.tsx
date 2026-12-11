@@ -176,8 +176,8 @@ const QA_LIST: QA[] = [
     chip: false,
     keywords: ["engine", "platform", "aircraft", "turbine", "airframe"],
     reply: {
-      text: "Requests are organised by engine platform, alongside airframe and industrial gas turbine parts. Each platform page explains how to frame a request for that engine family.",
-      link: { href: "/engine-platforms", label: "View engine platforms" },
+      text: "Requests are organised by category, covering engine platforms alongside airframe and industrial gas turbine parts. Each category page explains how to frame a request for that engine family.",
+      link: { href: "/categories", label: "View categories" },
     },
   },
 ];

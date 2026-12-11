@@ -14,9 +14,9 @@ export function pageEntries(): Entry[] {
   const e: Entry[] = [];
   const add = (path: string, lastmod = site, priority = "0.6") => e.push({ loc: abs(path), lastmod, priority });
   add("/", site, "1.0");
-  for (const p of ["/about", "/products", "/engine-platforms", "/brands", "/industries", "/federal-supply-groups", "/quality-compliance", "/contact", "/request-a-quote", "/blog", "/faq", "/sitemap"]) add(p, site, "0.8");
+  for (const p of ["/about", "/products", "/categories", "/brands", "/industries", "/federal-supply-groups", "/quality-compliance", "/contact", "/request-a-quote", "/blog", "/faq", "/sitemap"]) add(p, site, "0.8");
   for (const c of getCategories()) add(`/products/${c.slug}`, latestUpdate(getProductsByCategory(c.slug)), "0.9");
-  getPlatforms().forEach((p) => add(`/engine-platforms/${p.slug}`));
+  getPlatforms().forEach((p) => add(`/categories/${p.slug}`));
   getBrands().forEach((b) => add(`/brands/${b.slug}`));
   getIndustries().forEach((i) => add(`/industries/${i.slug}`));
   getPosts().forEach((p) => add(`/blog/${p.slug}`, new Date(p.updatedAt).toISOString(), "0.7"));

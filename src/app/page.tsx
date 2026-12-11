@@ -91,7 +91,7 @@ export default function HomePage() {
             </form>
             <div className="mt-4 flex flex-wrap gap-3">
               <QuoteButton />
-              <Link href="/products" className="btn btn-outline">Browse categories</Link>
+              <Link href="/categories" className="btn btn-outline">Browse categories</Link>
             </div>
             <dl className="mt-9 grid max-w-xl grid-cols-3 gap-4 border-t border-leaf-200/80 pt-5 text-sm">
               {[[String(cats.length), "product categories"], [String(getPlatforms().length), "engine platforms"], ["Houston, TX", "sales office"]].map(([n, l]) => (
@@ -184,10 +184,10 @@ export default function HomePage() {
 
       <section className="section" aria-labelledby="platforms-h">
         <div className="wrap">
-          <SectionHead eyebrow="Platforms" title="Parts requests by engine platform" intro="Operators usually think in engine families. Each platform page explains how to frame a request for that family." href="/engine-platforms" hrefLabel="All platforms" />
+          <SectionHead eyebrow="Categories" title="Parts requests by engine platform" intro="Operators usually think in engine families. Each category page explains how to frame a request for that family." href="/categories" hrefLabel="All categories" />
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {platforms.map((p) => (
-              <Link key={p.slug} href={`/engine-platforms/${p.slug}`} className="surface-card group flex h-full flex-col overflow-hidden">
+              <Link key={p.slug} href={`/categories/${p.slug}`} className="surface-card group flex h-full flex-col overflow-hidden">
                 <span className="relative grid aspect-[16/9] w-full place-items-center overflow-hidden border-b border-line bg-gradient-to-br from-leaf-50 via-white to-leaf-100/80">
                   <span aria-hidden className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_right,rgba(234,88,12,0.05)_1px,transparent_1px),linear-gradient(to_bottom,rgba(234,88,12,0.05)_1px,transparent_1px)] bg-[size:28px_28px]" />
                   <span className="relative grid size-14 place-items-center rounded-2xl border border-leaf-200 bg-white text-leaf-700 shadow-sm transition-transform duration-300 group-hover:scale-105 group-hover:border-leaf-500 group-hover:text-leaf-800">
@@ -198,7 +198,7 @@ export default function HomePage() {
                 <span className="flex flex-1 flex-col p-5">
                   <span className="font-display text-lg font-extrabold text-ink-900 group-hover:text-leaf-800">{p.name}</span>
                   <span className="mt-1 flex-1 text-sm text-muted">{p.maker}</span>
-                  <span className="mt-4 inline-flex items-center gap-1 text-sm font-extrabold text-leaf-800">View platform <ArrowUpRight className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden /></span>
+                  <span className="mt-4 inline-flex items-center gap-1 text-sm font-extrabold text-leaf-800">View category <ArrowUpRight className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden /></span>
                 </span>
               </Link>
             ))}

@@ -8,7 +8,7 @@ type Cat = { slug: string; name: string };
 
 const EXPLORE: [string, string][] = [
   ["/products", "All products"],
-  ["/engine-platforms", "Engine platforms"],
+  ["/categories", "Categories"],
   ["/brands", "Brands & manufacturers"],
   ["/industries", "Industries we serve"],
   ["/federal-supply-groups", "Federal supply groups"],

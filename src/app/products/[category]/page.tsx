@@ -85,7 +85,7 @@ export default async function CategoryPage({ params }: P) {
         <section className="section">
           <div className="wrap grid gap-10 md:grid-cols-2">
             {industries.length > 0 && (<div><SectionHead title="Industries that request these parts" /><ul className="space-y-2">{industries.map((i) => <li key={i.slug}><Link className="link" href={`/industries/${i.slug}`}>{i.name}</Link></li>)}</ul></div>)}
-            {platforms.length > 0 && (<div><SectionHead title="Related engine platforms" /><ul className="space-y-2">{platforms.map((p) => <li key={p.slug}><Link className="link" href={`/engine-platforms/${p.slug}`}>{p.name}</Link></li>)}</ul></div>)}
+            {platforms.length > 0 && (<div><SectionHead title="Related categories" /><ul className="space-y-2">{platforms.map((p) => <li key={p.slug}><Link className="link" href={`/categories/${p.slug}`}>{p.name}</Link></li>)}</ul></div>)}
           </div>
         </section>
       )}

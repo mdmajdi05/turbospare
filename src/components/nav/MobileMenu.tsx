@@ -7,13 +7,12 @@ import { ArrowUpRight, ChevronDown, Mail, Package, Phone, X } from "lucide-react
 import { Logo } from "../Logo";
 import { QuoteButton } from "../QuoteButton";
 import { Icon } from "../Icon";
-import { NAV_ITEMS, isNavActive, type NavCategory } from "./nav-data";
+import { MEGA_SECTIONS, NAV_ITEMS, isNavActive } from "./nav-data";
 import { SITE } from "@/lib/site";
 
 type Props = {
   open: boolean;
   onClose: () => void;
-  categories: NavCategory[];
 };
 
 function Accordion({
@@ -58,7 +57,7 @@ function Accordion({
   );
 }
 
-export function MobileMenu({ open, onClose, categories }: Props) {
+export function MobileMenu({ open, onClose }: Props) {
   const pathname = usePathname();
   const panelRef = useRef<HTMLElement>(null);
   const closeRef = useRef<HTMLButtonElement>(null);
@@ -192,20 +191,27 @@ export function MobileMenu({ open, onClose, categories }: Props) {
                       All products
                       <ArrowUpRight className="size-4" aria-hidden />
                     </Link>
-                    <ul className="mt-0.5 space-y-0.5">
-                      {categories.map((category) => (
-                        <li key={category.slug}>
-                          <Link
-                            href={`/products/${category.slug}`}
-                            onClick={close}
-                            className="flex items-center gap-2.5 rounded-lg px-2 py-2 text-sm font-semibold text-ink-700 transition-colors hover:bg-white hover:text-leaf-800"
-                          >
-                            <Icon name={category.icon} className="size-4 text-leaf-700" />
-                            {category.name}
-                          </Link>
-                        </li>
-                      ))}
-                    </ul>
+                    {MEGA_SECTIONS.map((group) => (
+                      <div key={group.id} className="mt-2">
+                        <p className="px-2 pb-1 pt-1.5 text-[0.64rem] font-extrabold uppercase tracking-[0.16em] text-leaf-700">{group.label}</p>
+                        <ul className="space-y-0.5">
+                          {group.links.map((link) => (
+                            <li key={link.name}>
+                              <Link
+                                href={link.href}
+                                onClick={close}
+                                className={`flex items-center gap-2.5 rounded-lg px-2 py-2 text-sm font-semibold transition-colors hover:bg-white hover:text-leaf-800 ${
+                                  link.cta ? "text-leaf-800" : "text-ink-700"
+                                }`}
+                              >
+                                <Icon name={link.icon} className="size-4 shrink-0 text-leaf-700" />
+                                {link.name}
+                              </Link>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    ))}
                   </Accordion>
                 );
               }

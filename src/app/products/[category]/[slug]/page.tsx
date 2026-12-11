@@ -78,7 +78,7 @@ export default async function ProductPage({ params }: P) {
             <h2 className="mt-10!">Applications and compatible equipment</h2>
             <p>Parts in this category are typically requested for:</p>
             <ul>{c.applications.map((a) => <li key={a}>{a}</li>)}</ul>
-            <p>Compatible equipment for <span className="pn">{p.partNumber}</span> is not stated on this page because fitment depends on engine or aircraft configuration. Tell us the model and serial number and we will check it.{platforms.length > 0 && <> Related families: {platforms.map((x, i) => <span key={x.slug}>{i > 0 && ", "}<Link className="link" href={`/engine-platforms/${x.slug}`}>{x.name}</Link></span>)}.</>}</p>
+            <p>Compatible equipment for <span className="pn">{p.partNumber}</span> is not stated on this page because fitment depends on engine or aircraft configuration. Tell us the model and serial number and we will check it.{platforms.length > 0 && <> Related families: {platforms.map((x, i) => <span key={x.slug}>{i > 0 && ", "}<Link className="link" href={`/categories/${x.slug}`}>{x.name}</Link></span>)}.</>}</p>
             <h2 className="mt-10!">What to send with your request</h2>
             <ul>{c.rfqChecklist.map((r) => <li key={r}>{r}</li>)}</ul>
           </div>

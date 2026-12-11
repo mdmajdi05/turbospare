@@ -3,6 +3,7 @@ import productsJson from "@/data/products.json";
 import categoriesJson from "@/data/categories.json"
 import platformsJson from "@/data/site-categories.json";
 import blogJson from "@/data/blog.json";
+import { buildGroups, normalizePlatform } from "./category-groups";
 import type { BlogPost, Brand, FsgCategory, Industry, Platform, Product, ProductCategory } from "./types";
 
 /**
@@ -13,7 +14,8 @@ const products = productsJson as unknown as Product[];
 const cats = categoriesJson as unknown as {
   fsgCategories: FsgCategory[]; industries: Industry[]; productCategories: ProductCategory[]; partCategories: Brand[];
 };
-const platforms = platformsJson as unknown as Platform[];
+const platforms = (platformsJson as unknown as Platform[]).map(normalizePlatform);
+const categoryGroups = buildGroups(platforms);
 const posts = (blogJson as unknown as BlogPost[]).slice().sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
 
 const byCategory = new Map<string, Product[]>();
@@ -31,6 +33,8 @@ export const getIndustries = () => cats.industries;
 export const getIndustry = (slug: string) => cats.industries.find((i) => i.slug === slug);
 export const getFsgCategories = () => cats.fsgCategories;
 export const getPlatforms = () => platforms;
+/** The /categories structure: reference groups, in reference order. */
+export const getCategoryGroups = () => categoryGroups;
 export const getPlatform = (slug: string) => platforms.find((p) => p.slug === slug);
 export const getPosts = () => posts;
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);
@@ -39,6 +43,13 @@ export const getAllProducts = () => products;
 export const getProductCount = () => products.length;
 export const getProduct = (category: string, slug: string) => bySlug.get(`${category}/${slug}`);
 export const getProductsByCategory = (slug: string) => byCategory.get(slug) ?? [];
+/** Accepts one product-category slug or a comma-separated list (used by /categories/[slug]). */
+export function getProductsByCategories(slugs?: string): Product[] {
+  if (!slugs) return products;
+  const list = [...new Set(slugs.split(",").map((s) => s.trim()).filter(Boolean))];
+  if (list.length === 1) return getProductsByCategory(list[0]);
+  return list.flatMap(getProductsByCategory);
+}
 export const getProductsByBrand = (slug: string) => products.filter((p) => p.manufacturerSlug === slug);
 
 export function getRelatedProducts(p: Product, n = 6): Product[] {
@@ -58,7 +69,7 @@ export type ProductQuery = {
 };
 
 export function queryProducts({ category, type, brand, q, sort = "relevance", offset = 0, limit = 24 }: ProductQuery) {
-  let list = category ? getProductsByCategory(category) : products;
+  let list = getProductsByCategories(category);
   if (type) {
     const typeSet = new Set(type.split(",").map((s) => s.trim()).filter(Boolean));
     if (typeSet.size) list = list.filter((p) => typeSet.has(p.typeSlug));
@@ -91,7 +102,7 @@ export function getProductFacets({ category, brand }: { category?: string; brand
   brands: FacetCount[];
   types: FacetCount[];
 } {
-  let list = category ? getProductsByCategory(category) : products;
+  let list = getProductsByCategories(category);
   if (brand) list = list.filter((p) => p.manufacturerSlug === brand);
 
   const brandMap = new Map<string, FacetCount>();

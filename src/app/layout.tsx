@@ -36,7 +36,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body suppressHydrationWarning>
         <Providers>
           <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-[100] focus:bg-white focus:px-4 focus:py-3 focus:font-semibold">Skip to main content</a>
-          <Navbar categories={cats} />
+          <Navbar />
           <main id="main">{children}</main>
           <Footer categories={cats} />
           <QuoteDialog />

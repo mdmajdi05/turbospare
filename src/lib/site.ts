@@ -28,7 +28,7 @@ export const abs = (path = "/") => `${SITE.url}${path.startsWith("/") ? path : `
 
 export const MAIN_NAV = [
   { label: "Products", href: "/products" },
-  { label: "Engine Platforms", href: "/engine-platforms" },
+  { label: "Categories", href: "/categories" },
   { label: "Brands", href: "/brands" },
   { label: "Industries", href: "/industries" },
   { label: "Quality", href: "/quality-compliance" },

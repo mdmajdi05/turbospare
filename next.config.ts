@@ -14,7 +14,8 @@ const nextConfig: NextConfig = {
     return [
       { source: "/sitemap_index.xml", destination: "/sitemap.xml", permanent: true },
       { source: "/product-category/:slug", destination: "/products/:slug", permanent: true },
-      { source: "/categories", destination: "/products", permanent: true },
+      { source: "/engine-platforms", destination: "/categories", permanent: true },
+      { source: "/engine-platforms/:slug", destination: "/categories/:slug", permanent: true },
       { source: "/faqs", destination: "/faq", permanent: true },
       { source: "/contact-us", destination: "/contact", permanent: true },
       { source: "/about-us", destination: "/about", permanent: true },

@@ -171,8 +171,8 @@ export default function AboutPage() {
                     thirteen product groups
                   </Link>
                   , from engine hot-section parts to landing gear and consumables, and cover{" "}
-                  <Link className="link" href="/engine-platforms">
-                    twelve engine and turbine families
+                  <Link className="link" href="/categories">
+                    engine, turbine and part-group categories
                   </Link>
                   . The{" "}
                   <Link className="link" href="/industries">
@@ -265,7 +265,7 @@ export default function AboutPage() {
               <ul className="mt-3 space-y-2.5">
                 {[
                   ["/products", "Browse 13 product categories"],
-                  ["/engine-platforms", "Explore 12 engine platforms"],
+                  ["/categories", "Explore all categories"],
                   ["/quality-compliance", "Quality & traceability practice"],
                   ["/contact", "Contact the sales team"],
                 ].map(([href, label]) => (
