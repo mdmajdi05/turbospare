@@ -1,5 +1,5 @@
 import { mkdirSync, writeFileSync } from "node:fs";
-import { TYPES, FSG, CATEGORIES, BRANDS, INDUSTRIES, PLATFORMS } from "./taxonomy.mjs";
+import { TYPES, FSG, CATEGORIES, CATEGORY_CODES, PART_PREFIX, DESCRIPTIONS, BRANDS, INDUSTRIES, PLATFORMS } from "./taxonomy.mjs";
 
 const PER_CATEGORY = Number(process.env.PRODUCTS_PER_CATEGORY ?? 140);
 const out = (p, data) => writeFileSync(p, JSON.stringify(data, null, 1));
@@ -19,33 +19,29 @@ function rng(seed) {
 }
 const rand = rng(20261209);
 const pick = (arr) => arr[Math.floor(rand() * arr.length)];
-const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 const pad = (n) => String(n).padStart(2, "0");
 
 // ---------- products ----------
 const brandBySlug = Object.fromEntries(BRANDS.map((b) => [b[0], b]));
-const PREFIX = ["HS", "AE", "TC", "AS", "APU", "FS", "HY", "EL", "AV", "LG", "AA", "EA", "CN"];
-const FORMS = ["assembly", "unit", "kit", "set"];
 const LETTERS = "ABCDEFGHJKLMNPRSTUVW";
 const used = new Set();
 const products = [];
 const t0 = Date.parse("2025-03-01"), t1 = Date.parse("2026-06-30"), t2 = Date.parse("2026-11-30");
 
 CATEGORIES.forEach((c, ci) => {
-  const [slug, , , , , , rfq, , typeKeys, brandSlugs] = c;
+  const [slug, , , , , , rfq, , , brandSlugs] = c;
+  const [fsg, fsc] = CATEGORY_CODES[slug];
+  const descs = DESCRIPTIONS[slug];
   for (let i = 0; i < PER_CATEGORY; i++) {
-    const tk = typeKeys[i % typeKeys.length];
-    const [typeName, noun, , , fsg, fsc, typeSlugOverride] = TYPES[tk];
+    const [short, tk] = descs[i % descs.length];
+    const [typeName, , , , , , typeSlugOverride] = TYPES[tk];
     let pn;
-    do pn = `${PREFIX[ci]}-${1000 + Math.floor(rand() * 9000)}${LETTERS[Math.floor(rand() * LETTERS.length)]}`;
+    do pn = `${pick(PART_PREFIX[slug])}-${1000 + Math.floor(rand() * 9000)}${LETTERS[Math.floor(rand() * LETTERS.length)]}`;
     while (used.has(pn));
     used.add(pn);
-    const brand = rand() < 0.2 ? null : brandBySlug[pick(brandSlugs)];
+    const brand = brandSlugs.length ? brandBySlug[pick(brandSlugs)] : null;
     const mfr = brand ? brand[2] : "Various";
     const mfrSlug = brand ? brand[0] : "various";
-    let form = pick(FORMS);
-    if (noun.split(" ").pop() === form) form = "assembly";
-    const short = `${cap(noun)} ${form}`;
     const typeSlug = typeSlugOverride ?? typeName.toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
     const desc = `${short}. To request a quote, provide ${rfq.slice(0, 3).join(", ").toLowerCase()}. Availability, fitment, pricing, and documentation are confirmed by quote.`;
     const created = t0 + Math.floor(rand() * (t1 - t0));
@@ -131,14 +127,14 @@ out("data/categories.json", categories);
 
 // ---------- site-categories.json (engine platforms) ----------
 const platformCats = {
-  lm: ["turbine-engine-components", "engine-accessories", "fuel-system-components", "hot-stock"],
-  frame: ["turbine-engine-components", "hot-stock", "fuel-system-components", "avionics-components"],
-  air: ["aircraft-engine-parts", "engine-accessories", "fuel-system-components", "aircraft-consumables"],
+  lm: ["blades-nozzles", "accessories", "fuel-systems", "hot-stock"],
+  frame: ["blades-nozzles", "hot-stock", "fuel-systems", "control-systems"],
+  air: ["blades-nozzles", "accessories", "fuel-systems", "bearings-seals"],
 };
 const siteCategories = PLATFORMS.map(([slug, name, group, maker, description, intro, features, kind]) => ({
   id: `cat-${slug}`, name, slug, group, maker, description, intro, partCount: null,
   image: `/images/platforms/${slug}.svg`, icon: kind === "air" ? "plane" : "cog", features,
-  categorySlugs: platformCats[kind],
+  categorySlugs: [...(CATEGORIES.some((c) => c[0] === slug) ? [slug] : []), ...platformCats[kind]],
 }));
 out("data/site-categories.json", siteCategories);
 
