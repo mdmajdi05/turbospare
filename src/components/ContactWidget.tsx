@@ -332,11 +332,11 @@ export function ContactWidget() {
           id={chatPanelId}
           role="dialog"
           aria-label="Turbospare parts assistant"
-          className="animate-scale-in flex h-[min(40rem,calc(100dvh-13rem))] w-[min(94vw,25rem)] origin-bottom-right flex-col overflow-hidden rounded-[1.75rem] border border-line bg-[var(--surface-card)] shadow-card-hover"
+          className="animate-scale-in flex h-[min(46rem,calc(100dvh-12rem))] w-[min(94vw,30rem)] origin-bottom-right flex-col overflow-hidden rounded-[1.75rem] border border-line bg-[var(--surface-card)] shadow-card-hover"
         >
           {/* Header */}
           <div className="flex shrink-0 items-center gap-3 bg-gradient-to-r from-leaf-800 via-leaf-700 to-leaf-600 px-5 py-4 text-white">
-            <Image src="/chatbot-robot.png" alt="" width={56} height={57} className="h-14 w-auto shrink-0" />
+            <Image src="/chatbot-robot.png" alt="" width={56} height={57} className="h-10 w-auto shrink-0" />
             <div className="min-w-0 flex-1">
               <p className="flex items-center gap-1.5 font-display text-lg font-extrabold leading-tight">
                 Turbospare Bot
@@ -369,7 +369,7 @@ export function ContactWidget() {
               m.from === "bot" ? (
                 <div key={m.id} className="flex items-start gap-2">
                   <Image src="/chatbot-robot.png" alt="" width={40} height={41} className="mt-1 h-10 w-auto shrink-0" />
-                  <div className="max-w-[85%] rounded-2xl rounded-tl-md border border-line bg-[var(--surface-card)] px-4 py-3 text-[0.92rem] leading-relaxed text-[var(--color-text)] shadow-card">
+                  <div className="max-w-[90%] rounded-2xl rounded-tl-md border border-line bg-[var(--surface-card)] px-4 py-3 text-[1rem] leading-relaxed text-[var(--color-text)] shadow-card">
                     <p>{m.text}</p>
                     {m.link && (
                       <Link
@@ -396,7 +396,7 @@ export function ContactWidget() {
               ) : (
                 <div
                   key={m.id}
-                  className="max-w-[85%] self-end rounded-2xl rounded-tr-md bg-gradient-to-br from-leaf-600 to-leaf-800 px-4 py-3 text-[0.92rem] leading-relaxed text-white shadow-card"
+                  className="max-w-[90%] self-end rounded-2xl rounded-tr-md bg-gradient-to-br from-leaf-600 to-leaf-800 px-4 py-3 text-[1rem] leading-relaxed text-white shadow-card"
                 >
                   <p>{m.text}</p>
                   <p className="mt-1.5 text-right text-[0.68rem] font-semibold text-white/80">{fmtTime(m.at)}</p>
@@ -418,14 +418,14 @@ export function ContactWidget() {
             )}
 
             {/* Quick replies */}
-            <ul className="flex flex-wrap gap-2 pl-12" aria-label="Quick replies">
+            <ul className="flex flex-wrap gap-2.5 pl-12" aria-label="Quick replies">
               {QA_LIST.filter((q) => q.chip).map((q) => (
                 <li key={q.id}>
                   <button
                     type="button"
                     disabled={typing}
                     onClick={() => send(q.label, q.reply)}
-                    className="inline-flex items-center gap-1.5 rounded-full border border-leaf-200 bg-leaf-50 px-3.5 py-2 text-[0.8rem] font-semibold text-leaf-800 shadow-sm transition-colors hover:border-leaf-600 hover:bg-leaf-100 disabled:cursor-not-allowed disabled:opacity-50 dark:text-leaf-200"
+                    className="inline-flex items-center gap-1.5 rounded-full border border-leaf-200 bg-leaf-50 px-2 py-1 text-[0.9rem] font-semibold text-leaf-800 shadow-sm transition-colors hover:border-leaf-600 hover:bg-leaf-100 disabled:cursor-not-allowed disabled:opacity-50 dark:text-leaf-200"
                   >
                     <span aria-hidden>{q.emoji}</span>
                     {q.label}
@@ -436,7 +436,7 @@ export function ContactWidget() {
           </div>
 
           {/* Footer and input */}
-          <p className="flex shrink-0 items-center justify-center gap-1.5 border-t border-line py-2 text-[0.68rem] font-semibold text-muted">
+          <p className="flex shrink-0 items-center justify-center gap-1.5 border-t border-line py-0.5 text-[0.68rem] font-semibold text-muted">
             <Zap className="size-3" aria-hidden />
             Powered by <span className="font-extrabold text-leaf-700 dark:text-leaf-200">Turbospare</span>
           </p>

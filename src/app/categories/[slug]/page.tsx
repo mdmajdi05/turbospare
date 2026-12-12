@@ -102,7 +102,7 @@ export default async function CategoryDetailPage({ params }: P) {
 
       {/* Sibling categories in the same group, shown as tabs */}
       <nav aria-label={`More in ${p.group}`} className="border-b border-line bg-white">
-        <div className="wrap flex items-center gap-2 overflow-x-auto py-3">
+        <div className="wrap flex flex-wrap items-center gap-2 py-3">
           <span aria-current="page" className={`${tabClass} border-leaf-700 bg-leaf-700 text-white shadow-sm`}>
             All {short} <span className="opacity-80">({nf(total)})</span>
           </span>

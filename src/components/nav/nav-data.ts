@@ -1,4 +1,4 @@
-export type NavMenu = "products";
+export type NavMenu = "products" | "categories" | "brands";
 
 export type NavItem = {
   label: string;
@@ -13,12 +13,16 @@ export type NavItem = {
 export const NAV_ITEMS: NavItem[] = [
   { label: "Home", href: "/", match: "exact" },
   { label: "Parts & Products", href: "/products", menu: "products", match: "products-sub" },
-  { label: "Categories", href: "/categories", match: "prefix" },
-  { label: "Brands", href: "/brands", match: "prefix" },
+  { label: "Categories", href: "/categories", menu: "categories", match: "prefix" },
+  { label: "Brands", href: "/brands", menu: "brands", match: "prefix" },
   { label: "About", href: "/about", match: "exact" },
   { label: "Blog", href: "/blog", match: "prefix" },
   { label: "Contact", href: "/contact", match: "exact" },
 ];
+
+export type SimpleMenuLink = { name: string; href: string };
+export type SimpleMenu = { heading: string; links: SimpleMenuLink[]; allHref: string; allLabel: string };
+
 
 export function isNavActive(item: NavItem, pathname: string): boolean {
   const path = item.path ?? item.href.split("#")[0];
