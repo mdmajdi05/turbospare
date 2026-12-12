@@ -3,7 +3,7 @@ import { ArrowUpRight, Package } from "lucide-react";
 import { PageHero, CtaBand } from "@/components/Layout";
 import { FaqSection } from "@/components/FaqSection";
 import { JsonLd, pageGraph, itemListNode } from "@/lib/schema";
-import { getBrands } from "@/lib/data";
+import { getBrands } from "@/lib/catalog";
 import { BRANDS_FAQS } from "@/lib/faqs";
 import { meta } from "@/lib/page";
 

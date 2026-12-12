@@ -3,7 +3,7 @@ import { ArrowRight, BookOpen, Clock } from "lucide-react";
 import { PageHero, CtaBand } from "@/components/Layout";
 import { FaqSection } from "@/components/FaqSection";
 import { JsonLd, pageGraph, itemListNode } from "@/lib/schema";
-import { getPosts } from "@/lib/data";
+import { getPosts } from "@/lib/catalog";
 import { BLOG_FAQS } from "@/lib/faqs";
 import { meta } from "@/lib/page";
 

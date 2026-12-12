@@ -1,7 +1,8 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { PageHero } from "@/components/Layout";
-import { getAllProducts, getProductCount } from "@/lib/data";
+import { getProductsPage } from "@/lib/data";
+import { getProductCount } from "@/lib/catalog";
 import { HTML_SITEMAP_PAGE_SIZE } from "@/lib/sitemap";
 import { productPath, productTitle } from "@/lib/product-view";
 import { meta } from "@/lib/page";
@@ -21,7 +22,7 @@ export default async function DirectoryPage({ params }: P) {
   const n = Number((await params).page);
   const pages = Math.ceil(getProductCount() / HTML_SITEMAP_PAGE_SIZE);
   if (!Number.isInteger(n) || n < 1 || n > pages) notFound();
-  const items = getAllProducts().slice((n - 1) * HTML_SITEMAP_PAGE_SIZE, n * HTML_SITEMAP_PAGE_SIZE);
+  const items = getProductsPage((n - 1) * HTML_SITEMAP_PAGE_SIZE, HTML_SITEMAP_PAGE_SIZE);
   const crumbs = [{ name: "Home", path: "/" }, { name: "Sitemap", path: "/sitemap" }, { name: `Product directory ${n}`, path: `/sitemap/products/${n}` }];
   return (
     <>

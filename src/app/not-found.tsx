@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { QuoteButton } from "@/components/QuoteButton";
-import { getCategories } from "@/lib/data";
+import { getCategories } from "@/lib/catalog";
 
 export const metadata = { title: "Page not found | Turbospare", robots: { index: false, follow: true } };
 

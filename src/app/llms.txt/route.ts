@@ -1,4 +1,4 @@
-import { getBrands, getCategories, getIndustries, getPlatforms, getPosts } from "@/lib/data";
+import { getBrands, getCategories, getIndustries, getPlatforms, getPosts } from "@/lib/catalog";
 import { ADDRESS_LINE, SITE, abs } from "@/lib/site";
 
 export const revalidate = 86400;

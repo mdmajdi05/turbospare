@@ -6,7 +6,7 @@ import { QuoteButton } from "@/components/QuoteButton";
 import { JsonLd, pageGraph } from "@/lib/schema";
 import { ABOUT_FAQS } from "@/lib/faqs";
 import { ADDRESS_LINE, MAPS_URL, SITE } from "@/lib/site";
-import { getCategories, getPlatforms } from "@/lib/data";
+import { getCategories, getPlatforms } from "@/lib/catalog";
 import { meta } from "@/lib/page";
 
 export const metadata = meta(

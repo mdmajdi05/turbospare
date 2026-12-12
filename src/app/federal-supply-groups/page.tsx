@@ -3,7 +3,7 @@ import { PageHero, CtaBand } from "@/components/Layout";
 import { FaqSection } from "@/components/FaqSection";
 import { Icon } from "@/components/Icon";
 import { JsonLd, pageGraph } from "@/lib/schema";
-import { getFsgCategories } from "@/lib/data";
+import { getFsgCategories } from "@/lib/catalog";
 import { FSG_FAQS } from "@/lib/faqs";
 import { meta } from "@/lib/page";
 

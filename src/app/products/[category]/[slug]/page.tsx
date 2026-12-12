@@ -6,7 +6,8 @@ import { FaqSection } from "@/components/FaqSection";
 import { QuoteButton } from "@/components/QuoteButton";
 import { QuoteForm } from "@/components/QuoteForm";
 import { JsonLd, pageGraph, productNode } from "@/lib/schema";
-import { getAllProducts, getBrand, getCategory, getPlatforms, getProduct, getRelatedProducts } from "@/lib/data";
+import { getBrand, getCategory, getPlatforms } from "@/lib/catalog";
+import { getProduct, getProductsPage, getRelatedProducts } from "@/lib/data";
 import { productFaqs } from "@/lib/faqs";
 import { productPath, productTitle } from "@/lib/product-view";
 import { meta } from "@/lib/page";
@@ -14,7 +15,7 @@ import { meta } from "@/lib/page";
 type P = { params: Promise<{ category: string; slug: string }> };
 export const revalidate = 3600;
 export const dynamicParams = true; // 50k+ products render on first request and are then cached
-export const generateStaticParams = () => getAllProducts().slice(0, 24).map((p) => ({ category: p.categorySlug, slug: p.slug }));
+export const generateStaticParams = () => getProductsPage(0, 24).map((p) => ({ category: p.categorySlug, slug: p.slug }));
 
 export async function generateMetadata({ params }: P) {
   const { category, slug } = await params;

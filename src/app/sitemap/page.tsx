@@ -2,7 +2,7 @@ import Link from "next/link";
 import { PageHero } from "@/components/Layout";
 import { FaqSection } from "@/components/FaqSection";
 import { JsonLd, pageGraph } from "@/lib/schema";
-import { getBrands, getCategories, getIndustries, getPlatforms, getPosts, getProductCount } from "@/lib/data";
+import { getBrands, getCategories, getIndustries, getPlatforms, getPosts, getProductCount } from "@/lib/catalog";
 import { HTML_SITEMAP_PAGE_SIZE } from "@/lib/sitemap";
 import { SITEMAP_FAQS } from "@/lib/faqs";
 import { meta } from "@/lib/page";

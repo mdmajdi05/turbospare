@@ -7,7 +7,7 @@ import { CtaBand, SectionHead } from "@/components/Layout";
 import { Icon } from "@/components/Icon";
 import { JsonLd, pageGraph, itemListNode } from "@/lib/schema";
 import { getCategoryCardStyle } from "@/lib/category-styles";
-import { getCategories, getIndustries, getPlatforms, getPosts, getProductCount } from "@/lib/data";
+import { getCategories, getIndustries, getPlatforms, getPosts, getProductCount } from "@/lib/catalog";
 import { HOME_FAQS } from "@/lib/faqs";
 import { meta } from "@/lib/page";
 import { ContactWidget } from "@/components/ContactWidget";

@@ -3,7 +3,7 @@ import { PageHero, CtaBand } from "@/components/Layout";
 import { FaqSection } from "@/components/FaqSection";
 import { CategoryBrowser, type BrowserGroup } from "@/components/CategoryBrowser";
 import { JsonLd, pageGraph, itemListNode } from "@/lib/schema";
-import { getCategoryGroups, getProductsByCategories } from "@/lib/data";
+import { countProducts, getCategoryGroups } from "@/lib/catalog";
 import { CATEGORIES_FAQS } from "@/lib/faqs";
 import { meta } from "@/lib/page";
 
@@ -30,7 +30,7 @@ export default function CategoriesPage() {
     name: g.name,
     subtitle: g.subtitle,
     asCards: g.asCards,
-    items: g.items.map((p) => ({ slug: p.slug, name: p.name, description: p.description, features: p.features, partCount: getProductsByCategories(p.categorySlugs.join(",")).length, icon: p.icon })),
+    items: g.items.map((p) => ({ slug: p.slug, name: p.name, description: p.description, features: p.features, partCount: countProducts(p.categorySlugs.join(",")), icon: p.icon })),
   }));
 
   return (

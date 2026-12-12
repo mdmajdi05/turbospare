@@ -8,10 +8,8 @@ import { QuoteButton } from "@/components/QuoteButton";
 import { ProductExplorer } from "@/components/ProductExplorer";
 import { Icon } from "@/components/Icon";
 import { JsonLd, pageGraph, itemListNode } from "@/lib/schema";
-import {
-  getCategory, getCategoryGroups, getIndustries, getPlatform, getPlatforms, getProductFacets,
-  getProductsByCategories, queryProducts,
-} from "@/lib/data";
+import { getCategory, getCategoryGroups, getIndustries, getPlatform, getPlatforms } from "@/lib/catalog";
+import { getProductFacets, getProductsByCategories, queryProducts } from "@/lib/data";
 import { toListItem, productPath, productTitle } from "@/lib/product-view";
 import { platformFaqs } from "@/lib/faqs";
 import { SITE } from "@/lib/site";

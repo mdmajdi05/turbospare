@@ -4,6 +4,7 @@ import { TYPES, FSG, CATEGORIES, CATEGORY_CODES, PART_PREFIX, DESCRIPTIONS, BRAN
 const PER_CATEGORY = Number(process.env.PRODUCTS_PER_CATEGORY ?? 140);
 const out = (p, data) => writeFileSync(p, JSON.stringify(data, null, 1));
 mkdirSync("data", { recursive: true });
+mkdirSync("data-source", { recursive: true });
 mkdirSync("public/images/categories", { recursive: true });
 mkdirSync("public/images/platforms", { recursive: true });
 
@@ -90,7 +91,8 @@ CATEGORIES.forEach((c, ci) => {
     });
   }
 });
-out("data/products.json", products);
+// The full catalogue is kept OUT of src/ so it is never bundled; scripts/shard-products.mjs splits it into src/data/products/*.
+out("data-source/products.json", products);
 
 const countBy = (fn) => products.reduce((m, p) => ((m[fn(p)] = (m[fn(p)] ?? 0) + 1), m), {});
 const byCat = countBy((p) => p.category);

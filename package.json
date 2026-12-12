@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
-    "generate:data": "node scripts/generate-data.mjs",
+    "generate:data": "node scripts/generate-data.mjs && npm run shard:data",
+    "shard:data": "node --max-old-space-size=4096  scripts/shard-products.mjs",
     "audit": "node scripts/audit.mjs"
   },
   "dependencies": {

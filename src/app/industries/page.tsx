@@ -3,7 +3,7 @@ import { PageHero, CtaBand } from "@/components/Layout";
 import { FaqSection } from "@/components/FaqSection";
 import { Icon } from "@/components/Icon";
 import { JsonLd, pageGraph, itemListNode } from "@/lib/schema";
-import { getIndustries } from "@/lib/data";
+import { getIndustries } from "@/lib/catalog";
 import { INDUSTRIES_FAQS } from "@/lib/faqs";
 import { meta } from "@/lib/page";
 

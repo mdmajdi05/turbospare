@@ -1,6 +1,7 @@
 import "server-only";
 import { abs } from "./site";
-import { getAllProducts, getBrands, getCategories, getIndustries, getPlatforms, getPosts, latestUpdate, getProductsByCategory, siteLastModified } from "./data";
+import { getBrands, getCategories, getCategoryUpdatedAt, getIndustries, getPlatforms, getPosts, getProductCount, siteLastModified } from "./catalog";
+import { getProductsPage } from "./data";
 import { productPath } from "./product-view";
 
 /** XML sitemap protocol limit is 50,000 URLs / 50 MB per file. Default 10,000 per chunk; override with SITEMAP_CHUNK. */
@@ -15,7 +16,7 @@ export function pageEntries(): Entry[] {
   const add = (path: string, lastmod = site, priority = "0.6") => e.push({ loc: abs(path), lastmod, priority });
   add("/", site, "1.0");
   for (const p of ["/about", "/products", "/categories", "/brands", "/industries", "/federal-supply-groups", "/quality-compliance", "/contact", "/request-a-quote", "/blog", "/faq", "/sitemap"]) add(p, site, "0.8");
-  for (const c of getCategories()) add(`/products/${c.slug}`, latestUpdate(getProductsByCategory(c.slug)), "0.9");
+  for (const c of getCategories()) add(`/products/${c.slug}`, getCategoryUpdatedAt(c.slug), "0.9");
   getPlatforms().forEach((p) => add(`/categories/${p.slug}`));
   getBrands().forEach((b) => add(`/brands/${b.slug}`));
   getIndustries().forEach((i) => add(`/industries/${i.slug}`));
@@ -26,15 +27,14 @@ export function pageEntries(): Entry[] {
 /** Number of product chunks (ids 1..N). Memoized so per-request id validation stays cheap. */
 let cachedChunkCount: number | null = null;
 export const productChunkCount = () =>
-  (cachedChunkCount ??= Math.max(1, Math.ceil(getAllProducts().length / SITEMAP_CHUNK)));
+  (cachedChunkCount ??= Math.max(1, Math.ceil(getProductCount() / SITEMAP_CHUNK)));
 
 /** Chunk ids: 0 = non-product routes, 1..N = product chunks. */
 export const generateSitemaps = (): { id: number }[] =>
   Array.from({ length: productChunkCount() + 1 }, (_, id) => ({ id }));
 
 export function productEntries(chunk: number): Entry[] {
-  return getAllProducts()
-    .slice((chunk - 1) * SITEMAP_CHUNK, chunk * SITEMAP_CHUNK)
+  return getProductsPage((chunk - 1) * SITEMAP_CHUNK, SITEMAP_CHUNK)
     .map((p) => ({ loc: abs(productPath(p)), lastmod: p.updatedAt, priority: "0.5" }));
 }
 
