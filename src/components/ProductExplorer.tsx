@@ -57,6 +57,30 @@ async function fetchProducts(p: {
   return r.json();
 }
 
+function RequestedPartCard({ term }: { term: string }) {
+  return (
+    <li className="surface-card flex flex-col overflow-hidden p-4">
+      <div className="grid h-40 place-items-center rounded-xl border border-line bg-gradient-to-br from-leaf-50 via-white to-ink-50 text-leaf-700">
+        <Package className="size-8" strokeWidth={1.7} aria-hidden />
+      </div>
+      <div className="mt-4 flex flex-1 flex-col">
+        <p className="pn line-clamp-2 break-all font-display text-base font-bold text-ink-900">{term}</p>
+        <p className="mt-3 flex items-center gap-1.5 text-xs font-semibold text-leaf-700">
+          <CheckCircle2 className="size-3.5 shrink-0" aria-hidden />
+          Available on request
+        </p>
+        <div className="mt-4">
+          <QuoteButton
+            className="min-h-10! w-full px-3! py-1.5! text-sm"
+            label="Quote"
+            context={{ partNumber: term, productName: `Part number ${term}` }}
+          />
+        </div>
+      </div>
+    </li>
+  );
+}
+
 export function ProductExplorer({
   category,
   brand,
@@ -172,9 +196,8 @@ export function ProductExplorer({
                 type="button"
                 onClick={() => setView("grid")}
                 aria-pressed={view === "grid"}
-                className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm font-semibold transition-colors ${
-                  view === "grid" ? "bg-leaf-700 text-white" : "text-ink-700 hover:bg-leaf-50"
-                }`}
+                className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm font-semibold transition-colors ${view === "grid" ? "bg-leaf-700 text-white" : "text-ink-700 hover:bg-leaf-50"
+                  }`}
               >
                 <LayoutGrid className="size-4" aria-hidden />
                 Grid
@@ -183,9 +206,8 @@ export function ProductExplorer({
                 type="button"
                 onClick={() => setView("table")}
                 aria-pressed={view === "table"}
-                className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm font-semibold transition-colors ${
-                  view === "table" ? "bg-leaf-700 text-white" : "text-ink-700 hover:bg-leaf-50"
-                }`}
+                className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm font-semibold transition-colors ${view === "table" ? "bg-leaf-700 text-white" : "text-ink-700 hover:bg-leaf-50"
+                  }`}
               >
                 <List className="size-4" aria-hidden />
                 Table
@@ -197,9 +219,8 @@ export function ProductExplorer({
             <button
               type="button"
               onClick={() => selectSingleType("")}
-              className={`surface-card flex flex-col justify-between p-4 text-left ${
-                selectedTypes.length === 0 ? "border-leaf-600 bg-leaf-50/60" : ""
-              }`}
+              className={`surface-card flex flex-col justify-between p-4 text-left ${selectedTypes.length === 0 ? "border-leaf-600 bg-leaf-50/60" : ""
+                }`}
             >
               <span className="line-clamp-2 text-xs font-bold text-ink-900">All {exploreLabel}</span>
               <span className="my-4 grid place-items-center text-leaf-700">
@@ -215,9 +236,8 @@ export function ProductExplorer({
                   key={t.slug}
                   type="button"
                   onClick={() => selectSingleType(t.slug)}
-                  className={`surface-card flex flex-col justify-between p-4 text-left ${
-                    active ? "border-leaf-600 bg-leaf-50/60" : ""
-                  }`}
+                  className={`surface-card flex flex-col justify-between p-4 text-left ${active ? "border-leaf-600 bg-leaf-50/60" : ""
+                    }`}
                 >
                   <span className="line-clamp-2 text-xs font-bold text-ink-900">{t.name}</span>
                   <span className="my-4 grid place-items-center text-leaf-700">
@@ -271,7 +291,7 @@ export function ProductExplorer({
                 <ChevronDown className="chev size-4 text-muted transition-transform" aria-hidden />
               </summary>
               <ul className="mt-3 max-h-56 space-y-2 overflow-y-auto pr-1 text-sm">
-                {brandOptions.map((b,i) => (
+                {brandOptions.map((b, i) => (
                   <li key={i} className="flex items-center justify-between gap-2">
                     <label className="flex min-w-0 cursor-pointer items-center gap-2 text-ink-800">
                       <input
@@ -323,7 +343,9 @@ export function ProductExplorer({
               <p className="mt-2 text-sm text-muted" role="status" aria-live="polite">
                 {isFetching
                   ? "Loading part numbers…"
-                  : `Showing 1–${items.length} of ${total.toLocaleString("en-US")} parts${q ? ` for “${q}”` : ""}`}
+                  : items.length === 0 && q
+                    ? `No catalogue match for “${q}”. Request a quote below.`
+                    : `Showing 1–${items.length} of ${total.toLocaleString("en-US")} parts${q ? ` for “${q}”` : ""}`}
               </p>
             </div>
 
@@ -352,21 +374,28 @@ export function ProductExplorer({
               </button>
             </div>
           ) : items.length === 0 && !isFetching ? (
-            <div className="mt-5 rounded-panel border border-dashed border-leaf-200 bg-white p-6">
-              <p className="font-semibold">No listing matches your current filters.</p>
-              <p className="mt-1 text-muted">The catalogue is a starting point. We can still check this part number for you.</p>
-              <div className="mt-4 flex flex-wrap gap-3">
-                <QuoteButton
-                  context={{ partNumber: q, productName: q ? `Part number ${q}` : undefined }}
-                  label="Ask us to source this part"
-                />
-                {hasActiveFilters && (
-                  <button type="button" onClick={clearFilters} className="btn btn-outline">
+            q ? (
+              <div className="mt-5">
+                <ul className="grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
+                  <RequestedPartCard term={q.slice(0, 80)} />
+                </ul>
+                {(selectedTypes.length > 0 || selectedBrands.length > 0) && (
+                  <button type="button" onClick={clearFilters} className="btn btn-outline mt-4">
                     Clear filters
                   </button>
                 )}
               </div>
-            </div>
+            ) : (
+              <div className="mt-5 rounded-panel border border-dashed border-leaf-200 bg-white p-6">
+                <p className="font-semibold">No listing matches your current filters.</p>
+                <p className="mt-1 text-muted">The catalogue is a starting point. We can still check this part number for you.</p>
+                <div className="mt-4 flex flex-wrap gap-3">
+                  <button type="button" onClick={clearFilters} className="btn btn-outline">
+                    Clear filters
+                  </button>
+                </div>
+              </div>
+            )
           ) : view === "grid" ? (
             <ul className="mt-5 grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
               {items.map((p) => (
