@@ -140,9 +140,9 @@ export function MegaMenu({ id, label, active, open, onOpen, onClose, sections, s
           id={`${id}-panel`}
           aria-label={label}
           onKeyDown={handlePanelKeyDown}
-          className="absolute left-0 top-full z-50 mt-2 w-[min(52rem,calc(100vw-2rem))] animate-scale-in overflow-hidden rounded-2xl border border-line bg-white shadow-[0_28px_70px_-24px_rgba(17,19,23,0.4)]"
+          className="absolute left-0 top-full z-50 mt-2 w-[min(58rem,calc(100vw-2rem))] animate-scale-in overflow-hidden rounded-2xl border border-line bg-white shadow-[0_28px_70px_-24px_rgba(17,19,23,0.4)]"
         >
-          <div className="grid grid-cols-[14rem_minmax(0,1fr)]">
+          <div className="grid grid-cols-[15rem_minmax(0,1fr)]">
             {/* Left rail */}
             <ul data-rail className="space-y-1 border-r border-line bg-ink-50 p-2.5">
               {sections.map((s, i) => {
@@ -156,7 +156,7 @@ export function MegaMenu({ id, label, active, open, onOpen, onClose, sections, s
                       onMouseEnter={() => setCurrent(i)}
                       onFocus={() => setCurrent(i)}
                       onClick={() => setCurrent(i)}
-                      className={`flex w-full items-center justify-between gap-2 rounded-xl px-2.5 py-2 text-left text-[0.8rem] font-bold leading-tight transition-colors duration-150 ${selected
+                      className={`flex w-full items-center justify-between gap-1 rounded-xl px-4 py-4 text-left text-[0.8rem] font-bold leading-tight transition-colors duration-150 ${selected
                           ? "bg-white text-leaf-800 shadow-sm ring-1 ring-leaf-200/70"
                           : "text-ink-900 hover:bg-white/70 hover:text-leaf-800"
                         }`}

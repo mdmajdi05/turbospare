@@ -108,13 +108,13 @@ export function Navbar() {
         </nav>
 
         <div className="flex items-center justify-end gap-1 justify-self-end sm:gap-1.5">
-          <Link
+          {/*<Link
             href="/products#catalogue"
             aria-label="Search the parts catalogue"
             className="hidden size-10 place-items-center rounded-full text-ink-700 transition-colors hover:bg-ink-50 hover:text-leaf-700 xl:grid"
           >
             <Search className="size-[1.05rem]" aria-hidden />
-          </Link>
+          </Link>*/}
           <a
             href={`tel:${SITE.phoneHref}`}
             aria-label={`Call Turbospare on ${SITE.phone}`}
