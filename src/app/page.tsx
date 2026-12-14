@@ -11,7 +11,7 @@ import { getCategories, getIndustries, getPlatforms, getPosts, getProductCount }
 import { HOME_FAQS } from "@/lib/faqs";
 import { meta } from "@/lib/page";
 import { ContactWidget } from "@/components/ContactWidget";
-import { ADDRESS_LINE, SITE } from "@/lib/site";
+
 
 
 export const metadata = meta(
@@ -60,29 +60,7 @@ export default function HomePage() {
 
   return (
     <>
-      <div className="border-b border-line bg-white text-[0.82rem] font-medium text-ink-700">
-        <address className="wrap flex flex-col items-center gap-x-8 gap-y-1.5 py-2.5 not-italic sm:flex-row sm:flex-wrap sm:justify-between">
-          <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-1.5">
-            <a href={`mailto:${SITE.email}`} className="inline-flex items-center gap-2 transition-colors hover:text-leaf-700">
-              <Mail className="size-4 text-leaf-700" aria-hidden />
-              <span className="break-all">{SITE.email}</span>
-            </a>
-            <a href={`tel:${SITE.phoneHref}`} className="inline-flex items-center gap-2 transition-colors hover:text-leaf-700">
-              <Phone className="size-4 text-leaf-700" aria-hidden />
-              {SITE.phone}
-            </a>
-          </div>
-          <a
-            href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(ADDRESS_LINE)}`}
-            target="_blank"
-            rel="noreferrer"
-            className="inline-flex items-start gap-2 text-center transition-colors hover:text-leaf-700 sm:items-center sm:text-left"
-          >
-            <MapPin className="mt-0.5 size-4 shrink-0 text-leaf-700 sm:mt-0" aria-hidden />
-            {ADDRESS_LINE}
-          </a>
-        </address>
-      </div>
+    
       <JsonLd data={pageGraph({
         path: "/", home: true, name: "Turbospare – Aircraft & Turbine Spare Parts Supplier",
         description: "Quotation-based supplier of aircraft, aircraft engine and gas turbine spare parts in Houston, Texas.", faqs: HOME_FAQS,
