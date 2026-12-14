@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useId, useRef, useState } from "react";
 import { ArrowUpRight, Mail, MessageCircle, Phone, PhoneCall, Sparkles, X, Zap } from "lucide-react";
+import { SITE } from "@/lib/site";
 
 /**
  * Replace these placeholders with the real contact details, either here
@@ -13,9 +14,9 @@ import { ArrowUpRight, Mail, MessageCircle, Phone, PhoneCall, Sparkles, X, Zap }
  *   NEXT_PUBLIC_CONTACT_EMAIL=sales@your-domain.com
  */
 const CONTACT = {
-  phone: process.env.NEXT_PUBLIC_CONTACT_PHONE ?? "+1 000 000 0000",
-  whatsapp: process.env.NEXT_PUBLIC_CONTACT_WHATSAPP ?? "10000000000",
-  email: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "sales@your-domain.com",
+  phone: SITE.phone,
+  whatsapp: SITE.phoneHref,
+  email: SITE.email,
 };
 
 const digits = (v: string) => v.replace(/\D/g, "");
