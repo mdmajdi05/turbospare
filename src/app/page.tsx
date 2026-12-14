@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowRight, ArrowUpRight, Compass, FileCheck2, Gem, Globe, Package, Search, Wrench,Phone } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Compass, FileCheck2, Gem, Globe, Package, Search, Wrench,Phone,MapPin, Mail} from "lucide-react";
 import { QuoteButton } from "@/components/QuoteButton";
 import { FaqSection } from "@/components/FaqSection";
 import { CtaBand, SectionHead } from "@/components/Layout";
