@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState, type KeyboardEvent } from "react";
+import { useCallback, useEffect, useRef, useState, type KeyboardEvent, type PointerEvent as ReactPointerEvent } from "react";
 import Link from "next/link";
 import { ChevronDown, ChevronRight } from "lucide-react";
 import { Icon } from "../Icon";
@@ -19,6 +19,10 @@ type Props = {
 
 const focusableSelector = "a[href], button:not([disabled])";
 
+/** Hover-intent timings (ms): a short open delay avoids accidental flyouts, a longer close delay lets the pointer cross to the panel. */
+const HOVER_OPEN_DELAY = 80;
+const HOVER_CLOSE_DELAY = 220;
+
 function getFocusable(root: HTMLElement | null) {
   return Array.from(root?.querySelectorAll<HTMLElement>(focusableSelector) ?? []);
 }
@@ -26,6 +30,8 @@ function getFocusable(root: HTMLElement | null) {
 /**
  * "Parts & Products" mega menu: a left rail of groups, a right panel with that group's links,
  * and an informational strip along the bottom. Hovering, focusing or clicking a rail item swaps the panel.
+ * The whole menu opens when a mouse hovers the trigger (and closes shortly after the pointer leaves);
+ * click, touch and keyboard (ArrowDown / Escape) continue to work.
  */
 export function MegaMenu({ id, label, active, open, onOpen, onClose, sections, strip }: Props) {
   const rootRef = useRef<HTMLDivElement>(null);
@@ -33,6 +39,9 @@ export function MegaMenu({ id, label, active, open, onOpen, onClose, sections, s
   const panelRef = useRef<HTMLDivElement>(null);
   const linksRef = useRef<HTMLDivElement>(null);
   const focusOnOpen = useRef(false);
+  const hoverTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  /** True while the menu is open only because of hover; a click "pins" it open by clearing this. */
+  const openedByHover = useRef(false);
   const [current, setCurrent] = useState(0);
   const section = sections[current] ?? sections[0];
 
@@ -40,10 +49,29 @@ export function MegaMenu({ id, label, active, open, onOpen, onClose, sections, s
     requestAnimationFrame(() => getFocusable(panelRef.current)[0]?.focus());
   }, []);
 
+  const clearHoverTimer = () => {
+    if (hoverTimer.current) {
+      clearTimeout(hoverTimer.current);
+      hoverTimer.current = null;
+    }
+  };
+
   const requestClose = (focusTrigger = false) => {
+    clearHoverTimer();
     onClose(focusTrigger);
     if (focusTrigger) requestAnimationFrame(() => triggerRef.current?.focus());
   };
+
+  useEffect(
+    () => () => {
+      if (hoverTimer.current) clearTimeout(hoverTimer.current);
+    },
+    [],
+  );
+
+  useEffect(() => {
+    if (!open) openedByHover.current = false;
+  }, [open]);
 
   useEffect(() => {
     if (!open) return;
@@ -65,6 +93,34 @@ export function MegaMenu({ id, label, active, open, onOpen, onClose, sections, s
     // requestClose is derived from the current props and does not need a new listener per render.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [open, onClose]);
+
+  function handlePointerEnter(event: ReactPointerEvent<HTMLDivElement>) {
+    if (event.pointerType !== "mouse") return; // touch / pen keep tap-to-toggle
+    clearHoverTimer();
+    if (open) return;
+    hoverTimer.current = setTimeout(() => {
+      openedByHover.current = true;
+      onOpen();
+    }, HOVER_OPEN_DELAY);
+  }
+
+  function handlePointerLeave(event: ReactPointerEvent<HTMLDivElement>) {
+    if (event.pointerType !== "mouse") return;
+    clearHoverTimer();
+    // Only auto-close menus that hover opened; click- or keyboard-opened menus stay until dismissed.
+    if (!open || !openedByHover.current) return;
+    hoverTimer.current = setTimeout(() => onClose(false), HOVER_CLOSE_DELAY);
+  }
+
+  function handleTriggerClick() {
+    clearHoverTimer();
+    if (open && openedByHover.current) {
+      openedByHover.current = false; // pin it open instead of closing what the user is looking at
+      return;
+    }
+    if (open) requestClose(false);
+    else onOpen();
+  }
 
   function handleTriggerKeyDown(event: KeyboardEvent<HTMLButtonElement>) {
     if (event.key === "ArrowDown") {
@@ -108,6 +164,8 @@ export function MegaMenu({ id, label, active, open, onOpen, onClose, sections, s
     <div
       ref={rootRef}
       className="relative"
+      onPointerEnter={handlePointerEnter}
+      onPointerLeave={handlePointerLeave}
       onBlur={(event) => {
         if (!rootRef.current?.contains(event.relatedTarget as Node | null)) requestClose(false);
       }}
@@ -117,7 +175,7 @@ export function MegaMenu({ id, label, active, open, onOpen, onClose, sections, s
         type="button"
         aria-expanded={open}
         aria-controls={`${id}-panel`}
-        onClick={() => (open ? requestClose(false) : onOpen())}
+        onClick={handleTriggerClick}
         onKeyDown={handleTriggerKeyDown}
         className={`relative flex min-h-11 items-center gap-1 rounded-lg px-1.5 py-2 text-[0.94rem] font-medium transition-colors duration-200 hover:text-leaf-700 xl:px-2.5 ${active || open ? "text-leaf-800" : "text-ink-800"
           }`}
@@ -135,12 +193,14 @@ export function MegaMenu({ id, label, active, open, onOpen, onClose, sections, s
       </button>
 
       {open && (
+        /* pt-2 (not a margin) keeps the pointer inside the menu while it crosses the gap under the trigger */
+        <div className="absolute left-0 top-full z-50 w-[min(58rem,calc(100vw-2rem))] pt-2">
         <div
           ref={panelRef}
           id={`${id}-panel`}
           aria-label={label}
           onKeyDown={handlePanelKeyDown}
-          className="absolute left-0 top-full z-50 mt-2 w-[min(58rem,calc(100vw-2rem))] animate-scale-in overflow-hidden rounded-2xl border border-line bg-white shadow-[0_28px_70px_-24px_rgba(17,19,23,0.4)]"
+          className="w-full animate-scale-in overflow-hidden rounded-2xl border border-line bg-white shadow-[0_28px_70px_-24px_rgba(17,19,23,0.4)]"
         >
           <div className="grid grid-cols-[15rem_minmax(0,1fr)]">
             {/* Left rail */}
@@ -213,6 +273,7 @@ export function MegaMenu({ id, label, active, open, onOpen, onClose, sections, s
               </li>
             ))}
           </ul>
+        </div>
         </div>
       )}
     </div>
