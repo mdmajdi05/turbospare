@@ -1,11 +1,12 @@
 export const SITE_EMAIL = "sales@turbospare.com";
-export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ||  "https://turbospare.com";
+const configuredSiteUrl = process.env.NEXT_PUBLIC_SITE_URL?.trim() || "https://www.turbospare.com";
+const siteOrigin = new URL(configuredSiteUrl).origin;
 
 export const SITE = {
   name: "Turbospare",
   legalName: "Turbospare",
-  // Assumed production domain. Override with NEXT_PUBLIC_SITE_URL.
-  url: (process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.turbospare.com").replace(/\/$/, ""),
+  // Use one origin for metadata, canonical URLs, sitemaps and structured data.
+  url: siteOrigin,
   email: SITE_EMAIL,
   phone: "+1 713-766-0381",
   phoneHref: "+17137660381",
@@ -22,10 +23,12 @@ export const SITE = {
   faqSchema: true,
 } as const;
 
+export const SITE_URL = SITE.url;
+
 export const ADDRESS_LINE = `${SITE.address.street}, ${SITE.address.city}, ${SITE.address.region} ${SITE.address.postalCode}, ${SITE.address.countryName}`;
 export const MAPS_URL = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(ADDRESS_LINE)}`;
 
-export const abs = (path = "/") => `${SITE.url}${path.startsWith("/") ? path : `/${path}`}`;
+export const abs = (path = "/") => new URL(path.startsWith("/") ? path : `/${path}`, SITE.url).toString();
 
 export const MAIN_NAV = [
   { label: "Products", href: "/products" },
