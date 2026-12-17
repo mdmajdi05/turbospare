@@ -7,7 +7,7 @@ const AGENTS = ["*", "Googlebot", "Bingbot", "OAI-SearchBot", "ChatGPT-User", "G
 
 export default function robots(): MetadataRoute.Robots {
   return {
-    rules: AGENTS.map((userAgent) => ({ userAgent, allow: "/", disallow: ["/api/"] })),
+    rules: AGENTS.map((userAgent) => ({ userAgent, allow: "/", disallow: ["/api/","/seo-details"] })),
     sitemap: abs("/sitemap.xml"),
     host: abs("/"),
   };
