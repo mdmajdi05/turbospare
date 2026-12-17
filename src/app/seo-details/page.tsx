@@ -20,16 +20,16 @@ type Keyword = {
 
 // Keep this aligned with Turbospare's published pages and keyword map in README.md.
 const KEYWORDS: Keyword[] = [
-    { term: "aircraft spare parts supplier", intent: "commercial", priority: "high", targetPath: "/" },
+    { term: "aircraft and turbine parts", intent: "commercial", priority: "high", targetPath: "/" },
     { term: "turbine spare parts", intent: "commercial", priority: "high", targetPath: "/" },
-    { term: "aircraft parts catalogue", intent: "commercial", priority: "high", targetPath: "/products" },
-    { term: "aircraft engine parts supplier", intent: "transactional", priority: "high", targetPath: "/products/aircraft-engine-parts" },
-    { term: "gas turbine spare parts", intent: "transactional", priority: "high", targetPath: "/products/turbine-engine-components" },
-    { term: "APU components supplier", intent: "transactional", priority: "medium", targetPath: "/products/apu-components" },
-    { term: "aircraft parts quote", intent: "transactional", priority: "high", targetPath: "/request-a-quote" },
-    { term: "aviation parts sourcing", intent: "commercial", priority: "medium", targetPath: "/about" },
-    { term: "aircraft parts documentation", intent: "informational", priority: "medium", targetPath: "/quality-compliance" },
-    { term: "FSC codes and NSN structure", intent: "informational", priority: "medium", targetPath: "/federal-supply-groups" },
+    { term: "turbine and aircraft spare parts by category", intent: "commercial", priority: "high", targetPath: "/categories" },
+    { term: "turbine engine components", intent: "transactional", priority: "high", targetPath: "/products/turbine-engine-components" },
+    { term: "aircraft spare parts", intent: "transactional", priority: "high", targetPath: "/products/aircraft-spare-parts" },
+    { term: "engine accessories", intent: "transactional", priority: "medium", targetPath: "/products/engine-accessories" },
+    { term: "request a quote", intent: "transactional", priority: "high", targetPath: "/request-a-quote" },
+    { term: "traceability and documentation", intent: "informational", priority: "medium", targetPath: "/quality-compliance" },
+    { term: "federal supply groups and classes", intent: "informational", priority: "medium", targetPath: "/federal-supply-groups" },
+    { term: "about turbospare", intent: "navigational", priority: "low", targetPath: "/about" },
 ];
 
 const COMPETITORS: string[] = []; // add only verified competitors
@@ -150,6 +150,7 @@ async function analyze(url: string) {
     }
 
     const htmlBytes = Buffer.byteLength(res.body);
+    const markupBytes = Buffer.byteLength(markup);
     return {
         url,
         normalizedUrl: normalizeUrl(url, url),
@@ -158,7 +159,8 @@ async function analyze(url: string) {
         finalUrl: res.finalUrl,
         responseMs: res.ms,
         htmlKB: Math.round(htmlBytes / 1024),
-        textHtmlRatio: htmlBytes ? Math.round((Buffer.byteLength(text) / htmlBytes) * 100) : 0,
+        // Exclude scripts, styles and hydration payloads so modern SSR pages are not flagged for JS size.
+        textHtmlRatio: markupBytes ? Math.round((Buffer.byteLength(text) / markupBytes) * 100) : 0,
         contentType: res.headers["content-type"] ?? "",
         cacheControl: res.headers["cache-control"] ?? "",
         hsts: res.headers["strict-transport-security"] ?? "",
@@ -244,8 +246,6 @@ function findIssues(p: Page, all: Page[]): Issue[] {
     else if (p.h1.length > 1) add("Medium", "Content", `Multiple H1 headings (${p.h1.length})`, "Keep one main H1.");
     if (p.words > 300 && !p.h2.length) add("Low", "Content", "No H2 subheadings", "Break the content into sections.", "SEO");
     if (p.words < 200) add("Medium", "Content", `Thin content (${p.words} words)`, "Add useful detail that answers buyer questions.", "SEO");
-    if (p.textHtmlRatio < 10) add("Low", "Performance", `Low text-to-HTML ratio (${p.textHtmlRatio}%)`, "Review inline markup and scripts.");
-
     if (!p.viewport) add("High", "Mobile", "Missing viewport meta tag", "Add a width=device-width viewport tag.");
     if (!p.language) add("Low", "Accessibility", "Missing lang attribute", 'Set lang="en" or the right locale on the html element.');
     if (!p.charset) add("Low", "Technical", "Character encoding not declared", "Declare UTF-8.");
@@ -308,7 +308,7 @@ const GUIDE: string[][] = [
     ["Robots and X-Robots-Tag", "Control indexing and link following through the page or HTTP header."],
     ["H1–H4 headings", "The topical outline for readers, screen readers and search engines."],
     ["Keyword placement", "Exact matches in title, H1, URL and opening text. There is no ideal density."],
-    ["Text-to-HTML ratio", "A rough page-weight diagnostic, not a ranking factor."],
+    ["Text-to-HTML ratio", "An informational diagnostic only. There is no universal threshold, and it is not a ranking factor."],
     ["JSON-LD", "Structured data that can qualify pages for rich results."],
     ["AI crawlers and llms.txt", "robots.txt controls crawler access. llms.txt is an optional proposal with no guaranteed use."],
     ["Core Web Vitals", "Real-user loading, responsiveness and layout stability."],
