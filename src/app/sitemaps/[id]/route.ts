@@ -1,6 +1,9 @@
 import { generateSitemaps, renderUrlset, routesForChunk } from '@/lib/sitemap';
 
-export const dynamic = 'force-dynamic';
+export const revalidate = 3600;
+export const dynamicParams = false;
+export const generateStaticParams = () =>
+  generateSitemaps().map(({ id }) => ({ id: `${id}.xml` }));
 
 /**
  * Serves one sitemap chunk: `/sitemaps/0.xml` holds the non-product routes,
