@@ -14,8 +14,6 @@ coverage
 .idea
 
 # Secrets and local config: never bake these into an image
-.env
-.env.*
 !.env.example
 
 # Logs and OS files
