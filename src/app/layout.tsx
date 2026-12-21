@@ -33,7 +33,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   const cats = getCategories().map((c) => ({ slug: c.slug, name: c.name, icon: c.icon, partCount: c.partCount }));
   return (
     <html lang="en" suppressHydrationWarning data-scroll-behavior="smooth">
-      <GoogleTagManager gtmId="GTM-5RJF58VW" />
+      <GoogleTagManager gtmId="GTM-PPHB7B9N" />
 
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />

@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 import { headers } from "next/headers";
 import { notFound } from "next/navigation";
 import { SITE } from "@/lib/site";
+import { SeoCsvDownload } from "./SeoCsvDownload";
 
 export const metadata: Metadata = {
     title: { absolute: "SEO report (internal)" },
@@ -111,6 +112,7 @@ async function analyze(url: string) {
     const externalLinks = new Set<string>();
     const nofollowLinks: string[] = [];
     const genericAnchorLinks: string[] = [];
+    const linkDetails: { source: string; destination: string; type: "internal" | "external"; anchorText: string; rel: string }[] = [];
     let emptyHrefCount = 0;
 
     for (const m of bodyHtml.matchAll(/<a\b([^>]*)>([\s\S]*?)<\/a>/gi)) {
@@ -126,8 +128,14 @@ async function analyze(url: string) {
         try {
             const u = new URL(href, url);
             if (!u.protocol.startsWith("http")) continue;
-            if (u.host === new URL(url).host) internalLinks.add(normalizeUrl(u.href, url));
-            else externalLinks.add(u.href);
+            if (u.host === new URL(url).host) {
+                const destination = normalizeUrl(u.href, url);
+                internalLinks.add(destination);
+                linkDetails.push({ source: url, destination, type: "internal", anchorText: anchor, rel: a.rel ?? "" });
+            } else {
+                externalLinks.add(u.href);
+                linkDetails.push({ source: url, destination: u.href, type: "external", anchorText: anchor, rel: a.rel ?? "" });
+            }
         } catch { }
     }
 
@@ -201,6 +209,7 @@ async function analyze(url: string) {
         invalidJsonLdCount,
         internalLinks: [...internalLinks],
         externalLinks: [...externalLinks],
+        linkDetails,
         nofollowLinks,
         genericAnchorLinks,
         emptyHrefCount,
@@ -463,6 +472,78 @@ export default async function SeoDetailsPage() {
     const totalWords = pages.reduce((sum, p) => sum + p.words, 0);
     const of = (n: number, total = pages.length) => `${n} of ${total}`;
     const list = (items: string[]) => items.join("\n") || "None";
+    const reportTime = new Date().toISOString();
+    const csvValue = (value: unknown) => {
+        const text = Array.isArray(value) ? value.join(" | ") : String(value ?? "");
+        const safe = /^[\s]*[=+@\-\t\r]/.test(text) ? `'${text}` : text;
+        return `"${safe.replace(/"/g, '""')}"`;
+    };
+    const csvFile = (name: string, columns: string[], rows: unknown[][]) => ({
+        name,
+        csv: `\uFEFF${[columns, ...rows].map((row) => row.map(csvValue).join(",")).join("\r\n")}\r\n`,
+    });
+
+    const downloadFiles = [
+        csvFile("01-executive-summary.csv", ["Report date (UTC)", "Measure", "Result", "How to interpret"], [
+            [reportTime, "Website", SITE.url, "Canonical website origin configured for this project."],
+            [reportTime, "Checked pages", pages.length, `Sample of up to ${MAX_PAGES} URLs from keyword targets and the sitemap.`],
+            [reportTime, "Pages returning a successful HTTP response", pages.filter((p) => p.ok).length, "HTTP status is 2xx."],
+            [reportTime, "Pages with no detected automated issues", pages.filter((p) => !issues.some((i) => i.url === p.url)).length, "No rules in this report flagged the page; this is not a ranking guarantee."],
+            [reportTime, "High-priority issues", issues.filter((i) => i.level === "High").length, "Address crawl, indexability, or structured-data blockers first."],
+            [reportTime, "Medium-priority issues", issues.filter((i) => i.level === "Medium").length, "Review for meaningful indexing, metadata, content, and link improvements."],
+            [reportTime, "Low-priority issues", issues.filter((i) => i.level === "Low").length, "Lower-impact technical and content recommendations."],
+            [reportTime, "Pages with JSON-LD", pages.filter((p) => p.schemaTypes.length > 0).length, "Count of checked pages with parsed JSON-LD schema types."],
+            [reportTime, "Average response time (ms)", avgMs, "Measured by this report's server-side requests; varies by run and network."],
+            [reportTime, "Words across checked pages", totalWords, "Visible text word count, including shared navigation and footer content."],
+            [reportTime, "Keyword targets present in sitemap", `${targets.length - missingFromSitemap.length} of ${targets.length}`, "Based on exact normalized URL matching."],
+            [reportTime, "XML sitemap URL count", listed.length, "Total URL entries read from the sitemap index's first 10 child files."],
+            [reportTime, "robots.txt", robots.ok ? `Available (HTTP ${robots.status})` : `Unavailable (HTTP ${robots.status})`, "Crawler directives are listed in 12-robots-and-llms.csv."],
+            [reportTime, "llms.txt", llmsTxt.ok ? `Available (HTTP ${llmsTxt.status})` : `Unavailable (HTTP ${llmsTxt.status})`, "Optional discovery document; it does not replace robots.txt."],
+            [reportTime, "External analytics included", "No", "Search Console rankings, Google Analytics conversions, backlink data, and field Core Web Vitals are not accessible to this crawl."],
+        ]),
+        csvFile("02-page-seo-audit.csv", [
+            "URL", "HTTP status", "Page loaded", "Final URL", "Canonical URL", "Canonical matches checked URL", "Robots directives", "Indexable by detected directives",
+            "Title", "Title characters", "Meta description", "Description characters", "H1 headings", "H1 count", "H2 headings", "H3 headings", "H4 headings",
+            "Visible word count", "Opening 100-word excerpt", "Language", "Character encoding", "Viewport", "Hreflang alternates", "Open Graph title", "Open Graph description", "Open Graph image", "Open Graph URL", "Open Graph type",
+            "X card", "X title", "X description", "X image", "JSON-LD types", "Invalid JSON-LD blocks", "Images", "Images missing alt", "Images with empty alt", "Images missing dimensions", "Legacy BMP/TIFF images",
+            "Internal link count", "External link count", "Nofollow/sponsored/UGC links", "Generic anchor links", "Empty or invalid href count", "Inbound links from checked pages", "Response time (ms)", "HTML size (KB)", "Text-to-markup ratio (informational %)", "Content type", "Cache-Control", "HSTS", "Content-Security-Policy", "X-Frame-Options", "X-Content-Type-Options", "Referrer-Policy",
+        ], pages.map((p) => [
+            p.url, p.status, p.ok ? "Yes" : "No", p.finalUrl, p.canonical, p.canonical ? normalizeUrl(p.canonical, p.url) === p.normalizedUrl ? "Yes" : "No" : "Not set", p.robots, p.ok && !/noindex/i.test(p.robots) ? "Yes" : "No",
+            p.title, p.title.length, p.description, p.description.length, p.h1, p.h1.length, p.h2, p.h3, p.h4, p.words, p.first100Words, p.language, p.charset, p.viewport, p.hreflangs,
+            p.ogTitle, p.ogDescription, p.ogImage, p.ogUrl, p.ogType, p.twitterCard, p.twitterTitle, p.twitterDescription, p.twitterImage, p.schemaTypes, p.invalidJsonLdCount, p.images, p.missingAlt, p.emptyAltCount, p.missingDimensions, p.legacyImageCount,
+            p.internalLinks.length, p.externalLinks.length, p.nofollowLinks, p.genericAnchorLinks, p.emptyHrefCount, inbound.get(p.normalizedUrl) ?? 0, p.responseMs, p.htmlKB, p.textHtmlRatio, p.contentType, p.cacheControl, p.hsts, p.csp, p.xFrameOptions, p.xContentType, p.referrerPolicy,
+        ])),
+        csvFile("03-keyword-map.csv", ["Keyword", "Search intent", "Priority", "Target path", "Target URL", "Target page HTTP status", "Keyword uses", "Observed text density (%)", "In title", "In description", "In H1", "In opening 100 words", "In URL slug"], keywords.map((k) => {
+            const target = normalizeUrl(k.targetPath, SITE.url);
+            const page = pages.find((p) => p.normalizedUrl === target);
+            const uses = count(page?.text ?? "", k.term);
+            const density = page?.words ? ((uses * k.term.split(/\s+/).length * 100) / page.words).toFixed(2) : "0.00";
+            return [k.term, k.intent, k.priority, k.targetPath, target, page?.status ?? "Not checked", uses, density, k.inTitle, k.inDescription, k.inH1, k.inOpening, k.inSlug];
+        })),
+        csvFile("04-issues-to-fix.csv", ["Priority", "Category", "URL", "Finding", "Suggested action", "Suggested owner"], issues.map((i) => [i.level, i.category, i.url, i.problem, i.fix, i.owner])),
+        csvFile("05-link-inventory.csv", ["Source page", "Destination URL", "Link type", "Visible anchor text", "rel attribute"], pages.flatMap((p) => p.linkDetails.map((link) => [link.source, link.destination, link.type, link.anchorText, link.rel]))),
+        csvFile("06-sitemap-coverage.csv", ["URL", "URL type", "In XML sitemap", "HTTP status if checked", "Keyword target", "Notes"], [
+            ...[...new Set(targets)].map((url) => {
+                const normalized = normalizeUrl(url, SITE.url);
+                const page = pages.find((p) => p.normalizedUrl === normalized);
+                const inSitemap = listedSet.has(normalized);
+                return [url, "Tracked keyword target", inSitemap ? "Yes" : "No", page?.status ?? "Not checked", "Yes", inSitemap ? "Present in sitemap." : "Target URL is missing from the sitemap."];
+            }),
+            ...pages.filter((p) => !targets.some((url) => normalizeUrl(url, SITE.url) === p.normalizedUrl)).map((p) => [p.url, "Other checked page", listedSet.has(p.normalizedUrl) ? "Yes" : "No", p.status, "No", listedSet.has(p.normalizedUrl) ? "Present in sitemap." : "Checked page is not listed in sitemap."]),
+        ]),
+        csvFile("07-ai-crawler-access.csv", ["Crawler user-agent", "robots.txt assessment", "Interpretation"], parseAiBots(robots.ok ? robots.body : "").map((bot) => [bot.bot, bot.status, "Assessment based on this report's simple robots.txt parser; verify complex rule groups before changing crawler access."])),
+        csvFile("08-technical-and-content-checklist.csv", ["Checklist", "Area or dimension", "Recommended standard", "Owner"], SECTIONS.slice(0, 2).flatMap((section) => section.rows.map((row) => [section.title, row[0], row[1], row[2] ?? "SEO / content team"]))),
+        csvFile("09-kpis-and-core-web-vitals.csv", ["Reference", "Metric", "What it measures", "Good target", "Needs improvement / source", "Cadence or measurement method"], [
+            ...SECTIONS[2].rows.map((row) => [SECTIONS[2].title, row[0], row[1], row[2], row[3], "Real-user data at the 75th percentile; check Search Console or PageSpeed Insights."]),
+            ...SECTIONS[3].rows.map((row) => [SECTIONS[3].title, row[0], "Compare organic search performance with the previous period.", "Establish a baseline; assess trend.", `Source: ${row[1]}`, row[2]]),
+        ]),
+        csvFile("10-seo-glossary.csv", ["SEO term", "Plain-language explanation"], GUIDE),
+        csvFile("11-release-maintenance-routine.csv", ["Step", "Recommended action"], ROUTINE.map((step, index) => [index + 1, step])),
+        csvFile("12-robots-and-llms.txt.csv", ["Source file", "Line number", "Directive or content"], [
+            ...(robots.ok ? robots.body.split(/\r?\n/) : ["robots.txt unavailable"]).map((line, index) => ["robots.txt", index + 1, line]),
+            ...(llmsTxt.ok ? llmsTxt.body.split(/\r?\n/) : ["llms.txt unavailable"]).map((line, index) => ["llms.txt", index + 1, line]),
+        ]),
+    ];
 
     return (
         <div className="min-h-screen bg-paper text-muted">
@@ -470,8 +551,11 @@ export default async function SeoDetailsPage() {
                 <div className="mx-auto max-w-6xl px-4 py-10">
                     <h1 className="text-3xl font-bold !text-white">{SITE.name} — Internal SEO audit</h1>
                     <p className="mt-2 break-words text-leaf-100">
-                        Checked {pages.length} pages on <a className="underline" href={SITE.url}>{SITE.url}</a> at {new Date().toISOString()}. Reload to run the checks again.
+                        Checked {pages.length} pages on <a className="underline" href={SITE.url}>{SITE.url}</a> at {reportTime}. Reload to run the checks again.
                     </p>
+                    <div className="mt-6">
+                        <SeoCsvDownload files={downloadFiles} />
+                    </div>
                 </div>
             </header>
 
