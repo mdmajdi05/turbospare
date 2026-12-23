@@ -1,1208 +1,919 @@
 {
- "fsgCategories": [
-  {
-   "id": "cat-01",
-   "name": "Aircraft & Airframe Structural Components",
-   "fsg": "15",
-   "fsc": "1560",
-   "description": "Airframe structural parts such as fittings, brackets, access panels and skin components.",
-   "icon": "plane",
-   "partCount": 0
-  },
-  {
-   "id": "cat-02",
-   "name": "Aircraft Components & Accessories",
-   "fsg": "16",
-   "fsc": "1620",
-   "description": "Landing gear, wheels and brakes, hydraulic and environmental system components, and other aircraft accessories.",
-   "icon": "settings",
-   "partCount": 0
-  },
-  {
-   "id": "cat-03",
-   "name": "Engines, Turbines & Components",
-   "fsg": "28",
-   "fsc": "2835",
-   "description": "Gas turbine and jet engine components, including airfoils, combustion hardware, cases and shrouds.",
-   "icon": "cog",
-   "partCount": 35267
-  },
-  {
-   "id": "cat-04",
-   "name": "Engine Accessories",
-   "fsg": "29",
-   "fsc": "2915",
-   "description": "Fuel, electrical and lubrication accessories, starters, gearboxes and related engine-mounted equipment.",
-   "icon": "fuel",
-   "partCount": 1598
-  },
-  {
-   "id": "cat-05",
-   "name": "Bearings",
-   "fsg": "31",
-   "fsc": "3110",
-   "description": "Antifriction and plain bearings and bearing assemblies for engines and rotating equipment.",
-   "icon": "circle-dot",
-   "partCount": 5877
-  },
-  {
-   "id": "cat-06",
-   "name": "Valves",
-   "fsg": "48",
-   "fsc": "4810",
-   "description": "Powered and non-powered valves for fuel, hydraulic, pneumatic and bleed air systems.",
-   "icon": "valve",
-   "partCount": 31
-  },
-  {
-   "id": "cat-07",
-   "name": "Hardware & Abrasives",
-   "fsg": "53",
-   "fsc": "5330",
-   "description": "Seals, gaskets, fasteners and general aerospace hardware.",
-   "icon": "wrench",
-   "partCount": 81
-  },
-  {
-   "id": "cat-08",
-   "name": "Electrical & Electronic Equipment Components",
-   "fsg": "59",
-   "fsc": "5998",
-   "description": "Electronic assemblies, boards and cards, relays, contactors and interconnect hardware.",
-   "icon": "cpu",
-   "partCount": 120
-  },
-  {
-   "id": "cat-09",
-   "name": "Instruments & Laboratory Equipment",
-   "fsg": "66",
-   "fsc": "6610",
-   "description": "Flight and engine instruments, sensors and probes.",
-   "icon": "gauge",
-   "partCount": 11801
-  }
- ],
- "industries": [
-  {
-   "id": "ind-01",
-   "name": "Power Generation",
-   "slug": "power-generation",
-   "icon": "zap",
-   "description": "Gas turbine spare parts and field support for baseload, peaking, and combined-cycle power plants running GE Frame and Siemens SGT units.",
-   "longDescription": "We supply certified gas turbine components for baseload, peaking, and combined-cycle power generation facilities. Our inventory covers hot gas path parts, rotor assemblies, and control system spares across GE Frame, Siemens SGT, and Alstom platform families.",
-   "partCount": 35710,
-   "keyParts": [
-    "Turbine Blades",
-    "Combustion Liners",
-    "Transition Pieces",
-    "Fuel Nozzles",
-    "Control System Cards"
-   ],
-   "clients": [],
-   "categorySlugs": [
-    "hot-stock",
-    "turbine-engine-components",
-    "fuel-system-components",
-    "avionics-components"
-   ],
-   "platformSlugs": [
-    "ge-frame-5",
-    "ge-frame-6b",
-    "ge-frame-7ea",
-    "lm6000"
-   ],
-   "rfqNote": "Outage dates drive power-plant buying, so tell us the planned outage window and the inspection scope (combustion, hot gas path or major)."
-  },
-  {
-   "id": "ind-02",
-   "name": "Oil & Gas",
-   "slug": "oil-and-gas",
-   "icon": "flame",
-   "description": "Spare parts for gas turbines driving compressors, pumps and generators on pipelines, platforms and processing sites.",
-   "longDescription": "Gas turbines drive compressors, pumps and generators across upstream, midstream and downstream facilities. Availability is critical because a stopped compressor can halt production. We help buyers check part numbers for common mechanical-drive and power-generation packages and respond with what can be sourced, in what condition and with which documents.",
-   "partCount": 31245,
-   "keyParts": [
-    "Compressor Blades",
-    "Combustion Hardware",
-    "Bearings and Seals",
-    "Lube Oil Pumps",
-    "Fuel Control Units"
-   ],
-   "clients": [],
-   "categorySlugs": [
-    "turbine-engine-components",
-    "engine-accessories",
-    "fuel-system-components"
-   ],
-   "platformSlugs": [
-    "solar-turbines",
-    "lm2500",
-    "rb211"
-   ],
-   "rfqNote": "State the package type and duty (mechanical drive or power generation), and whether the site has hazardous-area requirements for any electrical part."
-  },
-  {
-   "id": "ind-03",
-   "name": "Marine & Offshore",
-   "slug": "marine-and-offshore",
-   "icon": "anchor",
-   "description": "Gas turbine and accessory spares for naval, commercial marine and offshore installations.",
-   "longDescription": "Marine and offshore operators use gas turbines for propulsion and onboard power. Salt-laden air, tight maintenance windows and limited access make planning ahead essential. We support requests for aero-derivative turbine components and associated accessories, with attention to documentation and delivery logistics.",
-   "partCount": 31245,
-   "keyParts": [
-    "Hot-Section Components",
-    "Fuel Nozzles",
-    "Starters",
-    "Bearings",
-    "Lube Modules"
-   ],
-   "clients": [],
-   "categorySlugs": [
-    "turbine-engine-components",
-    "engine-accessories",
-    "fuel-system-components"
-   ],
-   "platformSlugs": [
-    "lm2500",
-    "lm6000",
-    "ft8"
-   ],
-   "rfqNote": "Give the vessel or platform delivery port and any classification-society documentation you need."
-  },
-  {
-   "id": "ind-04",
-   "name": "Commercial Aviation & MRO",
-   "slug": "commercial-aviation-mro",
-   "icon": "plane",
-   "description": "Aircraft engine, APU, landing gear and systems parts for airlines, lessors and maintenance organisations.",
-   "longDescription": "Airlines, lessors and MRO shops need parts that arrive with the right paperwork. We handle requests for engine, APU, landing gear, hydraulic, electrical and avionics components, and we are clear about condition and documentation before you commit. Airworthiness release requirements differ by authority and customer, so please state yours up front.",
-   "partCount": 13127,
-   "keyParts": [
-    "Engine Components",
-    "APU Accessories",
-    "Landing Gear Parts",
-    "Hydraulic Units",
-    "Avionics Modules"
-   ],
-   "clients": [],
-   "categorySlugs": [
-    "aircraft-engine-parts",
-    "apu-components",
-    "landing-gear-components",
-    "hydraulic-components",
-    "avionics-components"
-   ],
-   "platformSlugs": [
-    "cfm56",
-    "jt8d"
-   ],
-   "rfqNote": "State the release document you need (for example FAA Form 8130-3 or EASA Form 1) and the regulator that oversees your operation."
-  },
-  {
-   "id": "ind-05",
-   "name": "Helicopter & Rotorcraft",
-   "slug": "helicopter-and-rotorcraft",
-   "icon": "tower-control",
-   "description": "Engine and accessory parts for turboshaft-powered helicopters and rotorcraft operators.",
-   "longDescription": "Turboshaft engines and rotorcraft accessories have their own part families and maintenance intervals. We help rotorcraft operators and shops check part numbers for engines, accessories and systems, with a clear statement of condition and documents for each reply.",
-   "partCount": 20460,
-   "keyParts": [
-    "Engine Accessories",
-    "Fuel Controls",
-    "Starters",
-    "Instruments",
-    "Hydraulic Components"
-   ],
-   "clients": [],
-   "categorySlugs": [
-    "engine-accessories",
-    "fuel-system-components",
-    "hydraulic-components",
-    "avionics-components"
-   ],
-   "platformSlugs": [
-    "pt6a"
-   ],
-   "rfqNote": "Provide the helicopter type, engine model and the serial numbers of the installed components."
-  },
-  {
-   "id": "ind-06",
-   "name": "Business & General Aviation",
-   "slug": "business-and-general-aviation",
-   "icon": "send",
-   "description": "Turboprop, turbofan and accessory parts for business jets, turboprops and general aviation fleets.",
-   "longDescription": "Business and general aviation fleets span a wide range of engine and airframe types. Operators often need a single trustworthy source for engine, accessory and airframe parts. We provide structured quotes with condition and documentation stated clearly, so that the maintenance team can check suitability before purchase.",
-   "partCount": 10146,
-   "keyParts": [
-    "Turboprop Engine Parts",
-    "Accessories",
-    "Instruments",
-    "Landing Gear Parts",
-    "Consumables"
-   ],
-   "clients": [],
-   "categorySlugs": [
-    "aircraft-engine-parts",
-    "aircraft-accessories",
-    "aircraft-consumables",
-    "landing-gear-components"
-   ],
-   "platformSlugs": [
-    "pt6a"
-   ],
-   "rfqNote": "Include the aircraft make and model, the engine model and the airworthiness release needed for your registration."
-  },
-  {
-   "id": "ind-07",
-   "name": "Government & Defense Supply",
-   "slug": "government-and-defense-supply",
-   "icon": "shield",
-   "description": "Part-number and NSN-referenced sourcing support for government and defense procurement.",
-   "longDescription": "Government and defense buyers often work from national stock numbers, CAGE codes and drawing references. We structure requests around those identifiers and respond with what we can source. Export controls, end-use statements and similar compliance steps apply to many of these parts, and we will discuss them before any order proceeds.",
-   "partCount": 35596,
-   "keyParts": [
-    "NSN-referenced Parts",
-    "Turbine Components",
-    "Landing Gear Parts",
-    "Hydraulic Components",
-    "Hardware"
-   ],
-   "clients": [],
-   "categorySlugs": [
-    "aircraft-spare-parts",
-    "turbine-engine-components",
-    "hydraulic-components",
-    "aircraft-consumables"
-   ],
-   "platformSlugs": [
-    "t56"
-   ],
-   "rfqNote": "Quote NSN, CAGE code and part number together, and state any end-use or export-control requirements."
-  },
-  {
-   "id": "ind-08",
-   "name": "Industrial & Mechanical Drive",
-   "slug": "industrial-mechanical-drive",
-   "icon": "factory",
-   "description": "Spare parts for turbines used in industrial processing, pumping and mechanical drive service.",
-   "longDescription": "Industrial plants use gas turbines to drive pumps, compressors and other equipment. Downtime directly stops production, so buyers want a quick sourcing check and honest feedback on lead time. We support part-number requests for turbine components and accessories used in these applications.",
-   "partCount": 42743,
-   "keyParts": [
-    "Turbine Airfoils",
-    "Seals",
-    "Starters",
-    "Control Modules",
-    "Oil Pumps"
-   ],
-   "clients": [],
-   "categorySlugs": [
-    "turbine-engine-components",
-    "engine-accessories",
-    "avionics-components"
-   ],
-   "platformSlugs": [
-    "solar-turbines",
-    "rb211",
-    "ge-frame-5"
-   ],
-   "rfqNote": "Describe the driven equipment and the duty cycle, as these influence which hardware standard is appropriate."
-  }
- ],
- "productCategories": [
-  {
-   "id": "prod-01",
-   "name": "Hot Stock",
-   "slug": "hot-stock",
-   "type": "product",
-   "industryIds": [
-    "ind-01"
-   ],
-   "description": "Browse turbine part numbers and component categories. Confirm current availability by quote.",
-   "icon": "flame",
-   "longDescription": [
-    "Hot Stock groups the turbine part numbers buyers ask about most often when an outage is approaching or a unit is already down. It is a starting point for part-number checks, not a promise of shelf inventory: availability, condition and lead time are always confirmed in the quotation.",
-    "Typical enquiries cover hot-gas-path airfoils, nozzle segments and combustion hardware for industrial and aero-derivative turbines. If you can supply the engine model, stage or position and the drawing or OEM part number, we can check the request against our sourcing channels and reply with what is realistically available."
-   ],
-   "applications": [
-    "Forced-outage recovery",
-    "Planned maintenance and outage preparation",
-    "Spare-pool replenishment"
-   ],
-   "rfqChecklist": [
-    "Engine or turbine model and serial number",
-    "Stage or assembly position",
-    "OEM part number or drawing reference",
-    "Required quantity and need-by date"
-   ],
-   "faqs": [
-    [
-     "Is Hot Stock the same as parts we hold in a warehouse?",
-     "Not necessarily. Hot Stock is a browsing group for frequently requested turbine parts. Whether a specific part is available, and in what condition, is confirmed only when we reply to your quote request."
-    ],
-    [
-     "What is the fastest way to request a Hot Stock part?",
-     "Send the OEM part number, engine model and quantity through the quote form or by email. A complete request lets us check sourcing without a round of clarifying questions."
-    ]
-   ],
-   "types": [
+  "fsgCategories": [
     {
-     "slug": "turbines-turbine-components",
-     "name": "Turbines & Turbine Components",
-     "noun": "turbine blade",
-     "role": "Hot-section airfoils that turn combustion gas energy into shaft power. Each one is specific to engine model, stage and drawing revision."
+      "id": "cat-01",
+      "name": "Aircraft & Airframe Structural Components",
+      "fsg": "15",
+      "fsc": "1560",
+      "description": "Airframe structural parts such as fittings, brackets, access panels and skin components.",
+      "icon": "plane",
+      "partCount": 0
     },
     {
-     "slug": "nozzle-and-vane-assemblies",
-     "name": "Nozzle & Vane Assemblies",
-     "noun": "nozzle segment",
-     "role": "Stationary vanes that direct gas flow onto the next rotating stage. They are sourced by engine model, stage and segment configuration."
+      "id": "cat-02",
+      "name": "Aircraft Components & Accessories",
+      "fsg": "16",
+      "fsc": "1620",
+      "description": "Landing gear, wheels and brakes, hydraulic and environmental system components, and other aircraft accessories.",
+      "icon": "settings",
+      "partCount": 0
     },
     {
-     "slug": "combustion-hardware",
-     "name": "Combustion Hardware",
-     "noun": "combustion liner",
-     "role": "Liners, transition pieces and domes that contain and shape combustion. Fit depends on combustor type and configuration."
+      "id": "cat-03",
+      "name": "Engines, Turbines & Components",
+      "fsg": "28",
+      "fsc": "2835",
+      "description": "Gas turbine and jet engine components, including airfoils, combustion hardware, cases and shrouds.",
+      "icon": "cog",
+      "partCount": 35267
+    },
+    {
+      "id": "cat-04",
+      "name": "Engine Accessories",
+      "fsg": "29",
+      "fsc": "2915",
+      "description": "Fuel, electrical and lubrication accessories, starters, gearboxes and related engine-mounted equipment.",
+      "icon": "fuel",
+      "partCount": 1598
+    },
+    {
+      "id": "cat-05",
+      "name": "Bearings",
+      "fsg": "31",
+      "fsc": "3110",
+      "description": "Antifriction and plain bearings and bearing assemblies for engines and rotating equipment.",
+      "icon": "circle-dot",
+      "partCount": 5877
+    },
+    {
+      "id": "cat-06",
+      "name": "Valves",
+      "fsg": "48",
+      "fsc": "4810",
+      "description": "Powered and non-powered valves for fuel, hydraulic, pneumatic and bleed air systems.",
+      "icon": "valve",
+      "partCount": 31
+    },
+    {
+      "id": "cat-07",
+      "name": "Hardware & Abrasives",
+      "fsg": "53",
+      "fsc": "5330",
+      "description": "Seals, gaskets, fasteners and general aerospace hardware.",
+      "icon": "wrench",
+      "partCount": 81
+    },
+    {
+      "id": "cat-08",
+      "name": "Electrical & Electronic Equipment Components",
+      "fsg": "59",
+      "fsc": "5998",
+      "description": "Electronic assemblies, boards and cards, relays, contactors and interconnect hardware.",
+      "icon": "cpu",
+      "partCount": 120
+    },
+    {
+      "id": "cat-09",
+      "name": "Instruments & Laboratory Equipment",
+      "fsg": "66",
+      "fsc": "6610",
+      "description": "Flight and engine instruments, sensors and probes.",
+      "icon": "gauge",
+      "partCount": 11801
     }
-   ],
-   "brandSlugs": [
-    "general-electric",
-    "solar-turbines",
-    "siemens-energy",
-    "rolls-royce"
-   ],
-   "partCount": 100
-  },
-  {
-   "id": "prod-03",
-   "name": "Turbine Engine Components",
-   "slug": "turbine-engine-components",
-   "type": "product",
-   "industryIds": [
-    "ind-01",
-    "ind-02",
-    "ind-03",
-    "ind-07",
-    "ind-08"
-   ],
-   "description": "Turbine airfoils, nozzle assemblies and shroud segments for aero-derivative, industrial and aircraft gas turbines.",
-   "icon": "cog",
-   "longDescription": [
-    "Turbine engine components sit in the hottest part of the machine and are among the most carefully controlled parts in any maintenance programme. Blades, vanes and shroud segments are specified by stage, alloy standard, coating and repair history, so two parts that look identical can be unsuitable for the same engine.",
-    "Operators of aero-derivative and industrial turbines usually buy these parts for planned hot-section inspections and overhauls. Send us the unit model, stage and part number, and tell us whether you need new, serviceable or overhauled hardware. We will respond with what can be sourced and what documentation can accompany it."
-   ],
-   "applications": [
-    "Hot-section inspection and overhaul",
-    "Rotor and stator rebuilds",
-    "Fleet spare-pool planning"
-   ],
-   "rfqChecklist": [
-    "Turbine model and stage",
-    "OEM part number and drawing revision",
-    "Condition required: new, serviceable, overhauled",
-    "Documentation required with the parts"
-   ],
-   "faqs": [
-    [
-     "What information identifies a turbine blade or vane correctly?",
-     "Engine or turbine model, stage number, OEM part number and, where applicable, the drawing revision or service bulletin status. Photographs help but cannot replace part numbers."
-    ],
-    [
-     "Can I request a set rather than individual pieces?",
-     "Yes. Say how many pieces make up the set you need and whether weight or moment matching is required, and we will quote on that basis."
-    ]
-   ],
-   "types": [
+  ],
+  "industries": [
     {
-     "slug": "turbines-turbine-components",
-     "name": "Turbines & Turbine Components",
-     "noun": "turbine blade",
-     "role": "Hot-section airfoils that turn combustion gas energy into shaft power. Each one is specific to engine model, stage and drawing revision."
+      "id": "ind-01",
+      "name": "Power Generation",
+      "slug": "power-generation",
+      "icon": "zap",
+      "description": "Gas turbine spare parts and field support for baseload, peaking, and combined-cycle power plants running GE Frame and Siemens SGT units.",
+      "longDescription": "We supply certified gas turbine components for baseload, peaking, and combined-cycle power generation facilities. Our inventory covers hot gas path parts, rotor assemblies, and control system spares across GE Frame, Siemens SGT, and Alstom platform families.",
+      "partCount": 35710,
+      "keyParts": [
+        "Turbine Blades",
+        "Combustion Liners",
+        "Transition Pieces",
+        "Fuel Nozzles",
+        "Control System Cards"
+      ],
+      "clients": [],
+      "categorySlugs": [
+        "hot-stock",
+        "turbine-engine-components",
+        "fuel-system-components",
+        "avionics-components"
+      ],
+      "platformSlugs": ["ge-frame-5", "ge-frame-6b", "ge-frame-7ea", "lm6000"],
+      "rfqNote": "Outage dates drive power-plant buying, so tell us the planned outage window and the inspection scope (combustion, hot gas path or major)."
     },
     {
-     "slug": "nozzle-and-vane-assemblies",
-     "name": "Nozzle & Vane Assemblies",
-     "noun": "nozzle segment",
-     "role": "Stationary vanes that direct gas flow onto the next rotating stage. They are sourced by engine model, stage and segment configuration."
+      "id": "ind-02",
+      "name": "Oil & Gas",
+      "slug": "oil-and-gas",
+      "icon": "flame",
+      "description": "Spare parts for gas turbines driving compressors, pumps and generators on pipelines, platforms and processing sites.",
+      "longDescription": "Gas turbines drive compressors, pumps and generators across upstream, midstream and downstream facilities. Availability is critical because a stopped compressor can halt production. We help buyers check part numbers for common mechanical-drive and power-generation packages and respond with what can be sourced, in what condition and with which documents.",
+      "partCount": 31245,
+      "keyParts": [
+        "Compressor Blades",
+        "Combustion Hardware",
+        "Bearings and Seals",
+        "Lube Oil Pumps",
+        "Fuel Control Units"
+      ],
+      "clients": [],
+      "categorySlugs": [
+        "turbine-engine-components",
+        "engine-accessories",
+        "fuel-system-components"
+      ],
+      "platformSlugs": ["solar-turbines", "lm2500", "rb211"],
+      "rfqNote": "State the package type and duty (mechanical drive or power generation), and whether the site has hazardous-area requirements for any electrical part."
     },
     {
-     "slug": "shrouds-and-seal-segments",
-     "name": "Shrouds & Seal Segments",
-     "noun": "shroud segment",
-     "role": "Stationary rings around rotating blades that control tip clearance. Material and abradable coating standards vary by engine model."
+      "id": "ind-03",
+      "name": "Marine & Offshore",
+      "slug": "marine-and-offshore",
+      "icon": "anchor",
+      "description": "Gas turbine and accessory spares for naval, commercial marine and offshore installations.",
+      "longDescription": "Marine and offshore operators use gas turbines for propulsion and onboard power. Salt-laden air, tight maintenance windows and limited access make planning ahead essential. We support requests for aero-derivative turbine components and associated accessories, with attention to documentation and delivery logistics.",
+      "partCount": 31245,
+      "keyParts": [
+        "Hot-Section Components",
+        "Fuel Nozzles",
+        "Starters",
+        "Bearings",
+        "Lube Modules"
+      ],
+      "clients": [],
+      "categorySlugs": [
+        "turbine-engine-components",
+        "engine-accessories",
+        "fuel-system-components"
+      ],
+      "platformSlugs": ["lm2500", "lm6000", "ft8"],
+      "rfqNote": "Give the vessel or platform delivery port and any classification-society documentation you need."
+    },
+    {
+      "id": "ind-04",
+      "name": "Commercial Aviation & MRO",
+      "slug": "commercial-aviation-mro",
+      "icon": "plane",
+      "description": "Aircraft engine, APU, landing gear and systems parts for airlines, lessors and maintenance organisations.",
+      "longDescription": "Airlines, lessors and MRO shops need parts that arrive with the right paperwork. We handle requests for engine, APU, landing gear, hydraulic, electrical and avionics components, and we are clear about condition and documentation before you commit. Airworthiness release requirements differ by authority and customer, so please state yours up front.",
+      "partCount": 13127,
+      "keyParts": [
+        "Engine Components",
+        "APU Accessories",
+        "Landing Gear Parts",
+        "Hydraulic Units",
+        "Avionics Modules"
+      ],
+      "clients": [],
+      "categorySlugs": [
+        "aircraft-engine-parts",
+        "apu-components",
+        "landing-gear-components",
+        "hydraulic-components",
+        "avionics-components"
+      ],
+      "platformSlugs": ["cfm56", "jt8d"],
+      "rfqNote": "State the release document you need (for example FAA Form 8130-3 or EASA Form 1) and the regulator that oversees your operation."
+    },
+    {
+      "id": "ind-05",
+      "name": "Helicopter & Rotorcraft",
+      "slug": "helicopter-and-rotorcraft",
+      "icon": "tower-control",
+      "description": "Engine and accessory parts for turboshaft-powered helicopters and rotorcraft operators.",
+      "longDescription": "Turboshaft engines and rotorcraft accessories have their own part families and maintenance intervals. We help rotorcraft operators and shops check part numbers for engines, accessories and systems, with a clear statement of condition and documents for each reply.",
+      "partCount": 20460,
+      "keyParts": [
+        "Engine Accessories",
+        "Fuel Controls",
+        "Starters",
+        "Instruments",
+        "Hydraulic Components"
+      ],
+      "clients": [],
+      "categorySlugs": [
+        "engine-accessories",
+        "fuel-system-components",
+        "hydraulic-components",
+        "avionics-components"
+      ],
+      "platformSlugs": ["pt6a"],
+      "rfqNote": "Provide the helicopter type, engine model and the serial numbers of the installed components."
+    },
+    {
+      "id": "ind-06",
+      "name": "Business & General Aviation",
+      "slug": "business-and-general-aviation",
+      "icon": "send",
+      "description": "Turboprop, turbofan and accessory parts for business jets, turboprops and general aviation fleets.",
+      "longDescription": "Business and general aviation fleets span a wide range of engine and airframe types. Operators often need a single trustworthy source for engine, accessory and airframe parts. We provide structured quotes with condition and documentation stated clearly, so that the maintenance team can check suitability before purchase.",
+      "partCount": 10146,
+      "keyParts": [
+        "Turboprop Engine Parts",
+        "Accessories",
+        "Instruments",
+        "Landing Gear Parts",
+        "Consumables"
+      ],
+      "clients": [],
+      "categorySlugs": [
+        "aircraft-engine-parts",
+        "aircraft-accessories",
+        "aircraft-consumables",
+        "landing-gear-components"
+      ],
+      "platformSlugs": ["pt6a"],
+      "rfqNote": "Include the aircraft make and model, the engine model and the airworthiness release needed for your registration."
+    },
+    {
+      "id": "ind-07",
+      "name": "Government & Defense Supply",
+      "slug": "government-and-defense-supply",
+      "icon": "shield",
+      "description": "Part-number and NSN-referenced sourcing support for government and defense procurement.",
+      "longDescription": "Government and defense buyers often work from national stock numbers, CAGE codes and drawing references. We structure requests around those identifiers and respond with what we can source. Export controls, end-use statements and similar compliance steps apply to many of these parts, and we will discuss them before any order proceeds.",
+      "partCount": 35596,
+      "keyParts": [
+        "NSN-referenced Parts",
+        "Turbine Components",
+        "Landing Gear Parts",
+        "Hydraulic Components",
+        "Hardware"
+      ],
+      "clients": [],
+      "categorySlugs": [
+        "aircraft-spare-parts",
+        "turbine-engine-components",
+        "hydraulic-components",
+        "aircraft-consumables"
+      ],
+      "platformSlugs": ["t56"],
+      "rfqNote": "Quote NSN, CAGE code and part number together, and state any end-use or export-control requirements."
+    },
+    {
+      "id": "ind-08",
+      "name": "Industrial & Mechanical Drive",
+      "slug": "industrial-mechanical-drive",
+      "icon": "factory",
+      "description": "Spare parts for turbines used in industrial processing, pumping and mechanical drive service.",
+      "longDescription": "Industrial plants use gas turbines to drive pumps, compressors and other equipment. Downtime directly stops production, so buyers want a quick sourcing check and honest feedback on lead time. We support part-number requests for turbine components and accessories used in these applications.",
+      "partCount": 42743,
+      "keyParts": [
+        "Turbine Airfoils",
+        "Seals",
+        "Starters",
+        "Control Modules",
+        "Oil Pumps"
+      ],
+      "clients": [],
+      "categorySlugs": [
+        "turbine-engine-components",
+        "engine-accessories",
+        "avionics-components"
+      ],
+      "platformSlugs": ["solar-turbines", "rb211", "ge-frame-5"],
+      "rfqNote": "Describe the driven equipment and the duty cycle, as these influence which hardware standard is appropriate."
     }
-   ],
-   "brandSlugs": [
-    "general-electric",
-    "rolls-royce",
-    "pratt-whitney",
-    "solar-turbines",
-    "siemens-energy"
-   ],
-   "partCount": 23912
-  },
-  {
-   "id": "prod-04",
-   "name": "Aircraft Spare Parts",
-   "slug": "aircraft-spare-parts",
-   "type": "product",
-   "industryIds": [
-    "ind-07"
-   ],
-   "description": "Structural fittings, access panels, hinges and latches for fixed-wing and rotary-wing aircraft.",
-   "icon": "wrench",
-   "longDescription": [
-    "Aircraft spare parts in this group are airframe-level items: fittings, brackets, access panels, doors, hinges and latches. They are less glamorous than engine hardware, but an unserviceable latch or panel can ground an aircraft just as effectively.",
-    "Airframe parts are specified by aircraft type, station or zone and drawing revision. Include the aircraft model, the structural repair manual or illustrated parts catalogue reference, and any finish or material requirement when you send a request."
-   ],
-   "applications": [
-    "AOG replacement",
-    "Heavy-check structural work",
-    "Cabin and cargo door maintenance"
-   ],
-   "rfqChecklist": [
-    "Aircraft type and registration or serial",
-    "IPC figure and item or drawing number",
-    "Finish and material requirements",
-    "Quantity and delivery location"
-   ],
-   "faqs": [
-    [
-     "Can you source parts for a specific aircraft registration?",
-     "Yes. A registration or serial number helps us confirm configuration and modification status. Include it with the part number."
-    ],
-    [
-     "Do you handle AOG requests?",
-     "Mark the request as AOG and include the part number, location and deadline. We will tell you what can be sourced and the realistic timing in the first reply."
-    ]
-   ],
-   "types": [
+  ],
+  "productCategories": [
     {
-     "slug": "structural-fittings-and-brackets",
-     "name": "Structural Fittings & Brackets",
-     "noun": "structural fitting",
-     "role": "Load-bearing fittings and brackets tied to the aircraft type, station and drawing revision."
+      "id": "prod-01",
+      "name": "Hot Stock",
+      "slug": "hot-stock",
+      "type": "product",
+      "industryIds": ["ind-01"],
+      "description": "Browse turbine part numbers and component categories. Confirm current availability by quote.",
+      "icon": "flame",
+      "longDescription": [
+        "Hot Stock groups the turbine part numbers buyers ask about most often when an outage is approaching or a unit is already down. It is a starting point for part-number checks, not a promise of shelf inventory: availability, condition and lead time are always confirmed in the quotation.",
+        "Typical enquiries cover hot-gas-path airfoils, nozzle segments and combustion hardware for industrial and aero-derivative turbines. If you can supply the engine model, stage or position and the drawing or OEM part number, we can check the request against our sourcing channels and reply with what is realistically available."
+      ],
+      "applications": [
+        "Forced-outage recovery",
+        "Planned maintenance and outage preparation",
+        "Spare-pool replenishment"
+      ],
+      "rfqChecklist": [
+        "Engine or turbine model and serial number",
+        "Stage or assembly position",
+        "OEM part number or drawing reference",
+        "Required quantity and need-by date"
+      ],
+      "faqs": [
+        [
+          "Is Hot Stock the same as parts we hold in a warehouse?",
+          "Not necessarily. Hot Stock is a browsing group for frequently requested turbine parts. Whether a specific part is available, and in what condition, is confirmed only when we reply to your quote request."
+        ],
+        [
+          "What is the fastest way to request a Hot Stock part?",
+          "Send the OEM part number, engine model and quantity through the quote form or by email. A complete request lets us check sourcing without a round of clarifying questions."
+        ]
+      ],
+      "types": [
+        {
+          "slug": "turbines-turbine-components",
+          "name": "Turbines & Turbine Components",
+          "noun": "turbine blade",
+          "role": "Hot-section airfoils that turn combustion gas energy into shaft power. Each one is specific to engine model, stage and drawing revision."
+        },
+        {
+          "slug": "nozzle-and-vane-assemblies",
+          "name": "Nozzle & Vane Assemblies",
+          "noun": "nozzle segment",
+          "role": "Stationary vanes that direct gas flow onto the next rotating stage. They are sourced by engine model, stage and segment configuration."
+        },
+        {
+          "slug": "combustion-hardware",
+          "name": "Combustion Hardware",
+          "noun": "combustion liner",
+          "role": "Liners, transition pieces and domes that contain and shape combustion. Fit depends on combustor type and configuration."
+        }
+      ],
+      "brandSlugs": [
+        "general-electric",
+        "solar-turbines",
+        "siemens-energy",
+        "siemens-energy"
+      ],
+      "partCount": 100
     },
     {
-     "slug": "panels-and-access-doors",
-     "name": "Panels & Access Doors",
-     "noun": "access panel",
-     "role": "Removable airframe panels and doors. Fit depends on aircraft type, zone and modification standard."
+      "id": "prod-03",
+      "name": "Turbine Engine Components",
+      "slug": "turbine-engine-components",
+      "type": "product",
+      "industryIds": ["ind-01", "ind-02", "ind-03", "ind-07", "ind-08"],
+      "description": "Turbine airfoils, nozzle assemblies and shroud segments for aero-derivative, industrial and aircraft gas turbines.",
+      "icon": "cog",
+      "longDescription": [
+        "Turbine engine components sit in the hottest part of the machine and are among the most carefully controlled parts in any maintenance programme. Blades, vanes and shroud segments are specified by stage, alloy standard, coating and repair history, so two parts that look identical can be unsuitable for the same engine.",
+        "Operators of aero-derivative and industrial turbines usually buy these parts for planned hot-section inspections and overhauls. Send us the unit model, stage and part number, and tell us whether you need new, serviceable or overhauled hardware. We will respond with what can be sourced and what documentation can accompany it."
+      ],
+      "applications": [
+        "Hot-section inspection and overhaul",
+        "Rotor and stator rebuilds",
+        "Fleet spare-pool planning"
+      ],
+      "rfqChecklist": [
+        "Turbine model and stage",
+        "OEM part number and drawing revision",
+        "Condition required: new, serviceable, overhauled",
+        "Documentation required with the parts"
+      ],
+      "faqs": [
+        [
+          "What information identifies a turbine blade or vane correctly?",
+          "Engine or turbine model, stage number, OEM part number and, where applicable, the drawing revision or service bulletin status. Photographs help but cannot replace part numbers."
+        ],
+        [
+          "Can I request a set rather than individual pieces?",
+          "Yes. Say how many pieces make up the set you need and whether weight or moment matching is required, and we will quote on that basis."
+        ]
+      ],
+      "types": [
+        {
+          "slug": "turbines-turbine-components",
+          "name": "Turbines & Turbine Components",
+          "noun": "turbine blade",
+          "role": "Hot-section airfoils that turn combustion gas energy into shaft power. Each one is specific to engine model, stage and drawing revision."
+        },
+        {
+          "slug": "nozzle-and-vane-assemblies",
+          "name": "Nozzle & Vane Assemblies",
+          "noun": "nozzle segment",
+          "role": "Stationary vanes that direct gas flow onto the next rotating stage. They are sourced by engine model, stage and segment configuration."
+        },
+        {
+          "slug": "shrouds-and-seal-segments",
+          "name": "Shrouds & Seal Segments",
+          "noun": "shroud segment",
+          "role": "Stationary rings around rotating blades that control tip clearance. Material and abradable coating standards vary by engine model."
+        }
+      ],
+      "brandSlugs": [
+        "general-electric",
+        "pratt-whitney",
+        "solar-turbines",
+        "siemens-energy"
+      ],
+      "partCount": 23912
     },
     {
-     "slug": "hinges-and-latches",
-     "name": "Hinges & Latches",
-     "noun": "door latch assembly",
-     "role": "Mechanical hinge and latch hardware for doors, cowls and hatches, matched by part number and finish."
+      "id": "prod-04",
+      "name": "Aircraft Spare Parts",
+      "slug": "aircraft-spare-parts",
+      "type": "product",
+      "industryIds": ["ind-07"],
+      "description": "Structural fittings, access panels, hinges and latches for fixed-wing and rotary-wing aircraft.",
+      "icon": "wrench",
+      "longDescription": [
+        "Aircraft spare parts in this group are airframe-level items: fittings, brackets, access panels, doors, hinges and latches. They are less glamorous than engine hardware, but an unserviceable latch or panel can ground an aircraft just as effectively.",
+        "Airframe parts are specified by aircraft type, station or zone and drawing revision. Include the aircraft model, the structural repair manual or illustrated parts catalogue reference, and any finish or material requirement when you send a request."
+      ],
+      "applications": [
+        "AOG replacement",
+        "Heavy-check structural work",
+        "Cabin and cargo door maintenance"
+      ],
+      "rfqChecklist": [
+        "Aircraft type and registration or serial",
+        "IPC figure and item or drawing number",
+        "Finish and material requirements",
+        "Quantity and delivery location"
+      ],
+      "faqs": [
+        [
+          "Can you source parts for a specific aircraft registration?",
+          "Yes. A registration or serial number helps us confirm configuration and modification status. Include it with the part number."
+        ],
+        [
+          "Do you handle AOG requests?",
+          "Mark the request as AOG and include the part number, location and deadline. We will tell you what can be sourced and the realistic timing in the first reply."
+        ]
+      ],
+      "types": [
+        {
+          "slug": "structural-fittings-and-brackets",
+          "name": "Structural Fittings & Brackets",
+          "noun": "structural fitting",
+          "role": "Load-bearing fittings and brackets tied to the aircraft type, station and drawing revision."
+        },
+        {
+          "slug": "panels-and-access-doors",
+          "name": "Panels & Access Doors",
+          "noun": "access panel",
+          "role": "Removable airframe panels and doors. Fit depends on aircraft type, zone and modification standard."
+        },
+        {
+          "slug": "hinges-and-latches",
+          "name": "Hinges & Latches",
+          "noun": "door latch assembly",
+          "role": "Mechanical hinge and latch hardware for doors, cowls and hatches, matched by part number and finish."
+        }
+      ],
+      "brandSlugs": [],
+      "partCount": 9
+    },
+    {
+      "id": "prod-06",
+      "name": "Fuel System Components",
+      "slug": "fuel-system-components",
+      "type": "product",
+      "industryIds": ["ind-01", "ind-02", "ind-03", "ind-05"],
+      "description": "Fuel pumps, controls, nozzles and manifold valves for aircraft and industrial gas turbines.",
+      "icon": "fuel",
+      "longDescription": [
+        "Fuel system components meter, filter and deliver fuel to the combustor. Pumps, control units, nozzles and manifolds are tightly matched to engine model and calibration, and several of them are repairable on an exchange basis.",
+        "For fuel nozzles, tell us whether you need a flow-matched set. For controls, include modification status and any software or calibration data you hold. Accurate details let us avoid mismatched supply."
+      ],
+      "applications": [
+        "Fuel-related fault rectification",
+        "Scheduled nozzle replacement",
+        "Control unit exchange"
+      ],
+      "rfqChecklist": [
+        "Engine model and fuel type",
+        "Part number and modification status",
+        "Flow-matching requirements for nozzles",
+        "Release documentation required"
+      ],
+      "faqs": [
+        [
+          "Do fuel nozzles need to be flow matched?",
+          "On many engines nozzles are installed as matched sets so that fuel distribution stays even. State whether you need a set, and the engine model."
+        ],
+        [
+          "Can fuel controls be supplied on exchange?",
+          "Exchange is common for repairable controls. Terms, core condition requirements and documentation are confirmed in the quotation."
+        ]
+      ],
+      "types": [
+        {
+          "slug": "fuel-pumps-and-controls",
+          "name": "Fuel Pumps & Controls",
+          "noun": "fuel pump",
+          "role": "Pumps and metering units that deliver conditioned fuel to the engine. Controls are matched by part number and modification status."
+        },
+        {
+          "slug": "fuel-nozzles-and-injectors",
+          "name": "Fuel Nozzles & Injectors",
+          "noun": "fuel nozzle",
+          "role": "Atomising nozzles that deliver fuel to the combustor. They are often sourced as flow-matched sets."
+        },
+        {
+          "slug": "fuel-valves-and-manifolds",
+          "name": "Fuel Valves & Manifolds",
+          "noun": "fuel manifold",
+          "role": "Valves and manifold assemblies that distribute and shut off fuel. Port layout and rating are model specific."
+        }
+      ],
+      "brandSlugs": ["woodward", "honeywell"],
+      "partCount": 100
+    },
+    {
+      "id": "prod-07",
+      "name": "Hydraulic Components",
+      "slug": "hydraulic-components",
+      "type": "product",
+      "industryIds": ["ind-04", "ind-05", "ind-07"],
+      "description": "Hydraulic pumps, actuators and servo valves for aircraft flight controls, gear and utility systems.",
+      "icon": "droplets",
+      "longDescription": [
+        "Hydraulic components power flight controls, landing gear, brakes and doors. Pumps, actuators and servo valves are precision parts: seal kits, internal clearances and calibration state all influence whether a part is suitable for service.",
+        "Share the part number, the aircraft or engine installation and the condition you need. If a part has been removed from service, tell us the reason for removal where known, since that affects how it can be assessed."
+      ],
+      "applications": [
+        "Flight-control actuator replacement",
+        "Hydraulic pump exchange",
+        "Servo valve change-out"
+      ],
+      "rfqChecklist": [
+        "Aircraft type and system",
+        "Part number and serial number if known",
+        "Condition required and reason for removal",
+        "Test or release documentation required"
+      ],
+      "faqs": [
+        [
+          "What documents usually accompany hydraulic components?",
+          "Typically a release certificate or certificate of conformance, plus overhaul or test records for repaired parts. We confirm exactly what is available per part."
+        ],
+        [
+          "Do you supply seal kits for actuators?",
+          "Seal kits are covered under consumables. Provide the actuator part number and we will check for the matching kit number."
+        ]
+      ],
+      "types": [
+        {
+          "slug": "hydraulic-pumps",
+          "name": "Hydraulic Pumps",
+          "noun": "hydraulic pump",
+          "role": "Engine- or electrically driven pumps for aircraft and industrial hydraulic systems, specified by pressure, flow and mounting."
+        },
+        {
+          "slug": "hydraulic-actuators",
+          "name": "Hydraulic Actuators",
+          "noun": "hydraulic actuator",
+          "role": "Linear and rotary actuators for flight controls, doors and gear. Stroke, ports and rod-end details are part-number specific."
+        },
+        {
+          "slug": "servo-and-control-valves",
+          "name": "Servo & Control Valves",
+          "noun": "servo valve",
+          "role": "Precision valves that translate control signals into hydraulic flow. Calibration records matter for these parts."
+        }
+      ],
+      "brandSlugs": [],
+      "partCount": 1529
+    },
+    {
+      "id": "prod-08",
+      "name": "Electrical Components",
+      "slug": "electrical-components",
+      "type": "product",
+      "industryIds": [],
+      "description": "Generators, relays, contactors and harness assemblies for aircraft and turbine electrical systems.",
+      "icon": "plug",
+      "longDescription": [
+        "Electrical components distribute and control power across the aircraft or turbine package. Generators and alternators are rotating machines specified by drive interface and rating, while relays, contactors and harnesses are defined by drawing and terminal details.",
+        "Provide the part number, the system it serves and the voltage or current rating where it is not obvious from the number. For harnesses, mention connector types and length if the part number is not available."
+      ],
+      "applications": [
+        "Generator replacement",
+        "Power distribution repair",
+        "Harness replacement after inspection"
+      ],
+      "rfqChecklist": [
+        "Part number and manufacturer",
+        "System and installation",
+        "Voltage, current or rating if known",
+        "Quantity and delivery location"
+      ],
+      "faqs": [
+        [
+          "Can you quote harness assemblies without a part number?",
+          "A drawing number is needed for an accurate quote. Without one we can only discuss options after reviewing photographs and connector details."
+        ],
+        [
+          "Are generators supplied on exchange?",
+          "That depends on the part. We state the commercial basis and any core return requirement in the quotation."
+        ]
+      ],
+      "types": [
+        {
+          "slug": "generators-and-alternators",
+          "name": "Generators & Alternators",
+          "noun": "generator",
+          "role": "Engine-driven electrical power sources. Drive interface, voltage and cooling arrangement must match the installation."
+        },
+        {
+          "slug": "relays-and-contactors",
+          "name": "Relays & Contactors",
+          "noun": "contactor",
+          "role": "Switching devices for power distribution and control circuits, matched by rating and terminal arrangement."
+        },
+        {
+          "slug": "connectors-and-harness-assemblies",
+          "name": "Connectors & Harness Assemblies",
+          "noun": "wiring harness",
+          "role": "Interconnect assemblies built to a specific drawing, with connector and routing details that must match."
+        }
+      ],
+      "brandSlugs": ["honeywell"],
+      "partCount": 1346
+    },
+    {
+      "id": "prod-09",
+      "name": "Avionics Components",
+      "slug": "avionics-components",
+      "type": "product",
+      "industryIds": ["ind-01", "ind-04", "ind-05", "ind-08"],
+      "description": "Flight and engine instruments, control modules and sensors for aircraft and engine control systems.",
+      "icon": "radio",
+      "longDescription": [
+        "Avionics and instrument parts connect the crew and the control systems to the aircraft. Many are line-replaceable units, where software load, modification level and calibration can be as important as the part number.",
+        "Please include the full part number with any dash or modification suffix, the aircraft or engine installation and the required release documentation. For repaired units, ask about test records."
+      ],
+      "applications": [
+        "Line-replaceable unit swaps",
+        "Cockpit instrument replacement",
+        "Engine control and sensor spares"
+      ],
+      "rfqChecklist": [
+        "Full part number and modification suffix",
+        "Aircraft or engine installation",
+        "Software or firmware level if relevant",
+        "Release documentation required"
+      ],
+      "faqs": [
+        [
+          "Why do avionics parts need the full part number?",
+          "Dash numbers and modification levels often change form, fit or function. A truncated number can lead to the wrong unit."
+        ],
+        [
+          "Can you supply repaired avionics units?",
+          "We can ask about repaired units where the request calls for them. Condition and release documents are stated in each quotation."
+        ]
+      ],
+      "types": [
+        {
+          "slug": "flight-and-engine-instruments",
+          "name": "Flight & Engine Instruments",
+          "noun": "cockpit instrument",
+          "role": "Indicators and gauges for flight and engine parameters, matched by part number, scale and modification status."
+        },
+        {
+          "slug": "control-cards-and-modules",
+          "name": "Control Cards & Modules",
+          "noun": "control module",
+          "role": "Electronic cards and line-replaceable modules. Software, firmware and modification level often affect compatibility."
+        },
+        {
+          "slug": "sensors-and-probes",
+          "name": "Sensors & Probes",
+          "noun": "temperature probe",
+          "role": "Sensing elements for temperature, pressure and speed. Thread, connector and range details decide fit."
+        }
+      ],
+      "brandSlugs": ["honeywell", "woodward"],
+      "partCount": 11598
+    },
+    {
+      "id": "prod-12",
+      "name": "Engine Accessories",
+      "slug": "engine-accessories",
+      "type": "product",
+      "industryIds": ["ind-02", "ind-03", "ind-05", "ind-08"],
+      "description": "Accessory gearboxes, starters and oil pumps for aircraft and industrial turbine engines.",
+      "icon": "settings-2",
+      "longDescription": [
+        "Engine accessories are the engine-mounted components that drive and support the main rotating assembly: gearboxes, starters, oil pumps and lube modules. They are typically specified by engine model, pad arrangement and drive ratio.",
+        "Tell us the engine model and the accessory part number. For starters, add whether the system is pneumatic or electric. For oil pumps, confirm the element count if you know it."
+      ],
+      "applications": [
+        "Accessory gearbox overhaul support",
+        "Starter replacement",
+        "Lube system maintenance"
+      ],
+      "rfqChecklist": [
+        "Engine model and series",
+        "Accessory part number",
+        "Pneumatic or electric starter type",
+        "Condition required"
+      ],
+      "faqs": [
+        [
+          "What does an accessory gearbox do?",
+          "It transfers power from the engine shaft to engine-mounted accessories such as pumps, generators and starters, and sets the speed each one runs at."
+        ],
+        [
+          "Do you handle LM2500 or PT6A accessories?",
+          "Our engine platform pages show how enquiries are structured for each family. Submit the part number and model for a sourcing check."
+        ]
+      ],
+      "types": [
+        {
+          "slug": "accessory-gearboxes",
+          "name": "Accessory Gearboxes",
+          "noun": "accessory gearbox",
+          "role": "Gearboxes that drive pumps, generators and starters from the engine shaft. Pad layout and ratio are engine specific."
+        },
+        {
+          "slug": "engine-starters",
+          "name": "Engine Starters",
+          "noun": "engine starter",
+          "role": "Pneumatic or electric starters that turn the engine to light-off speed, specified by engine model and drive."
+        },
+        {
+          "slug": "oil-pumps-and-lube-components",
+          "name": "Oil Pumps & Lube Components",
+          "noun": "oil pump",
+          "role": "Pumps and lube modules that supply and scavenge oil. Element count and port layout are model specific."
+        }
+      ],
+      "brandSlugs": ["general-electric", "honeywell"],
+      "partCount": 7233
+    },
+    {
+      "id": "prod-13",
+      "name": "Aircraft Consumables",
+      "slug": "aircraft-consumables",
+      "type": "product",
+      "industryIds": ["ind-06", "ind-07"],
+      "description": "Seals, O-rings, fasteners, hardware and filter elements specified by standard or part number.",
+      "icon": "package",
+      "longDescription": [
+        "Consumables are the low-value items that every maintenance event depends on: seals, gaskets, fasteners, filter elements and similar hardware. Many are governed by an industry or military specification, so the specification, size and material are as important as the manufacturer.",
+        "For bulk requirements, send a list with specification numbers, quantities and packaging needs. Shelf-life-controlled items such as elastomers should be quoted with cure-date requirements."
+      ],
+      "applications": [
+        "Routine maintenance restocking",
+        "Overhaul kitting",
+        "Bulk consumable programmes"
+      ],
+      "rfqChecklist": [
+        "Specification or part number",
+        "Material and size",
+        "Quantity and packaging requirement",
+        "Shelf-life or cure-date requirement"
+      ],
+      "faqs": [
+        [
+          "Can I send a bulk list of consumables?",
+          "Yes. A spreadsheet with part number or specification, description and quantity makes quoting faster. Use the bulk order option on the quote form."
+        ],
+        [
+          "Do you supply by specification rather than part number?",
+          "Where a recognised specification applies, we can quote by that. State the specification, size and material."
+        ]
+      ],
+      "types": [
+        {
+          "slug": "seals-o-rings-and-gaskets",
+          "name": "Seals, O-Rings & Gaskets",
+          "noun": "O-ring seal",
+          "role": "Elastomer and metal seals sold by specification and size. Material and cure date can be important."
+        },
+        {
+          "slug": "fasteners-and-hardware",
+          "name": "Fasteners & Hardware",
+          "noun": "fastener kit",
+          "role": "Bolts, nuts, washers and retainers specified by standard, material and finish."
+        },
+        {
+          "slug": "filters-and-filter-elements",
+          "name": "Filters & Filter Elements",
+          "noun": "filter element",
+          "role": "Fuel, oil and hydraulic filter elements specified by rating, media and end-cap design."
+        }
+      ],
+      "brandSlugs": [],
+      "partCount": 10146
     }
-   ],
-   "brandSlugs": [
-    "safran",
-    "collins-aerospace",
-    "parker-aerospace"
-   ],
-   "partCount": 9
-  },
-  {
-   "id": "prod-06",
-   "name": "Fuel System Components",
-   "slug": "fuel-system-components",
-   "type": "product",
-   "industryIds": [
-    "ind-01",
-    "ind-02",
-    "ind-03",
-    "ind-05"
-   ],
-   "description": "Fuel pumps, controls, nozzles and manifold valves for aircraft and industrial gas turbines.",
-   "icon": "fuel",
-   "longDescription": [
-    "Fuel system components meter, filter and deliver fuel to the combustor. Pumps, control units, nozzles and manifolds are tightly matched to engine model and calibration, and several of them are repairable on an exchange basis.",
-    "For fuel nozzles, tell us whether you need a flow-matched set. For controls, include modification status and any software or calibration data you hold. Accurate details let us avoid mismatched supply."
-   ],
-   "applications": [
-    "Fuel-related fault rectification",
-    "Scheduled nozzle replacement",
-    "Control unit exchange"
-   ],
-   "rfqChecklist": [
-    "Engine model and fuel type",
-    "Part number and modification status",
-    "Flow-matching requirements for nozzles",
-    "Release documentation required"
-   ],
-   "faqs": [
-    [
-     "Do fuel nozzles need to be flow matched?",
-     "On many engines nozzles are installed as matched sets so that fuel distribution stays even. State whether you need a set, and the engine model."
-    ],
-    [
-     "Can fuel controls be supplied on exchange?",
-     "Exchange is common for repairable controls. Terms, core condition requirements and documentation are confirmed in the quotation."
-    ]
-   ],
-   "types": [
+  ],
+  "partCategories": [
     {
-     "slug": "fuel-pumps-and-controls",
-     "name": "Fuel Pumps & Controls",
-     "noun": "fuel pump",
-     "role": "Pumps and metering units that deliver conditioned fuel to the engine. Controls are matched by part number and modification status."
+      "id": "part-01",
+      "name": "GE Aerospace & GE Power Services",
+      "slug": "general-electric",
+      "type": "part",
+      "manufacturer": "General Electric",
+      "industryIds": [
+        "ind-01",
+        "ind-04",
+        "ind-06",
+        "ind-02",
+        "ind-03",
+        "ind-07",
+        "ind-08",
+        "ind-05"
+      ],
+      "description": "Part numbers associated with GE aircraft engines and GE gas turbines, including the LM2500, LM6000 and Frame families.",
+      "officialSite": "https://www.geaerospace.com",
+      "categorySlugs": [
+        "hot-stock",
+        "aircraft-engine-parts",
+        "turbine-engine-components",
+        "engine-accessories"
+      ],
+      "partCount": 38006
     },
     {
-     "slug": "fuel-nozzles-and-injectors",
-     "name": "Fuel Nozzles & Injectors",
-     "noun": "fuel nozzle",
-     "role": "Atomising nozzles that deliver fuel to the combustor. They are often sourced as flow-matched sets."
+      "id": "part-03",
+      "name": "Pratt & Whitney",
+      "slug": "pratt-whitney",
+      "type": "part",
+      "manufacturer": "Pratt & Whitney",
+      "industryIds": [
+        "ind-04",
+        "ind-06",
+        "ind-01",
+        "ind-02",
+        "ind-03",
+        "ind-07",
+        "ind-08"
+      ],
+      "description": "Part numbers associated with Pratt & Whitney engines and industrial derivatives such as the JT8D and FT8 families.",
+      "officialSite": "https://www.prattwhitney.com",
+      "categorySlugs": ["aircraft-engine-parts", "turbine-engine-components"],
+      "partCount": 3227
     },
     {
-     "slug": "fuel-valves-and-manifolds",
-     "name": "Fuel Valves & Manifolds",
-     "noun": "fuel manifold",
-     "role": "Valves and manifold assemblies that distribute and shut off fuel. Port layout and rating are model specific."
+      "id": "part-05",
+      "name": "Honeywell Aerospace",
+      "slug": "honeywell",
+      "type": "part",
+      "manufacturer": "Honeywell",
+      "industryIds": [
+        "ind-04",
+        "ind-01",
+        "ind-02",
+        "ind-03",
+        "ind-05",
+        "ind-08",
+        "ind-06"
+      ],
+      "description": "Part numbers associated with Honeywell auxiliary power units, engines, avionics and aircraft systems.",
+      "officialSite": "https://aerospace.honeywell.com",
+      "categorySlugs": [
+        "apu-components",
+        "fuel-system-components",
+        "electrical-components",
+        "avionics-components",
+        "aircraft-accessories",
+        "engine-accessories"
+      ],
+      "partCount": 1984
+    },
+    {
+      "id": "part-06",
+      "name": "Solar Turbines",
+      "slug": "solar-turbines",
+      "type": "part",
+      "manufacturer": "Solar Turbines",
+      "industryIds": ["ind-01", "ind-02", "ind-03", "ind-07", "ind-08"],
+      "description": "Part numbers associated with Solar Turbines industrial gas turbines such as the Centaur, Taurus and Mars families.",
+      "officialSite": "https://www.solarturbines.com",
+      "categorySlugs": ["hot-stock", "turbine-engine-components"],
+      "partCount": 100
+    },
+    {
+      "id": "part-07",
+      "name": "Siemens Energy",
+      "slug": "siemens-energy",
+      "type": "part",
+      "manufacturer": "Siemens Energy",
+      "industryIds": ["ind-01", "ind-02", "ind-03", "ind-07", "ind-08"],
+      "description": "Part numbers associated with Siemens Energy industrial gas turbines and related power-generation equipment.",
+      "officialSite": "https://www.siemens-energy.com",
+      "categorySlugs": ["hot-stock", "turbine-engine-components"],
+      "partCount": 218
+    },
+    {
+      "id": "part-10",
+      "name": "Woodward",
+      "slug": "woodward",
+      "type": "part",
+      "manufacturer": "Woodward",
+      "industryIds": [
+        "ind-01",
+        "ind-02",
+        "ind-03",
+        "ind-05",
+        "ind-04",
+        "ind-08"
+      ],
+      "description": "Part numbers associated with Woodward fuel systems, engine controls and actuation.",
+      "officialSite": "https://www.woodward.com",
+      "categorySlugs": ["fuel-system-components", "avionics-components"],
+      "partCount": 883
     }
-   ],
-   "brandSlugs": [
-    "woodward",
-    "parker-aerospace",
-    "honeywell",
-    "eaton"
-   ],
-   "partCount": 100
-  },
-  {
-   "id": "prod-07",
-   "name": "Hydraulic Components",
-   "slug": "hydraulic-components",
-   "type": "product",
-   "industryIds": [
-    "ind-04",
-    "ind-05",
-    "ind-07"
-   ],
-   "description": "Hydraulic pumps, actuators and servo valves for aircraft flight controls, gear and utility systems.",
-   "icon": "droplets",
-   "longDescription": [
-    "Hydraulic components power flight controls, landing gear, brakes and doors. Pumps, actuators and servo valves are precision parts: seal kits, internal clearances and calibration state all influence whether a part is suitable for service.",
-    "Share the part number, the aircraft or engine installation and the condition you need. If a part has been removed from service, tell us the reason for removal where known, since that affects how it can be assessed."
-   ],
-   "applications": [
-    "Flight-control actuator replacement",
-    "Hydraulic pump exchange",
-    "Servo valve change-out"
-   ],
-   "rfqChecklist": [
-    "Aircraft type and system",
-    "Part number and serial number if known",
-    "Condition required and reason for removal",
-    "Test or release documentation required"
-   ],
-   "faqs": [
-    [
-     "What documents usually accompany hydraulic components?",
-     "Typically a release certificate or certificate of conformance, plus overhaul or test records for repaired parts. We confirm exactly what is available per part."
-    ],
-    [
-     "Do you supply seal kits for actuators?",
-     "Seal kits are covered under consumables. Provide the actuator part number and we will check for the matching kit number."
-    ]
-   ],
-   "types": [
-    {
-     "slug": "hydraulic-pumps",
-     "name": "Hydraulic Pumps",
-     "noun": "hydraulic pump",
-     "role": "Engine- or electrically driven pumps for aircraft and industrial hydraulic systems, specified by pressure, flow and mounting."
-    },
-    {
-     "slug": "hydraulic-actuators",
-     "name": "Hydraulic Actuators",
-     "noun": "hydraulic actuator",
-     "role": "Linear and rotary actuators for flight controls, doors and gear. Stroke, ports and rod-end details are part-number specific."
-    },
-    {
-     "slug": "servo-and-control-valves",
-     "name": "Servo & Control Valves",
-     "noun": "servo valve",
-     "role": "Precision valves that translate control signals into hydraulic flow. Calibration records matter for these parts."
-    }
-   ],
-   "brandSlugs": [
-    "parker-aerospace",
-    "eaton",
-    "moog",
-    "collins-aerospace"
-   ],
-   "partCount": 1529
-  },
-  {
-   "id": "prod-08",
-   "name": "Electrical Components",
-   "slug": "electrical-components",
-   "type": "product",
-   "industryIds": [],
-   "description": "Generators, relays, contactors and harness assemblies for aircraft and turbine electrical systems.",
-   "icon": "plug",
-   "longDescription": [
-    "Electrical components distribute and control power across the aircraft or turbine package. Generators and alternators are rotating machines specified by drive interface and rating, while relays, contactors and harnesses are defined by drawing and terminal details.",
-    "Provide the part number, the system it serves and the voltage or current rating where it is not obvious from the number. For harnesses, mention connector types and length if the part number is not available."
-   ],
-   "applications": [
-    "Generator replacement",
-    "Power distribution repair",
-    "Harness replacement after inspection"
-   ],
-   "rfqChecklist": [
-    "Part number and manufacturer",
-    "System and installation",
-    "Voltage, current or rating if known",
-    "Quantity and delivery location"
-   ],
-   "faqs": [
-    [
-     "Can you quote harness assemblies without a part number?",
-     "A drawing number is needed for an accurate quote. Without one we can only discuss options after reviewing photographs and connector details."
-    ],
-    [
-     "Are generators supplied on exchange?",
-     "That depends on the part. We state the commercial basis and any core return requirement in the quotation."
-    ]
-   ],
-   "types": [
-    {
-     "slug": "generators-and-alternators",
-     "name": "Generators & Alternators",
-     "noun": "generator",
-     "role": "Engine-driven electrical power sources. Drive interface, voltage and cooling arrangement must match the installation."
-    },
-    {
-     "slug": "relays-and-contactors",
-     "name": "Relays & Contactors",
-     "noun": "contactor",
-     "role": "Switching devices for power distribution and control circuits, matched by rating and terminal arrangement."
-    },
-    {
-     "slug": "connectors-and-harness-assemblies",
-     "name": "Connectors & Harness Assemblies",
-     "noun": "wiring harness",
-     "role": "Interconnect assemblies built to a specific drawing, with connector and routing details that must match."
-    }
-   ],
-   "brandSlugs": [
-    "collins-aerospace",
-    "honeywell",
-    "safran",
-    "eaton"
-   ],
-   "partCount": 1346
-  },
-  {
-   "id": "prod-09",
-   "name": "Avionics Components",
-   "slug": "avionics-components",
-   "type": "product",
-   "industryIds": [
-    "ind-01",
-    "ind-04",
-    "ind-05",
-    "ind-08"
-   ],
-   "description": "Flight and engine instruments, control modules and sensors for aircraft and engine control systems.",
-   "icon": "radio",
-   "longDescription": [
-    "Avionics and instrument parts connect the crew and the control systems to the aircraft. Many are line-replaceable units, where software load, modification level and calibration can be as important as the part number.",
-    "Please include the full part number with any dash or modification suffix, the aircraft or engine installation and the required release documentation. For repaired units, ask about test records."
-   ],
-   "applications": [
-    "Line-replaceable unit swaps",
-    "Cockpit instrument replacement",
-    "Engine control and sensor spares"
-   ],
-   "rfqChecklist": [
-    "Full part number and modification suffix",
-    "Aircraft or engine installation",
-    "Software or firmware level if relevant",
-    "Release documentation required"
-   ],
-   "faqs": [
-    [
-     "Why do avionics parts need the full part number?",
-     "Dash numbers and modification levels often change form, fit or function. A truncated number can lead to the wrong unit."
-    ],
-    [
-     "Can you supply repaired avionics units?",
-     "We can ask about repaired units where the request calls for them. Condition and release documents are stated in each quotation."
-    ]
-   ],
-   "types": [
-    {
-     "slug": "flight-and-engine-instruments",
-     "name": "Flight & Engine Instruments",
-     "noun": "cockpit instrument",
-     "role": "Indicators and gauges for flight and engine parameters, matched by part number, scale and modification status."
-    },
-    {
-     "slug": "control-cards-and-modules",
-     "name": "Control Cards & Modules",
-     "noun": "control module",
-     "role": "Electronic cards and line-replaceable modules. Software, firmware and modification level often affect compatibility."
-    },
-    {
-     "slug": "sensors-and-probes",
-     "name": "Sensors & Probes",
-     "noun": "temperature probe",
-     "role": "Sensing elements for temperature, pressure and speed. Thread, connector and range details decide fit."
-    }
-   ],
-   "brandSlugs": [
-    "honeywell",
-    "collins-aerospace",
-    "safran",
-    "woodward"
-   ],
-   "partCount": 11598
-  },
-  {
-   "id": "prod-12",
-   "name": "Engine Accessories",
-   "slug": "engine-accessories",
-   "type": "product",
-   "industryIds": [
-    "ind-02",
-    "ind-03",
-    "ind-05",
-    "ind-08"
-   ],
-   "description": "Accessory gearboxes, starters and oil pumps for aircraft and industrial turbine engines.",
-   "icon": "settings-2",
-   "longDescription": [
-    "Engine accessories are the engine-mounted components that drive and support the main rotating assembly: gearboxes, starters, oil pumps and lube modules. They are typically specified by engine model, pad arrangement and drive ratio.",
-    "Tell us the engine model and the accessory part number. For starters, add whether the system is pneumatic or electric. For oil pumps, confirm the element count if you know it."
-   ],
-   "applications": [
-    "Accessory gearbox overhaul support",
-    "Starter replacement",
-    "Lube system maintenance"
-   ],
-   "rfqChecklist": [
-    "Engine model and series",
-    "Accessory part number",
-    "Pneumatic or electric starter type",
-    "Condition required"
-   ],
-   "faqs": [
-    [
-     "What does an accessory gearbox do?",
-     "It transfers power from the engine shaft to engine-mounted accessories such as pumps, generators and starters, and sets the speed each one runs at."
-    ],
-    [
-     "Do you handle LM2500 or PT6A accessories?",
-     "Our engine platform pages show how enquiries are structured for each family. Submit the part number and model for a sourcing check."
-    ]
-   ],
-   "types": [
-    {
-     "slug": "accessory-gearboxes",
-     "name": "Accessory Gearboxes",
-     "noun": "accessory gearbox",
-     "role": "Gearboxes that drive pumps, generators and starters from the engine shaft. Pad layout and ratio are engine specific."
-    },
-    {
-     "slug": "engine-starters",
-     "name": "Engine Starters",
-     "noun": "engine starter",
-     "role": "Pneumatic or electric starters that turn the engine to light-off speed, specified by engine model and drive."
-    },
-    {
-     "slug": "oil-pumps-and-lube-components",
-     "name": "Oil Pumps & Lube Components",
-     "noun": "oil pump",
-     "role": "Pumps and lube modules that supply and scavenge oil. Element count and port layout are model specific."
-    }
-   ],
-   "brandSlugs": [
-    "general-electric",
-    "pratt-whitney-canada",
-    "rolls-royce",
-    "honeywell"
-   ],
-   "partCount": 7233
-  },
-  {
-   "id": "prod-13",
-   "name": "Aircraft Consumables",
-   "slug": "aircraft-consumables",
-   "type": "product",
-   "industryIds": [
-    "ind-06",
-    "ind-07"
-   ],
-   "description": "Seals, O-rings, fasteners, hardware and filter elements specified by standard or part number.",
-   "icon": "package",
-   "longDescription": [
-    "Consumables are the low-value items that every maintenance event depends on: seals, gaskets, fasteners, filter elements and similar hardware. Many are governed by an industry or military specification, so the specification, size and material are as important as the manufacturer.",
-    "For bulk requirements, send a list with specification numbers, quantities and packaging needs. Shelf-life-controlled items such as elastomers should be quoted with cure-date requirements."
-   ],
-   "applications": [
-    "Routine maintenance restocking",
-    "Overhaul kitting",
-    "Bulk consumable programmes"
-   ],
-   "rfqChecklist": [
-    "Specification or part number",
-    "Material and size",
-    "Quantity and packaging requirement",
-    "Shelf-life or cure-date requirement"
-   ],
-   "faqs": [
-    [
-     "Can I send a bulk list of consumables?",
-     "Yes. A spreadsheet with part number or specification, description and quantity makes quoting faster. Use the bulk order option on the quote form."
-    ],
-    [
-     "Do you supply by specification rather than part number?",
-     "Where a recognised specification applies, we can quote by that. State the specification, size and material."
-    ]
-   ],
-   "types": [
-    {
-     "slug": "seals-o-rings-and-gaskets",
-     "name": "Seals, O-Rings & Gaskets",
-     "noun": "O-ring seal",
-     "role": "Elastomer and metal seals sold by specification and size. Material and cure date can be important."
-    },
-    {
-     "slug": "fasteners-and-hardware",
-     "name": "Fasteners & Hardware",
-     "noun": "fastener kit",
-     "role": "Bolts, nuts, washers and retainers specified by standard, material and finish."
-    },
-    {
-     "slug": "filters-and-filter-elements",
-     "name": "Filters & Filter Elements",
-     "noun": "filter element",
-     "role": "Fuel, oil and hydraulic filter elements specified by rating, media and end-cap design."
-    }
-   ],
-   "brandSlugs": [
-    "parker-aerospace",
-    "eaton",
-    "safran"
-   ],
-   "partCount": 10146
-  }
- ],
- "partCategories": [
-  {
-   "id": "part-01",
-   "name": "GE Aerospace & GE Power Services",
-   "slug": "general-electric",
-   "type": "part",
-   "manufacturer": "General Electric",
-   "industryIds": [
-    "ind-01",
-    "ind-04",
-    "ind-06",
-    "ind-02",
-    "ind-03",
-    "ind-07",
-    "ind-08",
-    "ind-05"
-   ],
-   "description": "Part numbers associated with GE aircraft engines and GE gas turbines, including the LM2500, LM6000 and Frame families.",
-   "officialSite": "https://www.geaerospace.com",
-   "categorySlugs": [
-    "hot-stock",
-    "aircraft-engine-parts",
-    "turbine-engine-components",
-    "engine-accessories"
-   ],
-   "partCount": 38006
-  },
-  {
-   "id": "part-02",
-   "name": "Rolls-Royce",
-   "slug": "rolls-royce",
-   "type": "part",
-   "manufacturer": "Rolls-Royce",
-   "industryIds": [
-    "ind-01",
-    "ind-04",
-    "ind-06",
-    "ind-02",
-    "ind-03",
-    "ind-07",
-    "ind-08",
-    "ind-05"
-   ],
-   "description": "Part numbers associated with Rolls-Royce aero, marine and industrial gas turbines.",
-   "officialSite": "https://www.rolls-royce.com",
-   "categorySlugs": [
-    "hot-stock",
-    "aircraft-engine-parts",
-    "turbine-engine-components",
-    "engine-accessories"
-   ],
-   "partCount": 0
-  },
-  {
-   "id": "part-03",
-   "name": "Pratt & Whitney",
-   "slug": "pratt-whitney",
-   "type": "part",
-   "manufacturer": "Pratt & Whitney",
-   "industryIds": [
-    "ind-04",
-    "ind-06",
-    "ind-01",
-    "ind-02",
-    "ind-03",
-    "ind-07",
-    "ind-08"
-   ],
-   "description": "Part numbers associated with Pratt & Whitney engines and industrial derivatives such as the JT8D and FT8 families.",
-   "officialSite": "https://www.prattwhitney.com",
-   "categorySlugs": [
-    "aircraft-engine-parts",
-    "turbine-engine-components"
-   ],
-   "partCount": 3227
-  },
-  {
-   "id": "part-04",
-   "name": "Pratt & Whitney Canada",
-   "slug": "pratt-whitney-canada",
-   "type": "part",
-   "manufacturer": "Pratt & Whitney Canada",
-   "industryIds": [
-    "ind-04",
-    "ind-06",
-    "ind-02",
-    "ind-03",
-    "ind-05",
-    "ind-08"
-   ],
-   "description": "Part numbers associated with PT6 and other Pratt & Whitney Canada turboprop and turboshaft engines.",
-   "officialSite": "https://www.pwc.ca",
-   "categorySlugs": [
-    "aircraft-engine-parts",
-    "apu-components",
-    "engine-accessories"
-   ],
-   "partCount": 0
-  },
-  {
-   "id": "part-05",
-   "name": "Honeywell Aerospace",
-   "slug": "honeywell",
-   "type": "part",
-   "manufacturer": "Honeywell",
-   "industryIds": [
-    "ind-04",
-    "ind-01",
-    "ind-02",
-    "ind-03",
-    "ind-05",
-    "ind-08",
-    "ind-06"
-   ],
-   "description": "Part numbers associated with Honeywell auxiliary power units, engines, avionics and aircraft systems.",
-   "officialSite": "https://aerospace.honeywell.com",
-   "categorySlugs": [
-    "apu-components",
-    "fuel-system-components",
-    "electrical-components",
-    "avionics-components",
-    "aircraft-accessories",
-    "engine-accessories"
-   ],
-   "partCount": 1984
-  },
-  {
-   "id": "part-06",
-   "name": "Solar Turbines",
-   "slug": "solar-turbines",
-   "type": "part",
-   "manufacturer": "Solar Turbines",
-   "industryIds": [
-    "ind-01",
-    "ind-02",
-    "ind-03",
-    "ind-07",
-    "ind-08"
-   ],
-   "description": "Part numbers associated with Solar Turbines industrial gas turbines such as the Centaur, Taurus and Mars families.",
-   "officialSite": "https://www.solarturbines.com",
-   "categorySlugs": [
-    "hot-stock",
-    "turbine-engine-components"
-   ],
-   "partCount": 100
-  },
-  {
-   "id": "part-07",
-   "name": "Siemens Energy",
-   "slug": "siemens-energy",
-   "type": "part",
-   "manufacturer": "Siemens Energy",
-   "industryIds": [
-    "ind-01",
-    "ind-02",
-    "ind-03",
-    "ind-07",
-    "ind-08"
-   ],
-   "description": "Part numbers associated with Siemens Energy industrial gas turbines and related power-generation equipment.",
-   "officialSite": "https://www.siemens-energy.com",
-   "categorySlugs": [
-    "hot-stock",
-    "turbine-engine-components"
-   ],
-   "partCount": 218
-  },
-  {
-   "id": "part-08",
-   "name": "Collins Aerospace",
-   "slug": "collins-aerospace",
-   "type": "part",
-   "manufacturer": "Collins Aerospace",
-   "industryIds": [
-    "ind-07",
-    "ind-04",
-    "ind-05",
-    "ind-01",
-    "ind-08",
-    "ind-06"
-   ],
-   "description": "Part numbers associated with Collins Aerospace power, actuation, environmental and avionics systems.",
-   "officialSite": "https://www.collinsaerospace.com",
-   "categorySlugs": [
-    "aircraft-spare-parts",
-    "apu-components",
-    "hydraulic-components",
-    "electrical-components",
-    "avionics-components",
-    "landing-gear-components",
-    "aircraft-accessories"
-   ],
-   "partCount": 0
-  },
-  {
-   "id": "part-09",
-   "name": "Parker Aerospace",
-   "slug": "parker-aerospace",
-   "type": "part",
-   "manufacturer": "Parker Hannifin",
-   "industryIds": [
-    "ind-07",
-    "ind-01",
-    "ind-02",
-    "ind-03",
-    "ind-05",
-    "ind-04",
-    "ind-06"
-   ],
-   "description": "Part numbers associated with Parker fuel, hydraulic, fluid-conveyance and control components.",
-   "officialSite": "https://www.parker.com",
-   "categorySlugs": [
-    "aircraft-spare-parts",
-    "fuel-system-components",
-    "hydraulic-components",
-    "landing-gear-components",
-    "aircraft-accessories",
-    "aircraft-consumables"
-   ],
-   "partCount": 0
-  },
-  {
-   "id": "part-10",
-   "name": "Woodward",
-   "slug": "woodward",
-   "type": "part",
-   "manufacturer": "Woodward",
-   "industryIds": [
-    "ind-01",
-    "ind-02",
-    "ind-03",
-    "ind-05",
-    "ind-04",
-    "ind-08"
-   ],
-   "description": "Part numbers associated with Woodward fuel systems, engine controls and actuation.",
-   "officialSite": "https://www.woodward.com",
-   "categorySlugs": [
-    "fuel-system-components",
-    "avionics-components"
-   ],
-   "partCount": 883
-  },
-  {
-   "id": "part-11",
-   "name": "Eaton Aerospace",
-   "slug": "eaton",
-   "type": "part",
-   "manufacturer": "Eaton",
-   "industryIds": [
-    "ind-01",
-    "ind-02",
-    "ind-03",
-    "ind-05",
-    "ind-04",
-    "ind-07",
-    "ind-06"
-   ],
-   "description": "Part numbers associated with Eaton hydraulic, fuel, fluid and filtration components.",
-   "officialSite": "https://www.eaton.com",
-   "categorySlugs": [
-    "fuel-system-components",
-    "hydraulic-components",
-    "electrical-components",
-    "landing-gear-components",
-    "aircraft-consumables"
-   ],
-   "partCount": 0
-  },
-  {
-   "id": "part-12",
-   "name": "Moog",
-   "slug": "moog",
-   "type": "part",
-   "manufacturer": "Moog",
-   "industryIds": [
-    "ind-04",
-    "ind-05",
-    "ind-07"
-   ],
-   "description": "Part numbers associated with Moog servo valves, actuators and flight-control components.",
-   "officialSite": "https://www.moog.com",
-   "categorySlugs": [
-    "hydraulic-components"
-   ],
-   "partCount": 0
-  },
-  {
-   "id": "part-13",
-   "name": "Safran",
-   "slug": "safran",
-   "type": "part",
-   "manufacturer": "Safran",
-   "industryIds": [
-    "ind-04",
-    "ind-06",
-    "ind-07",
-    "ind-01",
-    "ind-05",
-    "ind-08"
-   ],
-   "description": "Part numbers associated with Safran engines, landing gear, electrical and nacelle systems.",
-   "officialSite": "https://www.safran-group.com",
-   "categorySlugs": [
-    "aircraft-engine-parts",
-    "aircraft-spare-parts",
-    "electrical-components",
-    "avionics-components",
-    "landing-gear-components",
-    "aircraft-consumables"
-   ],
-   "partCount": 0
-  }
- ]
+  ]
 }
